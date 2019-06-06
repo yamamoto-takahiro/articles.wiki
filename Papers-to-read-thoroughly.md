@@ -12,3 +12,10 @@ https://uwspace.uwaterloo.ca/bitstream/handle/10012/4159/ABelovs.pdf
 `Quantum t-designs: t-wise independence in the quantum world`
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.634.5910&rep=rep1&type=pdf
 ```
+
+`Accelerated Variational Quantum Eigensolver` <br>
+D. Wang (Riverlane, UMCP), O. Higgott (Riverlane, UCL), S. Brierley (Riverlane)<br>
+https://arxiv.org/abs/1802.00171
+```
+Summary: Alpha-VQE (interpolation of QPE and VQE in terms of number of sampling and circuit depth). Modification of ``Rejection Filtering Phase Estimation’’ or ``Bayesian QPE’’ (by Wiebe and Granade)
+```
