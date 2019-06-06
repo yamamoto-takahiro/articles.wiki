@@ -1,6 +1,9 @@
 `Variational Quantum Computation of Excited States` <br>
 https://arxiv.org/abs/1805.08138
 
+`Quantum linear systems algorithms: a primer` <br>
+https://arxiv.org/abs/1802.08227
+
 `Adversarial quantum circuit learning for pure state approximation` <br>
 https://arxiv.org/abs/1806.00463
 
