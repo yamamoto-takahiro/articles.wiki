@@ -14,6 +14,9 @@ https://www.sciencedirect.com/science/article/pii/S0024379512004405
 
 `Quantum t-designs: t-wise independence in the quantum world`
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.634.5910&rep=rep1&type=pdf
+
+`Application of fermionic marginal constraints to hybrid quantum algorithms`
+https://iopscience.iop.org/article/10.1088/1367-2630/aab919/meta
 ```
 
 `Accelerated Variational Quantum Eigensolver` <br>
