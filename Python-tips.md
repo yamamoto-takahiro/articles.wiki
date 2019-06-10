@@ -68,7 +68,8 @@ print list(combinations('12345',2))
 ```python
 # (d[0] if s[0]), (d[1] if s[1]), …
 compress('ABCDEF', [1,0,1,0,1,1]) 
---> A C E F
+A C E F
+>>> 
 ```
 
 ## itertools.groupby(iterable[, keyfunc])
@@ -78,40 +79,46 @@ sub-iterators grouped by value of keyfunc(v)
 elements of seq where pred(elem) is true
 ```python
 ifilter(lambda x: x%2, range(10)) 
---> 1 3 5 7 9
+1 3 5 7 9
+>>> 
 ```
 
 ## itertools.imap(func, p, q, …)
 ```python
 # func(p0, q0), func(p1, q1), …
 imap(pow, (2,3,10), (5,2,3)) 
---> 32 9 1000
+32 9 1000
+>>> 
 ```
 
 ## itertools.izip(p, q, …)
 ```python
 # (p[0], q[0]), (p[1], q[1]), …
 izip('ABCD', 'xy') 
---> Ax By
+Ax By
+>>> 
 ```
 
 ## product(p, q, … [repeat=1])
 cartesian product, equivalent to a nested for-loop
 ```python
 product('ABCD', repeat=2)
---> AA AB AC AD BA BB BC BD CA CB CC CD DA DB DC DD
+AA AB AC AD BA BB BC BD CA CB CC CD DA DB DC DD
+>>> 
 ```
 
 ## permutations(p[, r])
 r-length tuples, all possible orderings, no repeated elements
 ```python
 permutations('ABCD', 2)
---> AB AC AD BA BC BD CA CB CD DA DB DC
+AB AC AD BA BC BD CA CB CD DA DB DC
+>>> 
 ```
 
 ## combinations(p, r)
 r-length tuples, in sorted order, no repeated elements
 ```python
 combinations('ABCD', 2)
---> AB AC AD BC BD CD
+AB AC AD BC BD CD
+>>> 
 ```
