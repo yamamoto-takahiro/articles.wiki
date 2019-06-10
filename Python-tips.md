@@ -16,6 +16,19 @@ to be placed in sys.modules).
 ```
 https://cpython-test-docs.readthedocs.io/en/latest/library/importlib.html#importlib.reload
 
+# OOP
+## Super function
+```python
+class MyParentClass():
+def __init__(self, x, y):
+pass
+
+class SubClass(MyParentClass):
+def __init__(self, x, y):
+super().__init__(x, y)
+```
+https://docs.python.org/2/library/functions.html#super
+
 # Deep copy and shallow copy
 ```
 Deep copy is a process in which the copying process occurs recursively. 
