@@ -33,3 +33,20 @@ It means that any changes made to a copy of object do reflect in the original ob
 In python, this is implemented using `copy()` .
 ```
 https://www.geeksforgeeks.org/copy-python-deep-copy-shallow-copy/
+
+# `iterpools` module
+* https://docs.python.org/2/library/itertools.html
+* https://cran.r-project.org/web/packages/itertools/itertools.pdf
+
+`iterpools.enumerate`
+
+## `itertools.combinations(iterable, r) `
+This tool returns the  length subsequences of elements from the input iterable.
+Combinations are emitted in lexicographic sorted order. So, if the input iterable is sorted, the combination tuples will be produced in sorted order.
+
+```python
+print list(combinations('12345',2))
+[('1', '2'), ('1', '3'), ('1', '4'), ('1', '5'), ('2', '3'), ('2', '4'), ('2', '5'), 
+('3', '4'), ('3', '5'), ('4', '5')]
+>>> 
+```
