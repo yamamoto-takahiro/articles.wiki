@@ -11,3 +11,7 @@ https://computational-chemistry.com/top/blog/2015/11/11/select_basis_set/
 
 `Pople 型基底関数` <br>
 https://computational-chemistry.com/top/blog/2017/01/11/pople-style-basis-sets/
+
+# Fluorescence and Phosphorescence
+`Franck-Condon principle` <br>
+https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Map%3A_Physical_Chemistry_for_the_Biosciences_(Chang)/14%3A_Spectroscopy/14.7%3A_Fluorescence_and_Phosphorescence
