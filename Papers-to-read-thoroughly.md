@@ -1,12 +1,25 @@
 `Low rank representations for quantum simulation of electronic structure` <br>
 https://arxiv.org/pdf/1808.02625.pdf
 
+Reducing the number of terms in Hermitonian and UCC operators using techniques:
+* Coulomb kernel
+* double-factorized form
+* Cholesky decomposition
+
+```
+Supplemental materials:
+Cholesky factorization
+https://www.maths.manchester.ac.uk/~higham/papers/high09c.pdf
+https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.cholesky.html
+
+```
+
 `An initialization strategy for addressing barren plateaus in parametrized quantum circuits`
 E. Grant(UCL, Rahko), L. Wossnig(Rahko), M. Ostaszewski(UCL), M. Benedetti (CQC)
 https://arxiv.org/pdf/1903.05076.pdf
 
 ```
-Supplemental material
+Supplemental materials
 `Welch Bounds and Quantum State Tomography` <br>
 https://uwspace.uwaterloo.ca/bitstream/handle/10012/4159/ABelovs.pdf
 * Welch Bounds
