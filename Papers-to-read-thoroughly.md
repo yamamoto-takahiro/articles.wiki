@@ -25,3 +25,7 @@ https://arxiv.org/abs/1802.00171
 ```
 Summary: Alpha-VQE (interpolation of QPE and VQE in terms of number of sampling and circuit depth). Modification of ``Rejection Filtering Phase Estimation’’ or ``Bayesian QPE’’ (by Wiebe and Granade)
 ```
+
+## Quantum Volume
+`Validating quantum computers using randomized model circuits` <br>
+https://arxiv.org/pdf/1811.12926.pdf
