@@ -1,3 +1,6 @@
+`Low rank representations for quantum simulation of electronic structure` <br>
+https://arxiv.org/pdf/1808.02625.pdf
+
 `An initialization strategy for addressing barren plateaus in parametrized quantum circuits`
 E. Grant(UCL, Rahko), L. Wossnig(Rahko), M. Ostaszewski(UCL), M. Benedetti (CQC)
 https://arxiv.org/pdf/1903.05076.pdf
