@@ -47,6 +47,37 @@ In python, this is implemented using `copy()` .
 ```
 https://www.geeksforgeeks.org/copy-python-deep-copy-shallow-copy/
 
+# Typing
+https://docs.python.org/3/library/typing.html
+
+# Numpy module
+## `numpy.reshape(a, newshape, order='C')`
+```python
+>>> a = np.arange(6).reshape((3, 2))
+>>> a
+array([[0, 1],
+       [2, 3],
+       [4, 5]])
+```
+https://docs.scipy.org/doc/numpy/reference/generated/numpy.reshape.html
+
+## `numpy.kron(a, b)`
+Kronecker product of two arrays.
+```python
+>>> np.kron([1,10,100], [5,6,7])
+array([  5,   6,   7,  50,  60,  70, 500, 600, 700])
+```
+https://docs.scipy.org/doc/numpy/reference/generated/numpy.kron.html
+
+## `numpy.eye(N, M=None, k=0, dtype=<class 'float'>, order='C')[source]`
+Return a 2-D array with ones on the diagonal and zeros elsewhere.
+```python
+>>> np.eye(2, dtype=int)
+array([[1, 0],
+       [0, 1]])
+```
+https://docs.scipy.org/doc/numpy/reference/generated/numpy.eye.html
+
 # `iterpools` module
 * https://docs.python.org/2/library/itertools.html
 * https://cran.r-project.org/web/packages/itertools/itertools.pdf
