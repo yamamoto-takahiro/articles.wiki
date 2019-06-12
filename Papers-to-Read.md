@@ -21,8 +21,15 @@ https://www.nature.com/articles/srep00391
 S. Subramanian, S. Brierley, R. Jozsa <br>
 https://arxiv.org/abs/1806.06885
 
+`Low-depth gradient measurements can improve convergence in variational hybrid quantum-classical algorithms` <br>
+https://arxiv.org/abs/1901.05374
+
 `Generative training of quantum Boltzmann machines with hidden units`
 https://arxiv.org/abs/1905.09902
 
 `Clifford Algebras in Physics` <br>
 https://arxiv.org/pdf/hep-th/0506011v1.pdf
+
+`Environment-Assisted Quantum Walks in Photosynthetic Energy Transfer` <br>
+https://arxiv.org/abs/0805.2741
+
