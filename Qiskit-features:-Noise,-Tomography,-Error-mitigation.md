@@ -50,6 +50,17 @@ Ref:
 https://medium.com/qiskit/qiskit-ignis-a-framework-for-characterizing-and-mitigating-noise-in-quantum-devices-691d0459cab9
 
 ## Randomized benchmarking 
+RB is a procedure where random sequences of Clifford gates are applied to the qubit and the decay of qubit population in the ground state versus the number of gates is a simple way to measure gate error. 
+This is the same procedure used at IBM Q to report our gate errors. 
+
+
+Tutorial on RB: 
+https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/randomized_benchmarking.ipynb
+
+```python
+1. Generate a set of RB circuits. The circuits are specified by the number of Clifford gates in each circuit and by the number of different random realization of each sequence length.
+
+```
 
 `Qiskit: Randomized Benchmarking` <br>
 https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/randomized_benchmarking.ipynb
