@@ -63,8 +63,8 @@ https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/randomized_b
 # generate a set of RB circuits. 
 # the circuits are specified by the number of Clifford gates in each circuit 
 # and by the number of different random realization of each sequence length.
-length_vector = numpy.arange(1,200,20)
-rb_circs, xdata = randomized_benchmarking_seq(length_vector, nseeds=5, rb_pattern=[[0,1]])
+vec_len = numpy.arange(1,200,20)
+rb_circs, xdata = randomized_benchmarking_seq(vec_len, nseeds=5, rb_pattern=[[0,1]])
 
 # run on a device (we run each seed as individual experiments)
 job = qiskit.execute(rb_circs[0], backend=my_backend)
