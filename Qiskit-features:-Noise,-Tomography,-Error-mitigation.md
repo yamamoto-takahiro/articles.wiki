@@ -54,19 +54,24 @@ RB is a procedure where random sequences of Clifford gates are applied to the qu
 This is the same procedure used at IBM Q to report our gate errors. 
 
 It measures the error per Clifford gate or `EPC`, which is the error averaged over all input quantum states. 
-Ignis provides tools to convert from the Clifford error to the gate error.
+Ignis provides tools to convert from the Clifford error to the gate error. (TODO: 手法要確認)
 
 Tutorial on RB: 
 https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/randomized_benchmarking.ipynb
 
 ```python
 # generate a set of RB circuits. 
-# the circuits are specified by the number of Clifford gates in each circuit and by the number of different random realization of each sequence length.
-rb_circs, xdata = randomized_benchmarking_seq(length_vector= numpy.arange(1,200,20), nseeds=5, rb_pattern=[[0,1]])
-# Next we run on a device (we run each seed as individual experiments)
+# the circuits are specified by the number of Clifford gates in each circuit 
+# and by the number of different random realization of each sequence length.
+length_vector = numpy.arange(1,200,20)
+rb_circs, xdata = randomized_benchmarking_seq(length_vector, nseeds=5, rb_pattern=[[0,1]])
+
+# run on a device (we run each seed as individual experiments)
 job = qiskit.execute(rb_circs[0], backend=my_backend)
-# And put the data into a fitter object
+
+# put the data into a fitter object
 rbfit = RBFitter(job.result(), xdata, rb_opts[‘rb_pattern’])
+
 # repeat this for each seed, adding the data to the fitter
 rbfit.add_data(job.result())
 
