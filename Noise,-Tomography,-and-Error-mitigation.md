@@ -78,6 +78,11 @@ rbfit.add_data(job.result())
 # get the plot
 ```
 
+TODO:
+* `Error Mitigation for Short-Depth Quantum Circuits` (https://arxiv.org/abs/1612.02058)
+* `Extending the computational reach of a noisy superconducting quantum processor` (https://arxiv.org/abs/1805.04492)
+* `Practical Quantum Error Mitigation for Near-Future Applications` (https://arxiv.org/abs/1712.09271)
+
 `Qiskit: Randomized Benchmarking` <br>
 https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/randomized_benchmarking.ipynb
 
