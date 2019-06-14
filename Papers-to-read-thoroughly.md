@@ -1,3 +1,6 @@
+`Solving strongly correlated electron models on a quantum computer` <br>
+https://arxiv.org/abs/1506.05135
+
 `Low rank representations for quantum simulation of electronic structure` <br>
 https://arxiv.org/pdf/1808.02625.pdf
 
