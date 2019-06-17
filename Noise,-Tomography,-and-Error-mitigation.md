@@ -139,3 +139,24 @@ shots = 500
 backend_result1 = qiskit.execute(circs, backend,
                                 shots=shots, noise_model=noise_model).result()
 ```
+
+```python
+# Set the simulator 
+# Add a rotation error on CX
+# only if the control is in the excited state
+err_unitary = np.eye(4,dtype=complex)
+angle_err = 0.15
+for i in range(2):
+    err_unitary[2+i,2+i] = np.cos(angle_err)
+    err_unitary[2+i,2+(i+1) % 2] = -1j*np.sin(angle_err)
+
+error = coherent_unitary_error(err_unitary)
+noise_model = NoiseModel()
+noise_model.add_nonlocal_quantum_error(error, 'cx', [1,0], [0,1])
+
+# Run the simulator
+backend = qiskit.Aer.get_backend('qasm_simulator')
+shots = 1500
+backend_result1 = qiskit.execute(circs, backend,
+                                shots=shots, noise_model=noise_model).result()
+```
