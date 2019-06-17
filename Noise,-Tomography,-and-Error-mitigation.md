@@ -104,3 +104,38 @@ https://qiskit.org/documentation/autodoc/qiskit.providers.aer.noise.html
 
 `qiskit.providers.aer.noise.errors.standard_errors module`
 https://qiskit.org/documentation/autodoc/qiskit.providers.aer.noise.errors.standard_errors.html
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+import qiskit
+from qiskit.providers.aer.noise.errors.standard_errors import coherent_unitary_error
+from qiskit.providers.aer.noise import NoiseModel
+
+from qiskit.ignis.characterization.hamiltonian import ZZFitter, zz_circuits
+
+from qiskit.ignis.characterization.gates import (AmpCalFitter, ampcal_1Q_circuits, 
+                                                 AngleCalFitter, anglecal_1Q_circuits, 
+                                                 AmpCalCXFitter, ampcal_cx_circuits, 
+                                                 AngleCalCXFitter, anglecal_cx_circuits)
+
+# Set the simulator 
+# Add a rotation error
+err_unitary = np.zeros([2,2],dtype=complex)
+angle_err = 0.1
+for i in range(2):
+    err_unitary[i,i] = np.cos(angle_err)
+    err_unitary[i,(i+1) % 2] = np.sin(angle_err)
+err_unitary[0,1] *= -1.0
+
+error = coherent_unitary_error(err_unitary)
+noise_model = NoiseModel()
+noise_model.add_all_qubit_quantum_error(error, 'u2')
+
+# Run the simulator
+backend = qiskit.Aer.get_backend('qasm_simulator')
+shots = 500
+backend_result1 = qiskit.execute(circs, backend,
+                                shots=shots, noise_model=noise_model).result()
+```
