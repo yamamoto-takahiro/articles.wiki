@@ -1,3 +1,24 @@
+## Commit the change that you makes to master to feature branch instead
+Scenario: You made some commits, then realized you were checked out on master. You wish you could make those commits on a feature branch instead.
+
+```shell
+$ git branch feature
+$ git reset --hard origin/master
+$ git checkout feature
+```
+
+What’s happening: 
+You may be used to creating new branches with `git checkout -b <name>` 
+—it’s a popular short-cut for creating a new branch and checking it out right away
+—but you don’t want to switch branches just yet. 
+Here, git branch feature creates a new branch called feature pointing at your most recent commit, 
+but leaves you checked out to master.
+
+Next, `git reset --hard` rewinds master back to origin/master, before any of your new commits. 
+Don’t worry, though, they are still available on feature.
+
+Finally, git checkout switches to the new feature branch, with all of your recent work intact.
+
 ## Undo `git push`
 
 ```shell
