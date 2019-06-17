@@ -15,10 +15,14 @@ We do that through specialized circuits designed to amplify the effects of certa
 
 ## Features of Ignis 0.1
 Characterization experiments to measure:
-* stochastic noise parameters such as `T1` and `T2`
+* stochastic noise parameters such as `T1`, `T2` and `T2*` (`T1Fitter`, `T2Fitter`, and `T2StarFitter`)
 * device interaction parameters such as `ZZ`
-* gate control errors (TODO: 要確認)
+* gate control errors such as error for the pulse and amplitude (`AmpCalFitter`, `AngleCalFitter`, `AmpCalCXFitter`, `AngleCalCXFitter`)
+Documente:
 https://qiskit.org/documentation/ignis/characterization.html
+
+Tutorial:
+https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/hamiltonian_and_gate_characterization.ipynb
 
 Randomized benchmarking:
 * Tools to general one- and two-qubit random Clifford sequences in parallel
