@@ -16,6 +16,18 @@ to be placed in sys.modules).
 ```
 https://cpython-test-docs.readthedocs.io/en/latest/library/importlib.html#importlib.reload
 
+**Why import star in Python is a bad idea** <br>
+Using import `*` in python programs is considered a bad habit because this way you are polluting your namespace, the import 8 statement imports all the functions and classes into your own namespace, which may clash with the functions you define or functions of other libraries that you import. Also it becomes very difficult at some times to say from which library does a particular function came from. The risk of overriding the variables/functions etc always persist with the import `*` practice.
+
+Below are some points about why import `*` should not be used:
+* Code Readability
+* It is always remains a mystery what is imported and cannot be found easily from which module a certain thing was imported that result in low code readability.
+* Polluting the namespace, import * imports all the functions and classes in your own namespace that may clash with the function and classes you define or function and classes of other libraries that you may import.
+* Concrete possibility of hiding bugs
+* Tools like pyflakes can’t be used to statically detect errors in the source code.
+Ref: <br>
+https://www.geeksforgeeks.org/why-import-star-in-python-is-a-bad-idea/
+
 # OOP
 ## Super function
 ```python
