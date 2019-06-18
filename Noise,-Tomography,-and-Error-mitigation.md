@@ -160,3 +160,20 @@ shots = 1500
 backend_result1 = qiskit.execute(circs, backend,
                                 shots=shots, noise_model=noise_model).result()
 ```
+
+## Measurement error mitigation
+```python
+# Import general libraries (needed for functions)
+import numpy as np
+import time
+
+# Import Qiskit classes
+import qiskit 
+from qiskit import QuantumRegister, QuantumCircuit, ClassicalRegister, Aer
+from qiskit.providers.aer import noise
+from qiskit.tools.visualization import plot_histogram
+
+# Import measurement calibration functions
+from qiskit.ignis.mitigation.measurement import (complete_meas_cal,
+                                                       CompleteMeasFitter, MeasurementFilter)
+```
