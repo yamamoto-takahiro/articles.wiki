@@ -25,6 +25,7 @@ Below are some points about why import `*` should not be used:
 * Polluting the namespace, import * imports all the functions and classes in your own namespace that may clash with the function and classes you define or function and classes of other libraries that you may import.
 * Concrete possibility of hiding bugs
 * Tools like pyflakes can’t be used to statically detect errors in the source code.
+
 Ref: <br>
 https://www.geeksforgeeks.org/why-import-star-in-python-is-a-bad-idea/
 
