@@ -41,10 +41,10 @@ from bzrlib import (
 import bzrlib.branch
 import bzrlib.transport
 ''')
+```
 Then 'foo, bar, baz' and 'bzrlib' will exist as lazy-loaded objects which will be replaced with a real object on first use.
 
-In general, it is best to only load modules in this way. This is because other objects (functions/classes/variables) are frequently used without accessing a member, which means we cannot tell they have been used.
-```
+In general, it is best to only load modules in this way. This is because other objects (functions/classes/variables) are frequently used without accessing a member, which means we cannot tell they have been used. <br>
 https://people.canonical.com/~mwh/bzrlibapi/bzrlib.lazy_import.html
 
 
