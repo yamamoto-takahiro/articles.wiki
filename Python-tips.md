@@ -29,6 +29,25 @@ Below are some points about why import `*` should not be used:
 Ref: <br>
 https://www.geeksforgeeks.org/why-import-star-in-python-is-a-bad-idea/
 
+## Lazy-importing
+```python
+from bzrlib.lazy_import import lazy_import
+lazy_import(globals(), '''
+from bzrlib import (
+    foo,
+    bar,
+    baz,
+    )
+import bzrlib.branch
+import bzrlib.transport
+''')
+Then 'foo, bar, baz' and 'bzrlib' will exist as lazy-loaded objects which will be replaced with a real object on first use.
+
+In general, it is best to only load modules in this way. This is because other objects (functions/classes/variables) are frequently used without accessing a member, which means we cannot tell they have been used.
+```
+https://people.canonical.com/~mwh/bzrlibapi/bzrlib.lazy_import.html
+
+
 # OOP
 ## Super function
 ```python
