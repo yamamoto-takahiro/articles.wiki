@@ -177,3 +177,55 @@ from qiskit.tools.visualization import plot_histogram
 from qiskit.ignis.mitigation.measurement import (complete_meas_cal,
                                                        CompleteMeasFitter, MeasurementFilter)
 ```
+
+## Quantum volume
+```python
+#Import general libraries (needed for functions)
+import numpy as np
+import matplotlib.pyplot as plt
+
+#Import Qiskit classes classes
+import qiskit
+from qiskit.providers.aer.noise import NoiseModel
+from qiskit.providers.aer.noise.errors.standard_errors import depolarizing_error, thermal_relaxation_error
+
+#Import the qv function.
+import qiskit.ignis.verification.quantum_volume as qv
+
+# qubit_lists: list of list of qubit subsets to generate QV circuits
+qubit_lists = [[0,1,3],[0,1,3,5],[0,1,3,5,7],[0,1,3,5,7,10]]
+# ntrials: Number of random circuits to create for each subset
+ntrials = 50
+
+qv_circs, qv_circs_nomeas = qv.qv_circuits(qubit_lists, ntrials)
+
+# pass the first trial of the nomeas through the transpiler to illustrate the circuit
+qv_circs_nomeas[0] = qiskit.compiler.transpile(qv_circs_nomeas[0], basis_gates=['u1','u2','u3','cx'])
+
+# The Unitary is an identity (with a global phase)
+backend = qiskit.Aer.get_backend('statevector_simulator')
+ideal_results = []
+for trial in range(ntrials):
+    print('Simulating trial %d'%trial)
+    ideal_results.append(qiskit.execute(qv_circs_nomeas[trial], backend=backend).result())
+
+qv_fitter = qv.QVFitter(qubit_lists=qubit_lists)
+qv_fitter.add_statevectors(ideal_results)
+
+noise_model = NoiseModel()
+p1Q = 0.002
+p2Q = 0.02
+noise_model.add_all_qubit_quantum_error(depolarizing_error(p1Q, 1), 'u2')
+noise_model.add_all_qubit_quantum_error(depolarizing_error(2*p1Q, 1), 'u3')
+noise_model.add_all_qubit_quantum_error(depolarizing_error(p2Q, 2), 'cx')
+#noise_model = None
+
+backend = qiskit.Aer.get_backend('qasm_simulator')
+basis_gates = ['u1','u2','u3','cx'] # use U,CX for now
+shots = 1024
+exp_results = []
+for trial in range(ntrials):
+    print('Running trial %d'%trial)
+    exp_results.append(qiskit.execute(qv_circs[trial], basis_gates=basis_gates, backend=backend, noise_model=noise_model, backend_options={'max_parallel_experiments': 0}).result())
+```
+https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/QV_overview.ipynb
