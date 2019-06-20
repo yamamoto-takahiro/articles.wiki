@@ -17,7 +17,7 @@ https://computational-chemistry.com/top/blog/2017/01/11/pople-style-basis-sets/
 https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Map%3A_Physical_Chemistry_for_the_Biosciences_(Chang)/14%3A_Spectroscopy/14.7%3A_Fluorescence_and_Phosphorescence
 
 
-# 
+# Radical
 open shell, 
 singlet, 
 organic molecules, 
@@ -26,6 +26,9 @@ Heisenberg model
 
 Organic Radical <br>
 https://www.sciencedirect.com/topics/chemistry/organic-radical
+
+17.1: Structure and reactivity of radical species <br>
+https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Book%3A_Organic_Chemistry_with_a_Biological_Emphasis_(Soderberg)/17%3A_Radical_reactions/17.1%3A_Structure_and_reactivity_of_radical_species
 
 Ferromagnetism of Organic Radical Crystals <br>
 https://iopscience.iop.org/article/10.1143/JJAP.33.5718/pdf
