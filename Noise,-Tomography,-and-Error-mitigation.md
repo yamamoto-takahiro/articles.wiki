@@ -229,3 +229,11 @@ for trial in range(ntrials):
     exp_results.append(qiskit.execute(qv_circs[trial], basis_gates=basis_gates, backend=backend, noise_model=noise_model, backend_options={'max_parallel_experiments': 0}).result())
 ```
 https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/QV_overview.ipynb
+
+`大規模量子計算機の実用化における統計的課題`
+http://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2018-01.pdf
+
+## Software to perform tomography
+`pyGSTi`
+A python implementation of Gate Set Tomography
+http://www.pygsti.info
