@@ -202,3 +202,6 @@ combinations('ABCD', 2)
 AB AC AD BC BD CD
 >>> 
 ```
+
+## Regular Expressions
+https://www.python-course.eu/python3_re.php
