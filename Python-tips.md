@@ -47,6 +47,9 @@ def parse_email():
 This way the email module will only be imported once, on the first invocation of `parse_email()`. <br>
 https://wiki.python.org/moin/PythonSpeed/PerformanceTips#head-c849d5d5d94bc3eacbff9d5746af4083443cf2ca
 
+### Use of `importlib`
+https://docs.python.org/3/library/importlib.html#importing-programmatically
+
 ```python
 from bzrlib.lazy_import import lazy_import
 lazy_import(globals(), '''
