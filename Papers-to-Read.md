@@ -1,3 +1,36 @@
+## 
+A short introduction to unitary 2-designs
+Olivia Di Matteo,
+https://glassnotes.github.io/OliviaDiMatteo_Unitary2Designs.pdf
+
+The Clifford group forms a unitary 3-design
+Zak Webb
+https://arxiv.org/abs/1510.02769
+
+Multiqubit Clifford groups are unitary 3-designs
+https://arxiv.org/abs/1510.02619
+
+`Random Quantum Circuits are Unitary Polynomial-Designs`
+Fernando G.S.L. Brandão1 Aram Harrow2 Michal Horodecki3
+http://fernandobrandao.org/randomcircuitsiqc.pdf
+
+The Design of Linear Algebra and Geometry
+David Hestenes
+http://geocalc.clas.asu.edu/pdf/DLAandG.pdf
+
+Unitary designs and codes
+https://arxiv.org/abs/0809.3813
+
+Near-linear construction of exact unitary 2-designs
+(Extended abstract)
+https://qipconference.org/2015/talks/154-Cleve.pdf
+
+EFFICIENT UNITARY DESIGNS
+WITH NEARLY TIME-INDEPENDENT HAMILTONIAN DYNAMICS
+http://aqis-conf.org/2017/wp-content/uploads/2017/09/D5_05_5B03_YoshifumiNakata.pdf
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.7.021006
+
+
 `Variational Quantum Computation of Excited States` <br>
 https://arxiv.org/abs/1805.08138
 
@@ -33,3 +66,5 @@ https://arxiv.org/pdf/hep-th/0506011v1.pdf
 `Environment-Assisted Quantum Walks in Photosynthetic Energy Transfer` <br>
 https://arxiv.org/abs/0805.2741
 
+Fault tolerant resource estimation of quantum random-access memories
+https://arxiv.org/abs/1902.01329
