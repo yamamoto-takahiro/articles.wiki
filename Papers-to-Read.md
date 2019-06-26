@@ -1,144 +1,138 @@
-## 
-Clifford Algebra: A visual introduction
+## Clifford Algebra, Geometric Algebra and Quantum theory
+Clifford Algebra: A visual introduction <br>
 https://slehar.wordpress.com/2014/03/18/clifford-algebra-a-visual-introduction/
 
-Analysis of Two-Player Quantum Games in an EPR Setting Using Clifford's Geometric Algebra
-James M. Chappell , Azhar Iqbal, Derek Abbott
+Analysis of Two-Player Quantum Games in an EPR Setting Using Clifford's Geometric Algebra <br>
+James M. Chappell , Azhar Iqbal, Derek Abbott <br>
 https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0029015&type=printable
 
-Geometric Algebra for Mathematics and Physics : a Unified Language 
-(Innovative Teaching of Mathematics with Geometric Algebra)
-Hestenes, David
+Geometric Algebra for Mathematics and Physics : a Unified Language <br>
+(Innovative Teaching of Mathematics with Geometric Algebra) <br>
+Hestenes, David <br>
 https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/25643/1/1378-2.pdf
 
-Clifford algebra, geometric algebra, and applications
-Douglas Lundholm, Lars Svensson
+Clifford algebra, geometric algebra, and applications <br>
+Douglas Lundholm, Lars Svensson <br>
 [Lecture note]
 https://arxiv.org/abs/0907.5356
 
-Applications of Clifford Algebras in Physics
-William E. Baylis
+Applications of Clifford Algebras in Physics <br>
+William E. Baylis <br>
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.496.327&rep=rep1&type=pdf
 
-Geometric Algebra in Quantum Information Processing
-Timothy F. Havel and Chris J. L. Doran
+Geometric Algebra in Quantum Information Processing <br>
+Timothy F. Havel and Chris J. L. Doran <br>
 https://www.csee.umbc.edu/~lomonaco/ams/specialpapers/havel/Havel.pdf
 
-A Child’s Guide to Spinors
+A Child’s Guide to Spinors <br>
 http://www.weylmann.com/spinor.pdf
 
-An introduction to spinors
+An introduction to spinors <br>
 https://arxiv.org/abs/1312.3824
 
-The Construction of Spinors in Geometric Algebra
+The Construction of Spinors in Geometric Algebra <br>
 https://arxiv.org/abs/math-ph/0403040
 
-A short introduction to unitary 2-designs
-Olivia Di Matteo,
+A short introduction to unitary 2-designs <br>
+Olivia Di Matteo, <br>
 https://glassnotes.github.io/OliviaDiMatteo_Unitary2Designs.pdf
 
-The Clifford group forms a unitary 3-design
-Zak Webb
+The Clifford group forms a unitary 3-design <br>
+Zak Webb <br>
 https://arxiv.org/abs/1510.02769
 
-Multiqubit Clifford groups are unitary 3-designs
+Multiqubit Clifford groups are unitary 3-designs <br>
 https://arxiv.org/abs/1510.02619
 
-`Random Quantum Circuits are Unitary Polynomial-Designs`
-Fernando G.S.L. Brandão1 Aram Harrow2 Michal Horodecki3
+`Random Quantum Circuits are Unitary Polynomial-Designs` <br>
+Fernando G.S.L. Brandão, Aram Harrow, Michal Horodecki <br>
 http://fernandobrandao.org/randomcircuitsiqc.pdf
 
-The Design of Linear Algebra and Geometry
-David Hestenes
+The Design of Linear Algebra and Geometry <br>
+David Hestenes <br>
 http://geocalc.clas.asu.edu/pdf/DLAandG.pdf
 
-Unitary designs and codes
+Unitary designs and codes <br>
 https://arxiv.org/abs/0809.3813
 
-Near-linear construction of exact unitary 2-designs
-(Extended abstract)
+Near-linear construction of exact unitary 2-designs <br>
+(Extended abstract) <br>
 https://qipconference.org/2015/talks/154-Cleve.pdf
 
-EFFICIENT UNITARY DESIGNS
-WITH NEARLY TIME-INDEPENDENT HAMILTONIAN DYNAMICS
-http://aqis-conf.org/2017/wp-content/uploads/2017/09/D5_05_5B03_YoshifumiNakata.pdf
+EFFICIENT UNITARY DESIGNS WITH NEARLY TIME-INDEPENDENT HAMILTONIAN DYNAMICS <br>
+http://aqis-conf.org/2017/wp-content/uploads/2017/09/D5_05_5B03_YoshifumiNakata.pdf <br>
 https://journals.aps.org/prx/pdf/10.1103/PhysRevX.7.021006
 
-Towards a Quantum Geometry: Groupoids, Clifford algebras and Shadow Manifolds.
+Towards a Quantum Geometry: Groupoids, Clifford algebras and Shadow Manifolds. <br>
 https://www.cs.ox.ac.uk/quantum/talksarchive/clap2/clap2-basilhiley.pdf
 
-Geometry of the Standard Model of Quantum Physics
-Claude Daviau1, Jacques Bertrand2
+Geometry of the Standard Model of Quantum Physics <br>
+Claude Daviau, Jacques Bertrand <br>
 https://pdfs.semanticscholar.org/bb46/6fd6d0c7f4796e8f5b45d863f5f0b54d34e7.pdf
 
-A Clifford algebraic analysis gives mathematical explanation of quantization of quantum theory and delineates a model of quantum reality in which information, primitive cognition entities and a principle of existence are intrinsically represented ab initio*
+A Clifford algebraic analysis gives mathematical explanation of quantization of quantum theory and delineates a model of quantum reality in which information, primitive cognition entities and a principle of existence are intrinsically represented ab initio <br>
 https://file.scirp.org/pdf/WJNS_2013071910551255.pdf
 
-Spacetime Algebra and Electron Physics
-https://www.sciencedirect.com/science/article/pii/S1076567008701587
-http://geometry.mrao.cam.ac.uk/wp-content/uploads/2015/02/96ElectronReview.pdf
+Spacetime Algebra and Electron Physics <br>
+https://www.sciencedirect.com/science/article/pii/S1076567008701587 <br>
+http://geometry.mrao.cam.ac.uk/wp-content/uploads/2015/02/96ElectronReview.pdf <br>
 https://arxiv.org/abs/quant-ph/0509178
 
-Quantum computing, quantum games and geometric algebra.
-JM Chappell
-https://digital.library.adelaide.edu.au/dspace/bitstream/2440/71851/8/02whole.pdf
+Quantum computing, quantum games and geometric algebra. <br>
+JM Chappell <br>
+https://digital.library.adelaide.edu.au/dspace/bitstream/2440/71851/8/02whole.pdf <br>
 https://digital.library.adelaide.edu.au/dspace/bitstream/2440/71851/9/01front.pdf
 
-Clifford algebras, Fourier transforms and quantum mechanics
-Hendrik De Bie
+Clifford algebras, Fourier transforms and quantum mechanics <br>
+Hendrik De Bie <br>
 https://arxiv.org/abs/1209.6434
 
-The Design of Linear Algebra and Geometry
-David Hestenes
+The Design of Linear Algebra and Geometry <br>
+David Hestenes <br>
 http://geocalc.clas.asu.edu/pdf/DLAandG.pdf
 
-Clifford algebras, Fourier transforms and quantum mechanics
-H. De Bie
-https://arxiv.org/abs/1209.6434v1
-
-Geometric Algebra Methods in Quantum Information Processing by NMR Spectroscopy
+Geometric Algebra Methods in Quantum Information Processing by NMR Spectroscopy <br>
 http://web.mit.edu/tfhavel/www/Public/clifford.pdf
 
-The Clifford Algebra approach to Quantum Mechanics A: The Schroedinger and Pauli Particles
-B.J.Hiley, R.E.Callaghan
+The Clifford Algebra approach to Quantum Mechanics A: The Schroedinger and Pauli Particles <br>
+B.J.Hiley, R.E.Callaghan <br>
 https://arxiv.org/abs/1011.4031
 
-The Clifford Algebra Approach to Quantum Mechanics B: The Dirac Particle and its relation to the Bohm Approach.
+The Clifford Algebra Approach to Quantum Mechanics B: The Dirac Particle and its relation to the Bohm Approach. <br>
 http://www.bbk.ac.uk/tpru/BasilHiley/CliffordDiracBohm.pdf
 
-Transformational principles latent in the theory of CLIFFORD ALGEBRAS
+Transformational principles latent in the theory of CLIFFORD ALGEBRAS <br>
 https://www.reed.edu/physics/faculty/wheeler/documents/Miscellaneous%20Math/Clifford%20Algebra.pdf
 
-On the Logical Origins of Quantum Mechanics Demonstrated By Using Clifford Algebra: A Proof that Quantum Interference Arises in a Clifford Algebraic Formulation of Quantum Mechanics
+On the Logical Origins of Quantum Mechanics Demonstrated By Using Clifford Algebra: A Proof that Quantum Interference Arises in a Clifford Algebraic Formulation of Quantum Mechanics <br>
 https://philarchive.org/archive/CONOTL
 
-Variational Quantum Fidelity Estimation
+Variational Quantum Fidelity Estimation <br>
 https://arxiv.org/abs/1906.09253
 
-Quantum Computation of Electronic Transitions Using a Variational Quantum Eigensolver
-QC Ware
-https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.230401
+Quantum Computation of Electronic Transitions Using a Variational Quantum Eigensolver <br>
+QC Ware <br>
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.230401 <br>
 https://arxiv.org/abs/1901.01234
 
-Simulating quantum many-body dynamics on a current digital quantum computer
+Simulating quantum many-body dynamics on a current digital quantum computer <br>
 https://arxiv.org/abs/1906.06343
 
-
-Digital-analog quantum algorithm for the quantum Fourier transform
+Digital-analog quantum algorithm for the quantum Fourier transform <br>
 https://arxiv.org/abs/1906.07635
 
-A complete basis of generalized Bell states
+A complete basis of generalized Bell states <br>
 https://iopscience.iop.org/article/10.1088/1367-2630/11/1/013006
 
-Generalized Bell States and Quantum Teleportation
+Generalized Bell States and Quantum Teleportation <br>
 https://arxiv.org/abs/quant-ph/0106018
 
-Exponential separation between shallow quantum circuits and unbounded fan-in shallow classical circuits
-https://arxiv.org/abs/1906.08890
+Exponential separation between shallow quantum circuits and unbounded fan-in shallow classical circuits <br>
+https://arxiv.org/abs/1906.08890 <br>
 http://delivery.acm.org/10.1145/3320000/3316404/stoc19main-p402-p.pdf?ip=115.65.201.129&id=3316404&acc=OPEN&key=4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E6D218144511F3437&__acm__=1561530760_857d7c0069c3ba399036a0e742070120
 
-Hybrid Quantum/Classical Derivative Theory: Analytical Gradients and Excited-State Dynamics for the Multistate Contracted Variational Quantum Eigensolver
-QC ware
+Hybrid Quantum/Classical Derivative Theory: Analytical Gradients and Excited-State Dynamics for the Multistate Contracted Variational Quantum Eigensolver <br>
+QC ware <br>
 https://arxiv.org/abs/1906.08728
 
 `Variational Quantum Computation of Excited States` <br>
