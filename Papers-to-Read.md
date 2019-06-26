@@ -24,6 +24,15 @@ Geometric Algebra in Quantum Information Processing
 Timothy F. Havel and Chris J. L. Doran
 https://www.csee.umbc.edu/~lomonaco/ams/specialpapers/havel/Havel.pdf
 
+A Child’s Guide to Spinors
+http://www.weylmann.com/spinor.pdf
+
+An introduction to spinors
+https://arxiv.org/abs/1312.3824
+
+The Construction of Spinors in Geometric Algebra
+https://arxiv.org/abs/math-ph/0403040
+
 A short introduction to unitary 2-designs
 Olivia Di Matteo,
 https://glassnotes.github.io/OliviaDiMatteo_Unitary2Designs.pdf
@@ -82,6 +91,55 @@ https://arxiv.org/abs/1209.6434
 The Design of Linear Algebra and Geometry
 David Hestenes
 http://geocalc.clas.asu.edu/pdf/DLAandG.pdf
+
+Clifford algebras, Fourier transforms and quantum mechanics
+H. De Bie
+https://arxiv.org/abs/1209.6434v1
+
+Geometric Algebra Methods in Quantum Information Processing by NMR Spectroscopy
+http://web.mit.edu/tfhavel/www/Public/clifford.pdf
+
+The Clifford Algebra approach to Quantum Mechanics A: The Schroedinger and Pauli Particles
+B.J.Hiley, R.E.Callaghan
+https://arxiv.org/abs/1011.4031
+
+The Clifford Algebra Approach to Quantum Mechanics B: The Dirac Particle and its relation to the Bohm Approach.
+http://www.bbk.ac.uk/tpru/BasilHiley/CliffordDiracBohm.pdf
+
+Transformational principles latent in the theory of CLIFFORD ALGEBRAS
+https://www.reed.edu/physics/faculty/wheeler/documents/Miscellaneous%20Math/Clifford%20Algebra.pdf
+
+On the Logical Origins of Quantum Mechanics Demonstrated By Using Clifford Algebra: A Proof that Quantum Interference Arises in a Clifford Algebraic Formulation of Quantum Mechanics
+https://philarchive.org/archive/CONOTL
+
+Variational Quantum Fidelity Estimation
+https://arxiv.org/abs/1906.09253
+
+Quantum Computation of Electronic Transitions Using a Variational Quantum Eigensolver
+QC Ware
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.230401
+https://arxiv.org/abs/1901.01234
+
+Simulating quantum many-body dynamics on a current digital quantum computer
+https://arxiv.org/abs/1906.06343
+
+
+Digital-analog quantum algorithm for the quantum Fourier transform
+https://arxiv.org/abs/1906.07635
+
+A complete basis of generalized Bell states
+https://iopscience.iop.org/article/10.1088/1367-2630/11/1/013006
+
+Generalized Bell States and Quantum Teleportation
+https://arxiv.org/abs/quant-ph/0106018
+
+Exponential separation between shallow quantum circuits and unbounded fan-in shallow classical circuits
+https://arxiv.org/abs/1906.08890
+http://delivery.acm.org/10.1145/3320000/3316404/stoc19main-p402-p.pdf?ip=115.65.201.129&id=3316404&acc=OPEN&key=4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E6D218144511F3437&__acm__=1561530760_857d7c0069c3ba399036a0e742070120
+
+Hybrid Quantum/Classical Derivative Theory: Analytical Gradients and Excited-State Dynamics for the Multistate Contracted Variational Quantum Eigensolver
+QC ware
+https://arxiv.org/abs/1906.08728
 
 `Variational Quantum Computation of Excited States` <br>
 https://arxiv.org/abs/1805.08138
