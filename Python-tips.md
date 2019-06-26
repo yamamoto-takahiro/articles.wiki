@@ -208,3 +208,30 @@ AB AC AD BC BD CD
 
 ## Regular Expressions
 https://www.python-course.eu/python3_re.php
+
+## Unit test
+```python
+import unittest
+
+class TestStringMethods(unittest.TestCase):
+    def test_method(self):
+        ...
+        self.assertEqual(obj1, obj2)
+        self.assertAlmostEqual(obj1, obj2, places=6)
+        self.assertListEqual(obj1, obj2)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+A testcase is created by subclassing unittest.TestCase. 
+The three individual tests are defined with methods whose names start with the letters `test`. 
+This naming convention informs the test runner about which methods represent tests.
+
+```shell
+python -m unittest -v test_module
+```
+Passing the `-v` option to your test script will instruct `unittest.main()` to enable a higher level of verbosity.
+
+Ref: <br>
+https://docs.python.org/3/library/unittest.html
