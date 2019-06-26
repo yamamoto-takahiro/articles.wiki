@@ -228,6 +228,8 @@ A testcase is created by subclassing unittest.TestCase.
 The three individual tests are defined with methods whose names start with the letters `test`. 
 This naming convention informs the test runner about which methods represent tests.
 
+The final block shows a simple way to run the tests. `unittest.main()` provides a command-line interface to the test script. 
+
 ```shell
 python -m unittest -v test_module
 ```
