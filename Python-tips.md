@@ -213,7 +213,7 @@ https://www.python-course.eu/python3_re.php
 ```python
 import unittest
 
-class TestStringMethods(unittest.TestCase):
+class TestMyClass(unittest.TestCase):
     def test_method(self):
         ...
         self.assertEqual(obj1, obj2)
@@ -234,6 +234,17 @@ The final block shows a simple way to run the tests. `unittest.main()` provides 
 python -m unittest -v test_module
 ```
 Passing the `-v` option to your test script will instruct `unittest.main()` to enable a higher level of verbosity.
+
+```python
+import unittest
+
+class TestMyClass(unittest.TestCase):
+    def setUp(self):
+        ...
+
+    def test_method(self):
+        ...
+```
 
 Ref: <br>
 https://docs.python.org/3/library/unittest.html
