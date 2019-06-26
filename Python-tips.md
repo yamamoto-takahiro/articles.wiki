@@ -228,6 +228,11 @@ A testcase is created by subclassing unittest.TestCase.
 The three individual tests are defined with methods whose names start with the letters `test`. 
 This naming convention informs the test runner about which methods represent tests.
 
+`assertAlmostEqual` has an additional parameter place which takes the number of decimal places up to which the number will be rounded of too. 
+By default `places=7` which makes the above two floats not equal.
+
+For more precise calculations 4th parameter `delta` can also be added which ensures difference between first and second must be less or equal to `delta`. Default value for `delta` is 0.
+
 The final block shows a simple way to run the tests. `unittest.main()` provides a command-line interface to the test script. 
 
 ```shell
