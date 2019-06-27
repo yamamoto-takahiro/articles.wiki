@@ -206,6 +206,9 @@ AB AC AD BC BD CD
 >>> 
 ```
 
+## Set
+https://realpython.com/python-sets/
+
 ## Regular Expressions
 https://www.python-course.eu/python3_re.php
 
