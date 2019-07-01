@@ -256,3 +256,6 @@ class TestMyClass(unittest.TestCase):
 
 Ref: <br>
 https://docs.python.org/3/library/unittest.html
+
+## Enum
+https://docs.python.org/3/library/enum.html#creating-an-enum
