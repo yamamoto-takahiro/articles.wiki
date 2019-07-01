@@ -154,6 +154,15 @@ https://journals.aps.org/prx/abstract/10.1103/PhysRevX.6.031045
 `Quantum Computing Without Wavefunctions: Time-Dependent Density Functional Theory for Universal Quantum Computation` <br>
 https://www.nature.com/articles/srep00391
 
+`Computational Investigations of the Lithium Superoxide Dimer Rearrangement on Noisy Quantum Devices` <br>
+https://arxiv.org/abs/1906.10675
+
+`Reachability Deficits in Quantum Approximate Optimization` <br>
+https://arxiv.org/abs/1906.11259
+
+`Phase space simulation method for quantum computation with magic states on qubits` <br>
+https://arxiv.org/abs/1905.05374
+
 `Implementing smooth functions of a Hermitian matrix on a quantum computer` <br>
 S. Subramanian, S. Brierley, R. Jozsa <br>
 https://arxiv.org/abs/1806.06885
