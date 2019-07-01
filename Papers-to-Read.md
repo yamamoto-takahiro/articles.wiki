@@ -154,6 +154,9 @@ https://journals.aps.org/prx/abstract/10.1103/PhysRevX.6.031045
 `Quantum Computing Without Wavefunctions: Time-Dependent Density Functional Theory for Universal Quantum Computation` <br>
 https://www.nature.com/articles/srep00391
 
+Iterative qubit coupled cluster method: A systematic approach to the full-CI limit in quantum chemistry calculations on NISQ devices
+https://arxiv.org/abs/1906.11192
+
 `Computational Investigations of the Lithium Superoxide Dimer Rearrangement on Noisy Quantum Devices` <br>
 https://arxiv.org/abs/1906.10675
 
@@ -179,5 +182,8 @@ https://arxiv.org/pdf/hep-th/0506011v1.pdf
 `Environment-Assisted Quantum Walks in Photosynthetic Energy Transfer` <br>
 https://arxiv.org/abs/0805.2741
 
-Fault tolerant resource estimation of quantum random-access memories
+Fault tolerant resource estimation of quantum random-access memories <br>
 https://arxiv.org/abs/1902.01329
+
+Analyzing feature space via Pauli decomposition for quantum classifier <br>
+https://arxiv.org/abs/1906.10467
