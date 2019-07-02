@@ -24,7 +24,7 @@ There are two Linux C/C++ library types that can be created. Those are Static li
 Normally package files will place ".so" files in `/lib` or `/usr/lib` when installing.
 
 ```shell
-$ cd qulacs
+$ cd qulacs/bin
 $ ls
 qulacs.cpython-37m-darwin.so
 ```
