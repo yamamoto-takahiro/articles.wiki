@@ -67,8 +67,30 @@ Then 'foo, bar, baz' and 'bzrlib' will exist as lazy-loaded objects which will b
 In general, it is best to only load modules in this way. This is because other objects (functions/classes/variables) are frequently used without accessing a member, which means we cannot tell they have been used. <br>
 https://people.canonical.com/~mwh/bzrlibapi/bzrlib.lazy_import.html
 
-
 # OOP
+## hashable and immutable
+An object is hashable if it 
+* has a hash value which never changes during its lifetime (it needs a `__hash__()` method) 
+* can be compared to other objects (it needs an `__eq__()` method). 
+
+Hashable objects which compare equal must have the same hash value.
+
+Hashability makes an object usable as a dictionary key and a set member, because these data structures use the hash value internally.
+
+Most of Python’s immutable built-in objects are hashable; mutable containers (such as lists or dictionaries) are not; immutable containers (such as tuples and frozensets) are only hashable if their elements are hashable. 
+Objects which are instances of user-defined classes are hashable by default. They all compare unequal (except with themselves), and their hash value is derived from their `id()`.
+
+Ref: <br>
+https://docs.python.org/3/glossary.html#term-hashable
+
+Called by built-in function `hash()` and for operations on members of hashed collections including `set`, `frozenset`, and `dict. __hash__()` should return an integer. 
+The only required property is that objects which compare equal have the same hash value; it is advised to mix together the hash values of the components of the object that also play a part in comparison of objects by packing them into a tuple and hashing the tuple. 
+
+If a class does not define an `__eq__()` method it should not define a `__hash__()` operation either; if it defines `__eq__()` but not `__hash__()`, its instances will not be usable as items in hashable collections. 
+
+Ref: <br>
+https://docs.python.org/3/reference/datamodel.html#object.__hash__
+
 ## Super function
 ```python
 class MyParentClass():
