@@ -12,6 +12,9 @@ https://computational-chemistry.com/top/blog/2015/11/11/select_basis_set/
 `Pople 型基底関数` <br>
 https://computational-chemistry.com/top/blog/2017/01/11/pople-style-basis-sets/
 
+`Constructing molecular orbitals from atomic orbitals` <br>
+https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Book%3A_Inorganic_Chemistry_(Wikibook)/Chapter_02%3A_Molecular_Orbital_Theory/2.01%3A_Constructing_molecular_orbitals_from_atomic_orbitals
+
 # Fluorescence and Phosphorescence
 `Franck-Condon principle` <br>
 https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Map%3A_Physical_Chemistry_for_the_Biosciences_(Chang)/14%3A_Spectroscopy/14.7%3A_Fluorescence_and_Phosphorescence
