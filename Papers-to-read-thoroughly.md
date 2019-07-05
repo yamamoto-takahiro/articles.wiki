@@ -1,5 +1,5 @@
 KAK decomposition: <br>
-Minimal Universal Two-Qubit CNOT-based Circuits
+Minimal Universal Two-Qubit CNOT-based Circuits <br>
 https://arxiv.org/abs/quant-ph/0308033
 
 An Arbitrary Two-qubit Computation In 23 Elementary Gates <br>
