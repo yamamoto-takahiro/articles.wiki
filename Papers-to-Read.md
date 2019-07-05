@@ -6,6 +6,21 @@ Analysis of Two-Player Quantum Games in an EPR Setting Using Clifford's Geometri
 James M. Chappell , Azhar Iqbal, Derek Abbott <br>
 https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0029015&type=printable
 
+Exact and Approximate Unitary 2-Designs and their Application to Fidelity Estimation <br>
+https://arxiv.org/pdf/quant-ph/0606161.pdf
+
+Gaining Information About a Quantum Channel Via Twirling <br>
+https://uwspace.uwaterloo.ca/bitstream/handle/10012/3828/uw-ethesis.pdf;sequence=1
+
+Distribution of bipartite entanglement for random pure states <br>
+https://hal.archives-ouvertes.fr/hal-00171264/document
+
+Global entanglement in multiparticle systems
+https://arxiv.org/abs/quant-ph/0108104
+
+An observable measure of entanglement for pure states of multi-qubit systems <br>
+https://arxiv.org/abs/quant-ph/0305094
+
 Geometric Algebra for Mathematics and Physics : a Unified Language <br>
 (Innovative Teaching of Mathematics with Geometric Algebra) <br>
 Hestenes, David <br>
