@@ -1,3 +1,13 @@
+KAK decomposition: <br>
+Minimal Universal Two-Qubit CNOT-based Circuits
+https://arxiv.org/abs/quant-ph/0308033
+
+An Arbitrary Two-qubit Computation In 23 Elementary Gates <br>
+https://arxiv.org/abs/quant-ph/0211002
+
+An Introduction to Cartan’s KAK Decomposition for QC Programmers <br>
+https://arxiv.org/abs/quant-ph/0507171
+
 `Solving strongly correlated electron models on a quantum computer` <br>
 https://arxiv.org/abs/1506.05135
 
