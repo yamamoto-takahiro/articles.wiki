@@ -33,3 +33,10 @@ Then you need to 'force' push the old reference.
 See also: `How to undo (almost) anything with Git`
 https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/
 
+## Edit commit message `--amend`
+```shell
+$ git commit --amend
+```
+
+To escape the text editor window to save the commit message, 
+Press `esc` and `:wq` (`w` for write and `q` for quit)
