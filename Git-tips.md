@@ -40,3 +40,10 @@ $ git commit --amend
 
 To escape the text editor window to save the commit message, 
 Press `esc` and `:wq` (`w` for write and `q` for quit)
+
+Useful `vim` commands:
+* Press `i` for insert mode
+* `:q!` - to trash all changes
+* `u` - to undo the last the command and U to undo the whole line
+
+https://coderwall.com/p/adv71w/basic-vim-commands-for-getting-started
