@@ -237,3 +237,19 @@ http://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2018-01.pdf
 `pyGSTi`
 A python implementation of Gate Set Tomography
 http://www.pygsti.info
+
+Grove (Histogram based Tomography) <br>
+https://grove-docs.readthedocs.io/en/latest/tomography.html#introduction
+* ‘super-ket’ notation
+* readout fidelity (confusion rate matrix)
+* state tomography
+* process tomography (Choi-matrix)
+* Fidelity (Bures-angle, trace distance, diamond distance)
+
+Universal Quantum Gate Set Approaching Fault-Tolerant Thresholds with Superconducting Qubits <br>
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.109.060501
+
+Gate set tomography and beyond (Slide) <br>
+Blume-Kohout <br>
+https://www.osti.gov/servlets/purl/1345878
+* gate fidelity (diamond distance)
