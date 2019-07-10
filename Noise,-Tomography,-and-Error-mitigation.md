@@ -238,6 +238,16 @@ http://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2018-01.pdf
 A python implementation of Gate Set Tomography
 http://www.pygsti.info
 
+## Documents
+pyQuil <br>
+* pure-state, mixed-state
+* coherent error, incoherent error
+* toy model of incoherent error (interaction with env.) and Krause operator
+* noisy gate simulation (repeated execution)
+* amplitude damping, dephasing of CZ-gate and Z-moments for Bell-state, decoherence
+* readout error (classical readout bit-flip error, T1-readout error)
+http://docs.rigetti.com/en/stable/noise.html
+
 Grove (Histogram based Tomography) <br>
 https://grove-docs.readthedocs.io/en/latest/tomography.html#introduction
 * ‘super-ket’ notation
