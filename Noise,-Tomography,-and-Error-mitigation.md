@@ -263,3 +263,24 @@ Gate set tomography and beyond (Slide) <br>
 Blume-Kohout <br>
 https://www.osti.gov/servlets/purl/1345878
 * gate fidelity (diamond distance)
+
+## Error mitigation methods
+`Efficient Variational Quantum Simulator Incorporating Active Error Minimization` <br>
+Ying Li and Simon C. Benjamin <br>
+
+`Practical Quantum Error Mitigation for Near-Future Applicaitons` <br>
+(Endo, Benjamin, and Li) <br>
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.031027
+
+`Error mitigation for short-depth quantum circuits` <br>
+(Temme, Bravyi, and Gambetta) <br>
+
+`Hardware-efficient Variational Quantum Eigensolver for Small Molecules and Quantum Magnets` <br>
+(Kandala et al.) <br>
+
+`Decoding quantum errors with subspace expansions` <br>
+(McClean et al.) <br>
+
+`Computation of Molecular Spectra on a Quantum Processor with an Error-Resilient Algorithm` <br>
+(Colless et al.) <br>
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.011021
