@@ -265,6 +265,16 @@ https://www.osti.gov/servlets/purl/1345878
 * gate fidelity (diamond distance)
 
 ## Error mitigation methods
+`Extending the computational reach of a noisy superconducting quantum processor` <br>
+Kandala, Temme, Corcoles, Mezzacapo, Chow, Gambetta <br>
+https://arxiv.org/abs/1805.04492
+
+`Error mitigation for short-depth quantum circuits` <br>
+(Temme, Bravyi, and Gambetta) <br>
+https://arxiv.org/pdf/1612.02058.pdf
+* Extrapolation to the zero noise limit by application of Richardson's deferred approach (under assumption of weak and time-constant noise)
+* Cancelling of errors by resampling quasi-probability-distributed randomized circuits (tolerate stronger noise, but requires detailed knowledge of the noise model)
+
 `Efficient Variational Quantum Simulator Incorporating Active Error Minimization` <br>
 Ying Li and Simon C. Benjamin <br>
 
@@ -272,8 +282,7 @@ Ying Li and Simon C. Benjamin <br>
 (Endo, Benjamin, and Li) <br>
 https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.031027
 
-`Error mitigation for short-depth quantum circuits` <br>
-(Temme, Bravyi, and Gambetta) <br>
+
 
 `Hardware-efficient Variational Quantum Eigensolver for Small Molecules and Quantum Magnets` <br>
 (Kandala et al.) <br>
@@ -284,3 +293,11 @@ https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.031027
 `Computation of Molecular Spectra on a Quantum Processor with an Error-Resilient Algorithm` <br>
 (Colless et al.) <br>
 https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.011021
+
+`Application of sermonic marginal constraints to hybrid quantum algorithms` <br>
+Rubin <br>
+
+`Generalized canonical purification for density matrix minimization` <br>
+
+`QVECTOR`
+Johnson, Romero, ... ,AAG <br>
