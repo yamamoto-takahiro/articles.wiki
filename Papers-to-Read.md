@@ -1,3 +1,9 @@
+Quantum computation of molecular vibrations <br>
+https://arxiv.org/abs/1811.04069
+
+Quantum algorithm for calculating molecular vibronic spectra <br>
+https://arxiv.org/abs/1812.10495
+
 ## Clifford Algebra, Geometric Algebra and Quantum theory
 Clifford Algebra: A visual introduction <br>
 https://slehar.wordpress.com/2014/03/18/clifford-algebra-a-visual-introduction/
