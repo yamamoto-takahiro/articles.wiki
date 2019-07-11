@@ -73,6 +73,10 @@ Rubin <br>
 
 `Generalized canonical purification for density matrix minimization` <br>
 
+`A simplified density matrix minimization for linear scaling self-consistent field theory` <br>
+https://www.asc.ohio-state.edu/wilkins.5/computing/challacombe.ps.gz <br>
+challacombe.pdf
+
 The use of the idenpotency property of the density matrix and minimization algorithm for purifying the mixed state DM (due to the effect of noise)
 
 
