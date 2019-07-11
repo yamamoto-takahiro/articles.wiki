@@ -21,8 +21,18 @@ Characterization experiments to measure:
 Documente:
 https://qiskit.org/documentation/ignis/characterization.html
 
+## Error model and noise characterization
 Tutorial:
-https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/hamiltonian_and_gate_characterization.ipynb
+* https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/hamiltonian_and_gate_characterization.ipynb
+* https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/hamiltonian.ipynb
+* https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/coherence-overview.ipynb
+
+## Tomography
+* https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/tomography-overview.ipynb
+* https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/repetition_code.ipynb
+
+## Error mitigation
+* https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/measurement_error_mitigation.ipynb
 
 Randomized benchmarking:
 * Tools to general one- and two-qubit random Clifford sequences in parallel
@@ -53,6 +63,10 @@ Ref:
 `Qiskit Ignis: A Framework for Characterizing and Mitigating Noise in Quantum Devices` <br>
 https://medium.com/qiskit/qiskit-ignis-a-framework-for-characterizing-and-mitigating-noise-in-quantum-devices-691d0459cab9
 
+## Quantum Volume
+Tutorial on QV
+* https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/QV_overview.ipynb
+
 ## Randomized benchmarking 
 RB is a procedure where random sequences of Clifford gates are applied to the qubit and the decay of qubit population in the ground state versus the number of gates is a simple way to measure gate error. 
 This is the same procedure used at IBM Q to report our gate errors. 
@@ -61,7 +75,8 @@ It measures the error per Clifford gate or `EPC`, which is the error averaged ov
 Ignis provides tools to convert from the Clifford error to the gate error. (TODO: 手法要確認)
 
 Tutorial on RB: 
-https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/randomized_benchmarking.ipynb
+* https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/randomized_benchmarking.ipynb
+* https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/RB_overview.ipynb
 
 ```python
 # generate a set of RB circuits. 
@@ -82,6 +97,8 @@ rbfit.add_data(job.result())
 # get the plot
 ```
 
+
+## Misc
 TODO:
 * `Error Mitigation for Short-Depth Quantum Circuits` (https://arxiv.org/abs/1612.02058)
 * `Extending the computational reach of a noisy superconducting quantum processor` (https://arxiv.org/abs/1805.04492)
@@ -89,7 +106,6 @@ TODO:
 
 `Qiskit: Randomized Benchmarking` <br>
 https://github.com/Qiskit/qiskit-tutorials/blob/master/qiskit/ignis/randomized_benchmarking.ipynb
-
 
 `Quantum Tomography Overview` <br>
 https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/tomography-overview.ipynb
