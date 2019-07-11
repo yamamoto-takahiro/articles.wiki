@@ -34,18 +34,63 @@ Tutorial:
 ## Error mitigation
 * https://github.com/Qiskit/qiskit-tutorials/blob/master/community/ignis/measurement_error_mitigation.ipynb
 
-Randomized benchmarking:
+Methods: <br>
+`Extending the computational reach of a noisy superconducting quantum processor` <br>
+Kandala, Temme, Corcoles, Mezzacapo, Chow, Gambetta <br>
+https://arxiv.org/abs/1805.04492
+
+`Error mitigation for short-depth quantum circuits` <br>
+(Temme, Bravyi, and Gambetta) <br>
+https://arxiv.org/abs/1612.02058
+
+* Extrapolation to the zero noise limit by application of Richardson's deferred approach (under assumption of weak and time-constant noise)
+* Cancelling of errors by resampling quasi-probability-distributed randomized circuits (tolerate stronger noise, but requires detailed knowledge of the noise model)
+
+`Efficient Variational Quantum Simulator Incorporating Active Error Minimization` <br>
+Ying Li and Simon C. Benjamin <br>
+https://journals.aps.org/prx/abstract/10.1103/PhysRevX.7.021050
+
+`Practical Quantum Error Mitigation for Near-Future Applicaitons` <br>
+(Endo, Benjamin, and Li) <br>
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.031027
+
+Cancelling of errors by resampling quasi-probability-distributed randomized circuits (tolerate stronger noise, but requires detailed knowledge of the noise model)
+
+`Decoding quantum errors with subspace expansions` <br>
+(McClean et al.) <br>
+https://arxiv.org/abs/1903.05786
+
+`Computation of Molecular Spectra on a Quantum Processor with an Error-Resilient Algorithm` <br>
+(Colless et al.) <br>
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.011021
+
+(At least)Partial mitigation of stochastic, incoherent errors (dephasing or amplitude damping) by quantum subspace expansion (QSE),
+
+The complete linear-response expansion is able to mitigate incoherent errors for which the bare VQE algorithm is unable to compensate and produces a reduction in the energy estimate error of almost 2 orders of magnitude over the entire range.
+
+`Application of sermonic marginal constraints to hybrid quantum algorithms` <br>
+Rubin <br>
+
+`Generalized canonical purification for density matrix minimization` <br>
+
+The use of the idenpotency property of the density matrix and minimization algorithm for purifying the mixed state DM (due to the effect of noise)
+
+
+`QVECTOR`
+Johnson, Romero, ... ,AAG <br>
+
+## Randomized benchmarking:
 * Tools to general one- and two-qubit random Clifford sequences in parallel
 * Analysis of the data to determine average gate error (TODO: 要確認)
 https://qiskit.org/documentation/ignis/randomized_benchmarking.html
 https://qiskit.org/documentation/ignis/quantum_volume.html
 
-State and Process Tomography:
+## State and Process Tomography:
 * Ignis tools generate all the required circuits given the circuit-under-test by appending and prepending new sets of gates
 * Tools to analyze the output of these circuits to reconstruct the state/process (TODO: 手法要確認)
 https://qiskit.org/documentation/ignis/tomography.html
 
-Measurement Error Mitigation:
+## Measurement Error Mitigation:
 * Tools to generate the circuits and analysis to construct a measurement calibration (TODO: 手法要確認)
 * Filter object that can be applied to results to mitigate measurement errors (TODO: 手法要確認)
 https://qiskit.org/documentation/ignis/measurement_calibration.html
