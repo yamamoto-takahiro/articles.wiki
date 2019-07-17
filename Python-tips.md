@@ -127,6 +127,40 @@ a[start:stop:step]
 # is equivalent to
 a[slice(start, stop, step)]
 ```
+
+# `*args` and `**kwargs`
+## `*args`
+`*args` is used to send a *non-keyworded* variable length argument list to the function.
+```python
+# first with *args
+>>> args = ("two", 3, 5)
+>>> test_args_kwargs(*args)
+arg1: two
+arg2: 3
+arg3: 5
+```
+
+## `**kwargs`
+`**kwargs` allows you to pass keyworded variable length of arguments to a function. 
+You should use `**kwargs` if you want to handle named arguments in a function. 
+```python
+# now with **kwargs:
+>>> kwargs = {"arg3": 3, "arg2": "two", "arg1": 5}
+>>> test_args_kwargs(**kwargs)
+arg1: 5
+arg2: two
+arg3: 3
+```
+
+### Order of using *args **kwargs and formal args
+If you want to use all three of these in functions then the order is
+```python
+some_func(fargs, *args, **kwargs)
+```
+
+Ref: <br>
+http://book.pythontips.com/en/latest/args_and_kwargs.html
+
 # Deep copy and shallow copy
 ```
 Deep copy is a process in which the copying process occurs recursively. 
