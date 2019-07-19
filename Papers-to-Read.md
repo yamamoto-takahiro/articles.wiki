@@ -1,15 +1,16 @@
 ## Foundation of QM
-The Logic of Quantum Mechanics
-Garrett Birkhoff, John Von Neumann
+The Logic of Quantum Mechanics <br>
+Garrett Birkhoff, John Von Neumann <br>
 http://links.jstor.org/sici?sici=0003-486X%28193610%292%3A37%3A4%3C823%3ATLOQM%3E2.0.CO%3B2-Z
 
-The Many-Valued Logic of Quantum Mechanics
-Jarosław Pykacz
+The Many-Valued Logic of Quantum Mechanics <br>
+Jarosław Pykacz <br>
 https://link.springer.com/article/10.1007/s10773-019-04050-6
 
-Chap. 7 Quantum logic and quantum Bayesianism
+Chap. 7 Quantum logic and quantum Bayesianism <br>
 https://www.cs.ox.ac.uk/people/bob.coecke/RanchinMres.pdf
 
+## Quantum Chemistry problems
 Quantum computation of molecular vibrations <br>
 https://arxiv.org/abs/1811.04069
 
