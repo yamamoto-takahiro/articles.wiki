@@ -179,6 +179,29 @@ In python, this is implemented using `copy()` .
 ```
 https://www.geeksforgeeks.org/copy-python-deep-copy-shallow-copy/
 
+# `with`
+```python
+class controlled_execution:
+    def __enter__(self):
+        set things up
+        return thing
+    def __exit__(self, type, value, traceback):
+        tear things down
+
+with controlled_execution() as thing:
+     some code
+```
+Now, when the `with` statement is executed, Python evaluates the expression, calls the `__enter__` method on the resulting value (which is called a “context guard”), and assigns whatever `__enter__` returns to the variable given by as. Python will then execute the code body, and no matter what happens in that code, call the guard object’s `__exit__` method.
+
+As an extra bonus, the `__exit__` method can look at the exception, if any, and suppress it or act on it as necessary. To suppress the exception, just return a true value. For example, the following `__exit__` method swallows any `TypeError`, but lets all other exceptions through:
+
+```python
+def __exit__(self, type, value, traceback):
+    return isinstance(value, TypeError)
+```
+
+http://effbot.org/zone/python-with-statement.htm
+
 # Typing
 https://docs.python.org/3/library/typing.html
 
