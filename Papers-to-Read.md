@@ -10,6 +10,26 @@ https://link.springer.com/article/10.1007/s10773-019-04050-6
 Chap. 7 Quantum logic and quantum Bayesianism <br>
 https://www.cs.ox.ac.uk/people/bob.coecke/RanchinMres.pdf
 
+## Measurement
+Pauli Partitioning with Respect to Gate Sets <br>
+Andrew Jena, Scott Genin, Michele Mosca <br>
+https://arxiv.org/abs/1907.07859
+
+Measuring all compatible operators in one series of a single-qubit measurements using unitary transformations <br>
+Tzu-Ching Yen, Vladyslav Verteletskyi, Artur F. Izmaylov <br>
+https://arxiv.org/abs/1907.09386
+
+```
+Number of mutually commuting terms scales with problem size N 
+grows with rate slightly higher than N
+fast classical simulation by Clifford transformation log(N)
+
+application:
+Fast all-to-all Ising dynamics (mutually commuting terms scales N^2)
+time evolution (of UCC) + QFT
+fast hamiltonian dynamics with special gate for mutually commuting 
+```
+
 ## Quantum Chemistry problems
 Quantum computation of molecular vibrations <br>
 https://arxiv.org/abs/1811.04069
