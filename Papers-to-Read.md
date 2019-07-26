@@ -10,6 +10,11 @@ https://link.springer.com/article/10.1007/s10773-019-04050-6
 Chap. 7 Quantum logic and quantum Bayesianism <br>
 https://www.cs.ox.ac.uk/people/bob.coecke/RanchinMres.pdf
 
+Why the quantum? <br>
+Jeffrey Bub <br>
+https://arxiv.org/abs/quant-ph/0402149
+http://faculty.poly.edu/~jbain/physinfocomp/Readings/04Bub.pdf
+
 ## Measurement
 Pauli Partitioning with Respect to Gate Sets <br>
 Andrew Jena, Scott Genin, Michele Mosca <br>
