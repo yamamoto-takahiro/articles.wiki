@@ -35,6 +35,21 @@ time evolution (of UCC) + QFT
 fast hamiltonian dynamics with special gate for mutually commuting 
 ```
 
+## Qubit reduction
+Tapering off qubits to simulate fermionic Hamiltonians <br>
+S. Bravyi, J. M. Gambetta, A. Mezzacapo, K. Temme (IBM) <br> 
+https://arxiv.org/abs/1701.08213
+https://openfermion.readthedocs.io/en/latest/openfermion.html#openfermion.utils.taper_off_qubits
+
+```
+Remove qubits from given operator.
+
+Qubits are removed by eliminating an equivalent number of stabilizer conditions. 
+Which qubits that are can either be determined automatically or their positions can be set manually.
+
+Qubits can be disregarded from the Hamiltonian when the effect of all its terms on them is rendered trivial. 
+```
+
 ## Quantum Chemistry problems
 Quantum computation of molecular vibrations <br>
 https://arxiv.org/abs/1811.04069
