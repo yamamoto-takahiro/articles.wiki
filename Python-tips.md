@@ -179,6 +179,11 @@ In python, this is implemented using `copy()` .
 ```
 https://www.geeksforgeeks.org/copy-python-deep-copy-shallow-copy/
 
+# `reduce`
+The argument function is applied cumulatively to arguments in the list from left to right. The result of the function in the first call becomes the first argument and the third item in list becomes second. This is repeated until the list is exhausted.
+
+https://www.tutorialsteacher.com/python/python-reduce-function
+
 # `with`
 ```python
 class controlled_execution:
