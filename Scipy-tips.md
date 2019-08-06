@@ -44,3 +44,16 @@ data_csr_size = data_csr.data.size/(1024**2)
 
 Introduction to Sparse Matrices in Python with SciPy <br>
 https://cmdlinetips.com/2018/03/sparse-matrices-in-python-with-scipy/
+
+## Set data type
+`dtype=np.double` for real number and `dtype=complex` for complex number.
+
+```python
+sparse_hamiltonian_matrix = scipy.sparse.coo_matrix((
+    values_list_ham, (row_list_ham, column_list_ham)),
+    shape=(dim_basis, dim_basis), dtype=np.double).tocsc(copy=False)
+```
+
+```
+Eigensystem[{{-1.116684387,0,0,0,0},{0,-0.3511901986746755,0,0,0.18128880821149604},{0,0,-0.5324790068861716,0,0},{0,0,0,-0.5324790068861716,0},{0,0.18128880821149604,0,0,-0.3511901986746756}]]
+```
