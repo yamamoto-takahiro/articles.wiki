@@ -103,6 +103,10 @@ super().__init__(x, y)
 ```
 https://docs.python.org/2/library/functions.html#super
 
+See also: <br>
+Supercharge Your Classes With Python `super()` <br>
+https://realpython.com/python-super/
+
 # List
 ```python
 a[start:stop]  # items start through stop-1
@@ -367,3 +371,7 @@ https://docs.python.org/3/library/unittest.html
 
 ## Enum
 https://docs.python.org/3/library/enum.html#creating-an-enum
+
+## Logging
+Logging facility for Python <br>
+https://docs.python.org/3/library/logging.html
