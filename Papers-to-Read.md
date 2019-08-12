@@ -326,6 +326,13 @@ Julia Kempe, Alexei Kitaev, Oded Regev <br>
 
 https://arxiv.org/abs/quant-ph/0406180
 
+## Error correction, noise mitigation
+Quantum computation, quantum state engineering, and quantum phase transitions driven by dissipation <br>
+https://arxiv.org/abs/0803.1447
+
+Measurement-Free Topological Protection Using Dissipative Feedback <br>
+https://journals.aps.org/prx/abstract/10.1103/PhysRevX.4.041039
+
 ## Topological quantum computation
 Majorana Qubits  <br>
 Contribution to the 44th IFF Spring School held at the Forschungszentrum Jülich <br>
