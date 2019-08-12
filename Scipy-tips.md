@@ -57,3 +57,23 @@ sparse_hamiltonian_matrix = scipy.sparse.coo_matrix((
 ```
 Eigensystem[{{-1.116684387,0,0,0,0},{0,-0.3511901986746755,0,0,0.18128880821149604},{0,0,-0.5324790068861716,0,0},{0,0,0,-0.5324790068861716,0},{0,0.18128880821149604,0,0,-0.3511901986746756}]]
 ```
+
+### Conversion to dense matrix
+```python
+coo_matrix((data, (row, col)), shape=(4, 4)).toarray()
+```
+
+### ARPACK
+Sparse Eigenvalue Problems with ARPACK <br>
+https://docs.scipy.org/doc/scipy/reference/tutorial/arpack.html
+
+## Linear algebra (dense matrix)
+### Eigenvalue problem
+```python
+from scipy.linalg import eigh
+
+scipy.linalg.eigh(a, b=None)
+# Solve an ordinary or generalized eigenvalue problem for a complex Hermitian or real symmetric matrix.
+# Find eigenvalues w and optionally eigenvectors v of matrix a, where b is positive definite
+# specify b (A complex Hermitian or real symmetric definite positive matrix in) for general eigenvalue problem
+```
