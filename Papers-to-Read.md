@@ -96,6 +96,16 @@ Computational Investigations of the Lithium Superoxide Dimer Rearrangement on No
 Keio, IBMQ <br>
 https://arxiv.org/abs/1906.10675
 
+Computational Chemistry on Quantum Computers: Ground state estimation <br>
+https://arxiv.org/abs/1907.00362
+
+
+Toward a systematic molecular orbital theory for excited states <br>
+J. B. Foresman, M. Head-Gordon, J. A. Pople, and M. J. Frisch
+
+CIS Energy Equations  <br>
+http://vergil.chemistry.gatech.edu/notes/cis/node2.html <br>
+http://vergil.chemistry.gatech.edu/notes/cis/node7.html#Foresman:92
 
 ## Clifford Algebra, Geometric Algebra and Quantum theory
 Clifford Algebra: A visual introduction <br>
@@ -326,12 +336,19 @@ Julia Kempe, Alexei Kitaev, Oded Regev <br>
 
 https://arxiv.org/abs/quant-ph/0406180
 
+Variational Quantum Fidelity Estimation
+https://arxiv.org/abs/1906.09253
+
 ## Error correction, noise mitigation
 Quantum computation, quantum state engineering, and quantum phase transitions driven by dissipation <br>
 https://arxiv.org/abs/0803.1447
 
 Measurement-Free Topological Protection Using Dissipative Feedback <br>
 https://journals.aps.org/prx/abstract/10.1103/PhysRevX.4.041039
+
+大規模量子計算機の実用化における統計的課題 <br>
+杉山太香典 <br>
+http://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2018-01.pdf
 
 ## Topological quantum computation
 Majorana Qubits  <br>
