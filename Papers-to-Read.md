@@ -38,6 +38,10 @@ time evolution (of UCC) + QFT
 fast hamiltonian dynamics with special gate for mutually commuting 
 ```
 
+Measurement Optimization in the Variational Quantum Eigensolver Using a Minimum Clique Cover <br>
+https://arxiv.org/abs/1907.03358
+
+
 ## Qubit reduction
 Tapering off qubits to simulate fermionic Hamiltonians <br>
 S. Bravyi, J. M. Gambetta, A. Mezzacapo, K. Temme (IBM) <br> 
@@ -66,6 +70,14 @@ Realizable Universal Quantum Logic Gates
 `Sleator-Weinfurter gate`
 https://link.aps.org/doi/10.1103/PhysRevLett.74.4087
 
+Decomposition of orthogonal matrix and synthesis of two-qubit and three-qubit orthogonal gates
+https://arxiv.org/abs/1203.0722
+
+
+
+Diabatic gates for frequency-tunable superconducting qubits
+`iSWAP-like` and `CPHASE` gates
+https://arxiv.org/abs/1907.02510
 
 ## Quantum Chemistry problems
 Quantum computation of molecular vibrations <br>
@@ -76,6 +88,9 @@ https://arxiv.org/abs/1812.10495
 
 Resource-Efficient Quantum Algorithm for Protein Folding <br>
 https://arxiv.org/abs/1908.02163
+
+Increasing the representation accuracy of quantum simulations of chemistry without extra quantum resources <br>
+https://arxiv.org/abs/1902.10679
 
 Computational Investigations of the Lithium Superoxide Dimer Rearrangement on Noisy Quantum Devices <br>
 Keio, IBMQ <br>
@@ -311,7 +326,24 @@ Julia Kempe, Alexei Kitaev, Oded Regev <br>
 
 https://arxiv.org/abs/quant-ph/0406180
 
+## Topological quantum computation
+Majorana Qubits  <br>
+Contribution to the 44th IFF Spring School held at the Forschungszentrum Jülich <br>
+https://arxiv.org/abs/1404.0897
+
+Kitaev chain and bulk-edge correspondence <br>
+https://topocondmat.org/w1_topointro/1D.html
+
+Topological quantum computation based on chiral Majorana fermions <br>
+https://www.pnas.org/content/115/43/10938
+
+The Hunt For the Elusive Majorana Qubit <br>
+https://www.aps.org/publications/apsnews/201804/hunt.cfm
+
 ## Weak value
 On Quantisations, Quasi-probabilities and the Weak Value <br>
 https://arxiv.org/abs/1703.06068
 
+## Hard ware information
+Cramming More Power Into a Quantum Device <br>
+https://www.ibm.com/blogs/research/2019/03/power-quantum-device/
