@@ -15,6 +15,9 @@ Jeffrey Bub <br>
 https://arxiv.org/abs/quant-ph/0402149
 http://faculty.poly.edu/~jbain/physinfocomp/Readings/04Bub.pdf
 
+The Non-Signalling theorem in generalizations of Bell's theorem <br>
+https://arxiv.org/abs/1403.3588
+
 ## Measurement
 Pauli Partitioning with Respect to Gate Sets <br>
 Andrew Jena, Scott Genin, Michele Mosca <br>
@@ -50,12 +53,34 @@ Which qubits that are can either be determined automatically or their positions 
 Qubits can be disregarded from the Hamiltonian when the effect of all its terms on them is rendered trivial. 
 ```
 
+## Quantum gates and circuit
+On the CNOT-cost of TOFFOLI gates <br>
+https://arxiv.org/abs/0803.2316v1
+
+Elementary gates for quantum computation <br>
+Weinfurter <br>
+`n-Bit Networks (C^{n}-U gate)` <br>
+https://arxiv.org/abs/quant-ph/9503016
+
+Realizable Universal Quantum Logic Gates
+`Sleator-Weinfurter gate`
+https://link.aps.org/doi/10.1103/PhysRevLett.74.4087
+
+
 ## Quantum Chemistry problems
 Quantum computation of molecular vibrations <br>
 https://arxiv.org/abs/1811.04069
 
 Quantum algorithm for calculating molecular vibronic spectra <br>
 https://arxiv.org/abs/1812.10495
+
+Resource-Efficient Quantum Algorithm for Protein Folding <br>
+https://arxiv.org/abs/1908.02163
+
+Computational Investigations of the Lithium Superoxide Dimer Rearrangement on Noisy Quantum Devices <br>
+Keio, IBMQ <br>
+https://arxiv.org/abs/1906.10675
+
 
 ## Clifford Algebra, Geometric Algebra and Quantum theory
 Clifford Algebra: A visual introduction <br>
@@ -285,3 +310,8 @@ Julia Kempe, Alexei Kitaev, Oded Regev <br>
 * Provides a powerful technique for analyzing the sum of two Hamiltonians (technique based on perturbation theory)
 
 https://arxiv.org/abs/quant-ph/0406180
+
+## Weak value
+On Quantisations, Quasi-probabilities and the Weak Value <br>
+https://arxiv.org/abs/1703.06068
+
