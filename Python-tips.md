@@ -359,6 +359,23 @@ result = list(filter(lambda x: (x % 13 == 0), my_list))
 Ref: <br>
 https://www.geeksforgeeks.org/lambda-filter-python-examples/
 
+## `sorted()`
+```python
+>>> from operator import itemgetter, attrgetter
+>>> student_tuples = [
+...     ('john', 'A', 15),
+...     ('jane', 'B', 12),
+...     ('dave', 'B', 10),
+... ]
+>>> sorted(student_tuples, key=itemgetter(2))
+[('dave', 'B', 10), ('jane', 'B', 12), ('john', 'A', 15)]
+# In a reverse parameter with a boolean value
+>>> sorted(student_tuples, key=itemgetter(2), reverse=True)
+[('john', 'A', 15), ('jane', 'B', 12), ('dave', 'B', 10)]
+
+```
+https://docs.python.org/3/howto/sorting.html#operator-module-functions
+
 ## `operator`
 ### `operator.itemgetter`
 Return a callable object that fetches item from its operand. 
