@@ -47,3 +47,33 @@ Useful `vim` commands:
 * `u` - to undo the last the command and U to undo the whole line
 
 https://coderwall.com/p/adv71w/basic-vim-commands-for-getting-started
+
+## Branch
+I would advise you to make really small changes on branches and always delete your branch both locally and on GitHub (or whatever you’re using) to avoid polluting your repo.
+
+If you want to automate that process;
+```shell
+# run inside your repo, should delete all the branches that have already been merged into master
+git branch --merged master | grep -v "\* master" | xargs -n 1 git branch -d
+```
+Ref:
+Should we remove a remote Git branch after merging to master?
+https://www.quora.com/Should-we-remove-a-remote-Git-branch-after-merging-to-master
+
+In Git, branches are just pointers (references) to commits in a directed acyclic graph (DAG) of commits. 
+This means that deleting a branch removes only references to commits, which might make some commits in the DAG unreachable, thus invisible. 
+But all commits that were on a deleted branch would still be in the repository, at least until unreachable commits get pruned (e.g. using git gc).
+
+If the branch was merged into another branch before it was deleted then all of the commits will still be reachable from the other branch when the first branch is deleted. They remain exactly as they were.
+
+If the branch is deleted without being merged into another branch then the commits in that branch (up until the point where the forked from a commit that is still reachable) will cease to be visible.
+
+The commits will still be retained in the repository and it is possible to recover them immediately after the delete, but eventually they will be garbage collected.
+
+
+Note that `git branch -d` would refuse to delete a branch if it cannot be sure that deleting it wouldn't leave unreachable commits. You need to use the stronger `git branch -D` to force deletion of a branch if it might leave unreachable commits.
+
+Note also that unreachable commits, if they are present, are only those commits between the last tip of a deleted branch and either a commit that got merged to another existing branch, any tagged commit, or the branching point; whichever is later. For example in the following situation:
+
+Ref
+https://stackoverflow.com/questions/2613903/does-deleting-a-branch-in-git-remove-it-from-the-history
