@@ -268,7 +268,37 @@ A C E F
 ```
 
 ## itertools.groupby(iterable[, keyfunc])
-sub-iterators grouped by value of keyfunc(v)
+For grouping objects in an iterable a snap. 
+It takes an iterable inputs and a key to group by, and returns an object containing iterators over the elements of inputs grouped by the key.
+When working with groupby(), you need to sort your data on the same key that you would like to group by. Otherwise, you may get unexpected results, as `groupby()` traverses the data, it aggregates elements until an element with a different key is encountered, at which point it starts a new group.
+
+```python
+>>> data = [{'name': 'Alan', 'age': 34},
+...         {'name': 'Catherine', 'age': 34},
+...         {'name': 'Betsy', 'age': 29},
+...         {'name': 'David', 'age': 33}]
+...
+>>> grouped_data = it.groupby(data, key=lambda x: x['age'])
+>>> for key, grp in grouped_data:
+...     print('{}: {}'.format(key, list(grp)))
+...
+34: [{'name': 'Alan', 'age': 34}, {'name': 'Betsy', 'age': 34}]
+29: [{'name': 'Catherine', 'age': 29}]
+33: [{'name': 'David', 'age': 33}]
+```
+The object returned by groupby() is sort of like a dictionary in the sense that the iterators returned are associated with a key. 
+However, unlike a dictionary, it won’t allow you to access its values by key name.
+`groupby()` returns an iterator over tuples whose first components are keys and second components are iterators over the grouped data:
+```python
+>>> grouped_data = it.groupby([1, 1, 2, 2, 2, 3])
+>>> list(grouped_data)
+[(1, <itertools._grouper object at 0x7ff3056130b8>),
+ (2, <itertools._grouper object at 0x7ff3056130f0>),
+ (3, <itertools._grouper object at 0x7ff305613128>)]
+```
+Ref: <br>
+https://realpython.com/python-itertools/  <br>
+https://docs.python.org/2/library/itertools.html#itertools.groupby
 
 ## itertools.ifilter(pred, seq)
 elements of seq where pred(elem) is true
@@ -317,6 +347,29 @@ combinations('ABCD', 2)
 AB AC AD BC BD CD
 >>> 
 ```
+
+## `filter(function, iterable)`
+```python
+my_list = [12, 65, 54, 39, 102, 339, 221, 50, 70, ] 
+  
+# use anonymous function to filter and comparing if divisible or not 
+result = list(filter(lambda x: (x % 13 == 0), my_list))  
+
+```
+Ref: <br>
+https://www.geeksforgeeks.org/lambda-filter-python-examples/
+
+## `operator`
+### `operator.itemgetter`
+Return a callable object that fetches item from its operand. 
+If multiple items are specified, returns a tuple of lookup values.
+```python
+>>> itemgetter(1)('ABCDEFG')
+'B'
+>>> itemgetter(1,3,5)('ABCDEFG')
+('B', 'D', 'F')
+```
+https://docs.python.org/3/library/operator.html#operator.itemgetter
 
 ## Set
 https://realpython.com/python-sets/
