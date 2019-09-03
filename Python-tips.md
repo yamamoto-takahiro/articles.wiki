@@ -376,6 +376,18 @@ https://www.geeksforgeeks.org/lambda-filter-python-examples/
 ```
 https://docs.python.org/3/howto/sorting.html#operator-module-functions
 
+## List count
+`List.count(elem)`
+```python
+# vowels list
+vowels = ['a', 'e', 'i', 'o', 'i', 'u']
+
+# count element 'i'
+count = vowels.count('i')
+```
+Ref: <br>
+https://www.programiz.com/python-programming/methods/list/count
+
 ## `operator`
 ### `operator.itemgetter`
 Return a callable object that fetches item from its operand. 
@@ -391,8 +403,59 @@ https://docs.python.org/3/library/operator.html#operator.itemgetter
 ## Set
 https://realpython.com/python-sets/
 
+## Convert set into a list
+```python
+# using list()
+s = list(my_set) 
+
+# using sorted()
+s = sorted(my_set) 
+
+# using [*set, ]
+s = [*my_set, ]
+```
+https://www.geeksforgeeks.org/python-convert-set-into-a-list/
+
 ## Regular Expressions
 https://www.python-course.eu/python3_re.php
+
+## Dictionary
+```python
+obj = dict() 
+obj[key] = value
+obj.add(key, value)
+```
+
+## Bitwise Operators
+```python
+# int(string, base)
+int(0101, 2) # 5
+```
+
+```python
+a = 8 ## 0b1000
+b = 5 ## 0b0101
+# & Binary AND
+(a & b) # 0b0000
+
+# | Binary OR
+(a | b) # 0b1101
+
+# ^ Binary XOR
+(a ^ b) # 0b1101
+```
+
+## @property
+In Python, property() is a built-in function that creates and returns a property object. The signature of this function is
+```python
+property(fget=None, fset=None, fdel=None, doc=None)
+```
+A property object has three methods, getter(), setter(), and deleter() to specify fget, fset and fdel at a later point.
+
+`property` is to deal with the problem of non-backward-compatiblity.
+
+Ref: <br>
+https://www.programiz.com/python-programming/property
 
 ## Unit test
 ```python
