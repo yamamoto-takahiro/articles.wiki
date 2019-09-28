@@ -170,6 +170,8 @@ https://www.codementor.io/sheena/python-path-virtualenv-import-for-beginners-du1
 * https://docs.python.org/3/library/pickle.html
 * https://docs.python.org/3/tutorial/modules.html
 * https://realpython.com/primer-on-python-decorators/
+http://scipy-lectures.org/intro/numpy/auto_examples/plot_polyfit.html
+https://docs.scipy.org/doc/numpy/reference/generated/numpy.polyfit.html
 
 What does the np.random.binomial function return?
 https://discuss.codecademy.com/t/what-does-the-np-random-binomial-function-return/361162
@@ -291,3 +293,9 @@ https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/
 
 Kyulux
 https://www.kyulux.com/?lang=ja
+
+Periodicity of molecular clusters based on symmetry-adapted orbital model
+https://www.nature.com/articles/s41467-019-11649-0
+
+Symbolic integration with respect to the Haar measure on the unitary groups
+https://arxiv.org/abs/1109.4244
