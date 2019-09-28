@@ -45,6 +45,19 @@ https://arxiv.org/abs/1810.12745
 Supervised learning with quantum enhanced feature spaces
 https://arxiv.org/abs/1804.11326
 
+Decomposing Quantum Generalized Toffoli with an Arbitrary Number of Ancilla
+https://arxiv.org/abs/1904.01671
+
+SU(2) non-Abelian gauge field theory in one dimension on digital quantum computers
+https://arxiv.org/abs/1908.06935
+
+Training the Quantum Approximate Optimization Algorithm without access to a Quantum Processing Unit
+https://arxiv.org/abs/1908.08862
+
+Training the Quantum Approximate Optimization Algorithm without access to a Quantum Processing Unit
+https://arxiv.org/abs/1908.08862
+
+Witnessing eigenstates for quantum simulation of Hamiltonian spectra
 The SWAP test and the Hong-Ou-Mandel effect are equivalent
 https://arxiv.org/abs/1303.6814
 ```
