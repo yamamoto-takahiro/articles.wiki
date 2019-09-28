@@ -29,6 +29,9 @@ Establishing the Quantum Supremacy Frontier with a 281 Pflop/s Simulation
 https://arxiv.org/abs/1905.00444
 
 ## Papers
+Benchmarking Noise Extrapolation with OpenPulse
+https://arxiv.org/abs/1909.05219
+
 A Quantum Approximate Optimization Algorithm for continuous problems
 https://arxiv.org/abs/1902.00409
 
@@ -100,6 +103,9 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.526.9910&rep=rep1&type=
 
 Excitation energies, singlet–triplet energy gaps, spin–orbit matrix elements and heavy atom effects in BOIMPYs as possible photosensitizers for photodynamic therapy: a computational investigation
 https://pubs.rsc.org/en/content/articlelanding/2018/cp/c7cp06763a#!divAbstract
+
+Elucidating reaction mechanisms on quantum computers
+https://www.pnas.org/content/114/29/7555
 
 Qubit coupled-cluster method: A systematic approach to quantum chemistry on a quantum computer
 https://arxiv.org/abs/1809.03827
@@ -283,3 +289,5 @@ https://mastory.jp/税制適格ストックオプション
 How to undo (almost) anything with Git
 https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/
 
+Kyulux
+https://www.kyulux.com/?lang=ja
