@@ -2,6 +2,9 @@
 Quantum Tech
 https://www.quantumtechcongress.com/
 
+第9回 量子化学スクール
+https://ccportal.ims.ac.jp/qcs2019
+
 ## Fidelity Benchmarking
 True-Q Documentation (quantum benchmarking)
 https://trueq.quantumbenchmark.com/index.html
@@ -113,6 +116,12 @@ https://arxiv.org/abs/1809.03827
 Accounting for errors in quantum algorithms via individual error reduction
 https://www.nature.com/articles/s41534-019-0125-3.pdf
 
+Brueckner based generalized coupled cluster theory: Implicit inclusion of higher excitation effects
+https://aip.scitation.org/doi/10.1063/1.1288912
+
+N-electron valence state perturbation theory: a fast implementation of the strongly contracted variant
+https://www.sciencedirect.com/science/article/abs/pii/S0009261401013033
+
 The SWAP test and the Hong-Ou-Mandel effect are equivalent
 https://arxiv.org/abs/1303.6814
 ```
@@ -170,8 +179,14 @@ https://www.codementor.io/sheena/python-path-virtualenv-import-for-beginners-du1
 * https://docs.python.org/3/library/pickle.html
 * https://docs.python.org/3/tutorial/modules.html
 * https://realpython.com/primer-on-python-decorators/
-http://scipy-lectures.org/intro/numpy/auto_examples/plot_polyfit.html
-https://docs.scipy.org/doc/numpy/reference/generated/numpy.polyfit.html
+* http://scipy-lectures.org/intro/numpy/auto_examples/plot_polyfit.html
+* https://docs.scipy.org/doc/numpy/reference/generated/numpy.polyfit.html
+https://www.tutorialspoint.com/python/dictionary_get.htm
+https://www.geeksforgeeks.org/filter-in-python/
+https://www.geeksforgeeks.org/numpy-median-in-python/
+https://www.tutorialspoint.com/python/list_list.htm
+https://www.tutorialsteacher.com/python/python-reduce-function
+https://www.geeksforgeeks.org/enumerate-in-python/
 
 What does the np.random.binomial function return?
 https://discuss.codecademy.com/t/what-does-the-np-random-binomial-function-return/361162
