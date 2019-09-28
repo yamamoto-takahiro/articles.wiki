@@ -58,6 +58,55 @@ Training the Quantum Approximate Optimization Algorithm without access to a Quan
 https://arxiv.org/abs/1908.08862
 
 Witnessing eigenstates for quantum simulation of Hamiltonian spectra
+https://advances.sciencemag.org/content/advances/4/1/eaap9646.full.pdf
+
+Ground-state energy estimation of the water molecule on a trapped ion quantum computer
+https://arxiv.org/abs/1902.10171
+
+Discontinuous Galerkin discretization for quantum simulation of chemistry
+https://arxiv.org/abs/1909.00028
+
+Solutions of the multiconfiguration Dirac-Fock equations
+https://arxiv.org/abs/1305.3739
+
+Excited states from modified coupled cluster methods: are they any better than EOM CCSD?
+https://aip.scitation.org/doi/am-pdf/10.1063/1.4979078?class=chorus+
+
+Digital quantum simulation of molecular vibrations
+https://pubs.rsc.org/en/content/articlepdf/2019/sc/c9sc01313j
+
+Notes on Landauer’s principle, reversible computation, and Maxwell’s Demon
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.205.5634&rep=rep1&type=pdf
+
+Comparing the Overhead of Topological and Concatenated Quantum Error Correction
+https://arxiv.org/abs/1312.2316
+
+Maintaining coherence in Quantum Computers.
+https://arxiv.org/abs/hep-th/9406058
+
+Minimizing State Preparations in Variational Quantum Eigensolver by Partitioning into Commuting Families
+https://arxiv.org/abs/1907.13623
+
+Efficient and Noise Resilient Measurements for Quantum Chemistry on Near-Term Quantum Computers
+https://arxiv.org/abs/1907.13117
+
+Feynman’s clock, a new variational principle, and parallel-in-time quantum dynamics
+https://www.pnas.org/content/110/41/E3901
+https://www.pnas.org/content/pnas/110/41/E3901.full.pdf
+
+On the Dirac–Frenkel/McLachlan variational principle
+https://www.sciencedirect.com/science/article/abs/pii/S0009261400002001
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.526.9910&rep=rep1&type=pdf
+
+Excitation energies, singlet–triplet energy gaps, spin–orbit matrix elements and heavy atom effects in BOIMPYs as possible photosensitizers for photodynamic therapy: a computational investigation
+https://pubs.rsc.org/en/content/articlelanding/2018/cp/c7cp06763a#!divAbstract
+
+Qubit coupled-cluster method: A systematic approach to quantum chemistry on a quantum computer
+https://arxiv.org/abs/1809.03827
+
+Accounting for errors in quantum algorithms via individual error reduction
+https://www.nature.com/articles/s41534-019-0125-3.pdf
+
 The SWAP test and the Hong-Ou-Mandel effect are equivalent
 https://arxiv.org/abs/1303.6814
 ```
@@ -102,8 +151,19 @@ A Python Import Tutorial for Beginners
 https://www.codementor.io/sheena/python-path-virtualenv-import-for-beginners-du107r3o1
 
 * https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+* https://docs.scipy.org/doc/numpy-1.15.1/reference/generated/numpy.linalg.solve.html
 * https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.eigh.html
+* https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigs.html
+* https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.dot.html
+* https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csc_matrix.html#scipy.sparse.csc_matrix
+* https://cmdlinetips.com/2019/01/3-ways-to-create-sparse-matrix-in-coo-format-with-scipy/
+* https://docs.scipy.org/doc/numpy/reference/generated/numpy.ones.html
+* https://docs.scipy.org/doc/numpy/reference/generated/numpy.concatenate.html
+* https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.LinearOperator.html
+* https://docs.scipy.org/doc/scipy/reference/tutorial/arpack.html
 * https://docs.python.org/3/library/pickle.html
+* https://docs.python.org/3/tutorial/modules.html
+* https://realpython.com/primer-on-python-decorators/
 
 What does the np.random.binomial function return?
 https://discuss.codecademy.com/t/what-does-the-np-random-binomial-function-return/361162
@@ -138,10 +198,19 @@ https://www.boost.org/
 Insertion Sort
 https://www.geeksforgeeks.org/insertion-sort/
 
+The Jacobi-Davidson Method
+http://people.inf.ethz.ch/arbenz/ewp/Lnotes/chapter12.pdf
+
+The Davidson Algorithm for Eigenvalue Problems
+http://sirius.chem.vt.edu/wiki/doku.php?id=crawdad:programming:project13
+
 SWAP-RZ gate
 https://github.com/Qiskit/qiskit-aqua/blob/master/qiskit/aqua/components/variational_forms/swaprz.py
 
 ## Chemistry
+6.3: Electron Repulsion and Bond Angles. Orbital Hybridization
+https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Book%3A_Basic_Principles_of_Organic_Chemistry_(Roberts_and_Caserio)/06._Bonding_in_Organic_Molecules._Atomic-Orbital_Models/6.3%3A_Electron_Repulsion_and_Bond_Angles._Orbital_Hybridization
+
 14.7: Fluorescence and Phosphorescence
 https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Map%3A_Physical_Chemistry_for_the_Biosciences_(Chang)/14%3A_Spectroscopy/14.7%3A_Fluorescence_and_Phosphorescence
 
@@ -150,6 +219,9 @@ https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textb
 
 5.4: Adiabatic and Nonadiabatic Dynamics
 https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Book%3A_Time_Dependent_Quantum_Mechanics_and_Spectroscopy_(Tokmakoff)/5%3A_Adiabatic_Approximation/5.4%3A_Adiabatic_and_Nonadiabatic_Dynamics
+
+Hartree–Fock and Kohn–Sham theories for large molecular systems
+http://folk.uio.no/helgaker/talks/kyoto.pdf
 
 Ab Initio Nonadiabatic Quantum Molecular Dynamics
 https://pubs.acs.org/doi/10.1021/acs.chemrev.7b00423
@@ -168,6 +240,18 @@ THE EXCITON MODEL IN MOLECULAR SPECTROSCOPY
 M. KASHA, H. R. RAWLS and M. ASHRAF EL-BAYOUM
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.543.6218&rep=rep1&type=pdf
 
+The Directed Heavy Atom Effect: A Design Principle for Metal-Free Organic Phosphors
+https://deepblue.lib.umich.edu/bitstream/handle/2027.42/76004/obolton_1.pdf;sequence=1
+
+Programming Project #12: Excited Electronic States: CIS and TDHF/RPA
+http://sirius.chem.vt.edu/wiki/doku.php?id=crawdad:programming:project12
+
+Department of Energy Announces $37 Million for Materials and Chemistry Research in Quantum Information Science
+https://science.osti.gov/-/media/bes/pdf/Funding/BES_QIS_Awards_FY2019.pdf
+
+What’s New in Qiskit 0.12
+https://medium.com/qiskit/whats-new-in-qiskit-0-12-8af80fe42bf7
+
 Todd Martinez
 https://chemistry.stanford.edu/people/todd-martinez
 
@@ -181,5 +265,21 @@ https://quantumcomputing.stackexchange.com/questions/175/how-is-the-oracle-in-gr
 How would I implement the quantum oracle in Deutsch's algorithm?
 https://quantumcomputing.stackexchange.com/questions/4576/how-would-i-implement-the-quantum-oracle-in-deutschs-algorithm
 
+How to implement the “Square root of Swap gate” on the IBM Q (composer)?
+https://quantumcomputing.stackexchange.com/questions/2228/how-to-implement-the-square-root-of-swap-gate-on-the-ibm-q-composer
+
+Elementary gates for quantum computation
+https://arxiv.org/abs/quant-ph/9503016
+
+Researchers develop superconducting quantum refrigerator
+https://www.sciencedaily.com/releases/2019/06/190604131212.htm
+
 Keras
 https://www.tensorflow.org/guide/keras?hl=en
+
+税制適格ストックオプションとは？メリットや有償・非適格との違い
+https://mastory.jp/税制適格ストックオプション
+
+How to undo (almost) anything with Git
+https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/
+
