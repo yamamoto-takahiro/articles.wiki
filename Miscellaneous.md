@@ -5,6 +5,10 @@ https://www.quantumtechcongress.com/
 第9回 量子化学スクール
 https://ccportal.ims.ac.jp/qcs2019
 
+## Lectures
+Quantum Complexity Theory
+http://groups.uni-paderborn.de/fg-qi/courses/UPB_QCOMPLEXITY/2019/UPB_QCOMPLEXITY_syllabus.html
+
 ## Fidelity Benchmarking
 True-Q Documentation (quantum benchmarking)
 https://trueq.quantumbenchmark.com/index.html
@@ -63,6 +67,9 @@ https://pubs.acs.org/doi/pdf/10.1021/acs.jpclett.9b01117?rand=gbydi2i3
 Variational Quantum Gate Optimization
 https://arxiv.org/abs/1810.12745
 
+Noise Resilience of Variational Quantum Compiling
+https://arxiv.org/abs/1908.04416
+
 Complete Basis Set Extrapolation of Electronic Correlation Energies Using the Riemann Zeta Function
 https://pubs.acs.org/doi/10.1021/acs.jctc.9b00705
 
@@ -82,6 +89,12 @@ https://quantum-journal.org/papers/q-2019-09-02-183/
 Fault-tolerant thresholds for the surface code in excess of 5% under biased noise
 https://arxiv.org/abs/1907.02554
 
+Nonadaptive fault-tolerant verification of quantum supremacy with noise
+https://quantum-journal.org/papers/q-2019-07-12-164/
+
+Continuous symmetries and approximate quantum error correction
+https://scirate.com/arxiv/1902.07714
+
 The Clifford group forms a unitary 3-design
 https://arxiv.org/abs/1510.02769
 
@@ -90,6 +103,9 @@ https://quantum-journal.org/papers/q-2019-09-02-181/
 
 Universal logical gates with constant overhead: instantaneous Dehn twists for hyperbolic quantum codes
 https://quantum-journal.org/papers/q-2019-08-26-180/
+
+Hamiltonian Simulation by Qubitization
+https://quantum-journal.org/papers/q-2019-07-12-163/
 
 Quantum speedup of branch-and-bound algorithms
 https://arxiv.org/abs/1906.10375
@@ -109,7 +125,12 @@ https://arxiv.org/abs/1908.07927
 Enhancing quantum control by improving shape pulse generation
 https://arxiv.org/abs/1908.08003
 
+Parity-Time Symmetry in Hartree–Fock Theory
+https://pubs.acs.org/doi/10.1021/acs.jctc.9b00289
+
 An sp-hybridized molecular carbon allotrope, cyclo[18]carbon
+https://arxiv.org/abs/1908.05904
+
 Variational Quantum Fidelity Estimation
 https://arxiv.org/abs/1906.09253
 
@@ -205,6 +226,18 @@ https://www.nature.com/articles/s41467-019-10988-2
 
 SU(2) non-Abelian gauge field theory in one dimension on digital quantum computers
 https://arxiv.org/abs/1908.06935
+
+Accelerating lattice quantum field theory calculations via interpolator optimization using NISQ-era quantum computing
+https://arxiv.org/abs/1908.04194
+
+An analysis of the performance of coupled cluster methods for core excitations and core ionizations using standard basis sets
+https://arxiv.org/abs/1908.03635
+
+Generative Models for Automatic Chemical Design
+https://arxiv.org/abs/1907.01632
+
+Optimizing quantum heuristics with meta-learning
+https://arxiv.org/abs/1908.03185
 
 Alibaba Cloud Quantum Development Platform: Applications to Quantum Algorithm Design
 https://arxiv.org/abs/1909.02559
