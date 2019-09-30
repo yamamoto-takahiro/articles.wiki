@@ -9,6 +9,9 @@ https://ccportal.ims.ac.jp/qcs2019
 True-Q Documentation (quantum benchmarking)
 https://trueq.quantumbenchmark.com/index.html
 
+Benchmarking Noise Extrapolation with OpenPulse
+https://arxiv.org/abs/1909.05219
+
 ## Google HW chips
 Mikhail Dyakonov, Skepticism of Quantum Computing
 https://www.scottaaronson.com/democritus/lec14.html
@@ -32,11 +35,23 @@ Establishing the Quantum Supremacy Frontier with a 281 Pflop/s Simulation
 https://arxiv.org/abs/1905.00444
 
 ## Papers
+Faster quantum simulation by randomization
+https://quantum-journal.org/papers/q-2019-09-02-182/
+
 Benchmarking Noise Extrapolation with OpenPulse
 https://arxiv.org/abs/1909.05219
 
+Symmetry Configuration Mapping for Compact Representation of Quantum Chemistry on Quantum Computers
+https://arxiv.org/abs/1907.01493
+
 A Quantum Approximate Optimization Algorithm for continuous problems
 https://arxiv.org/abs/1902.00409
+
+Alibaba Cloud Quantum Development Platform: Applications to Quantum Algorithm Design
+https://arxiv.org/abs/1909.02559
+
+Effects of Quantum Noise on Quantum Approximate Optimization Algorithm
+https://arxiv.org/abs/1909.02196
 
 O(N3)  Measurement Cost for Variational Quantum Eigensolver on Molecular Hamiltonians
 Pranav Gokhale, Frederic T. Chong
@@ -48,14 +63,157 @@ https://pubs.acs.org/doi/pdf/10.1021/acs.jpclett.9b01117?rand=gbydi2i3
 Variational Quantum Gate Optimization
 https://arxiv.org/abs/1810.12745
 
+Complete Basis Set Extrapolation of Electronic Correlation Energies Using the Riemann Zeta Function
+https://pubs.acs.org/doi/10.1021/acs.jctc.9b00705
+
+A theory of quantum gravity based on quantum computation
+Seth Lloyd
+https://arxiv.org/abs/quant-ph/0501135
+
+Holographic quantum error-correcting codes: Toy models for the bulk/boundary correspondence
+https://arxiv.org/abs/1503.06237
+
+A fault-tolerant non-Clifford gate for the surface code in two dimensions
+https://arxiv.org/abs/1903.11634
+
+Quantum error correction for the toric code using deep reinforcement learning
+https://quantum-journal.org/papers/q-2019-09-02-183/
+
+Fault-tolerant thresholds for the surface code in excess of 5% under biased noise
+https://arxiv.org/abs/1907.02554
+
+The Clifford group forms a unitary 3-design
+https://arxiv.org/abs/1510.02769
+
+Simulation of quantum circuits by low-rank stabilizer decompositions
+https://quantum-journal.org/papers/q-2019-09-02-181/
+
+Universal logical gates with constant overhead: instantaneous Dehn twists for hyperbolic quantum codes
+https://quantum-journal.org/papers/q-2019-08-26-180/
+
+Quantum speedup of branch-and-bound algorithms
+https://arxiv.org/abs/1906.10375
+
+P27.00013 : Unitary designs for continuous variable systems
+http://meetings.aps.org/Meeting/MAR19/Session/P27.13
+
+Full-Stack, Real-System Quantum Computer Studies: Architectural Comparisons and Design Insights
+https://arxiv.org/abs/1905.11349
+
+Short-depth trial-wavefunctions for the variational quantum eigensolver based on the problem Hamiltonian
+https://arxiv.org/abs/1908.09533
+
+Full Quantum Eigensolver for Quantum Chemistry Simulations
+https://arxiv.org/abs/1908.07927
+
+Enhancing quantum control by improving shape pulse generation
+https://arxiv.org/abs/1908.08003
+
+An sp-hybridized molecular carbon allotrope, cyclo[18]carbon
+Variational Quantum Fidelity Estimation
+https://arxiv.org/abs/1906.09253
+
+Variational algorithms for linear algebra
+https://arxiv.org/abs/1909.03898
+
+The computational landscape of general physical theories Jo
+https://www.nature.com/articles/s41534-019-0156-9.pdf
+
+Open-Shell and Antiaromatic Character Induced by the Highly Symmetric Geometry of the Planar Heptalene Structure: Synthesis and Characterization of a Nonalternant Isomer of Bisanthene
+https://pubs.acs.org/doi/10.1021/jacs.9b04080
+
 Supervised learning with quantum enhanced feature spaces
 https://arxiv.org/abs/1804.11326
 
 Decomposing Quantum Generalized Toffoli with an Arbitrary Number of Ancilla
 https://arxiv.org/abs/1904.01671
 
+Hybrid Quantum/Classical Derivative Theory: Analytical Gradients and Excited-State Dynamics for the Multistate Contracted Variational Quantum Eigensolver
+https://arxiv.org/abs/1906.08728
+
+Molecular helium ion measurements find discrepancy between experiment and theory
+https://aip.scitation.org/doi/10.1063/1.5066429#.XSoELcOci9g.twitter
+
+Quantum Algorithms for Solving Dynamic Programming Problems
+https://arxiv.org/abs/1906.02229
+
+Simulation methods for open quantum many-body systems
+https://arxiv.org/abs/1907.07079?fbclid=IwAR1wvSffZjIcRsyPYYhXSJLXC_8gb2FBi79j9WCL5mv_UHsKZsbcwh3nyIs
+
+The Grover search as a naturally occurring phenomenon
+https://arxiv.org/abs/1908.11213
+
+Computational Chemistry on Quantum Computers
+https://arxiv.org/abs/1909.11146
+
+Quantum Filter Diagonalization: Quantum Eigendecomposition without Full Quantum Phase Estimation
+https://arxiv.org/abs/1909.08925
+
+A Non-Orthogonal Variational Quantum Eigensolver
+https://arxiv.org/abs/1909.09114
+
+Excited States via Coupled Cluster Theory without Equation-of-Motion Methods: Seeking Higher Roots with Application to Doubly Excited States and Double Core Hole States
+https://arxiv.org/abs/1909.10096
+
+Partial Compilation of Variational Algorithms for Noisy Intermediate-Scale Quantum Machines
+https://scirate.com/arxiv/1909.07522
+
+Quantum simulations of excited states with active-space downfolded Hamiltonians
+https://arxiv.org/abs/1909.06404
+
+Discontinuous Galerkin discretization for quantum simulation of chemistry
+https://scirate.com/arxiv/1909.00028
+
+Experimental realization of Shor's quantum factoring algorithm using nuclear magnetic resonance
+https://www.nature.com/articles/414883a
+
+Preparing High Purity Initial States for Nuclear Magnetic Resonance Quantum Computing
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.93.040501
+
+Canonical form of the Hartree-Fock orbitals in open-shell systems
+https://aip.scitation.org/doi/10.1063/1.4849615
+
+Koopmans’ theorem in the ROHF method: Canonical form for the Hartree-Fock Hamiltonian
+https://aip.scitation.org/doi/10.1063/1.2393223
+
+Oracle complexity classes and local measurements on physical Hamiltonians
+https://arxiv.org/abs/1909.05981
+
+Efficient Simulation of Charged Systems Using Variational Quantum Eigensolver
+https://www.researchgate.net/publication/335679562_Efficient_Simulation_of_Charged_Systems_Using_Variational_Quantum_Eigensolver
+
+Near-term quantum algorithms for linear systems of equations
+https://arxiv.org/abs/1909.07344
+
+Scalable approximation of Green's function for estimation of anharmonic energy corrections
+https://arxiv.org/abs/1909.06456
+
+Quantum simulation of molecular vibronic spectra on a superconducting bosonic processor
+https://arxiv.org/abs/1908.03598
+
+High-fidelity measurement of qubits encoded in multilevel superconducting circuits
+https://arxiv.org/abs/1908.01869
+
+Development and Implementation of Excited-State Gradients for Local Hybrid Functionals
+https://pubs.acs.org/doi/10.1021/acs.jctc.9b00659
+
+Accuracy and Resource Estimations for Quantum Chemistry on a Near-Term Quantum Computer
+https://pubs.acs.org/doi/10.1021/acs.jctc.9b00236%E2%80%AC
+
+An adaptive variational algorithm for exact molecular simulations on a quantum computer
+https://www.nature.com/articles/s41467-019-10988-2
+
 SU(2) non-Abelian gauge field theory in one dimension on digital quantum computers
 https://arxiv.org/abs/1908.06935
+
+Alibaba Cloud Quantum Development Platform: Applications to Quantum Algorithm Design
+https://arxiv.org/abs/1909.02559
+
+A graphical symmetric group approach for a spin adapted full configuration interaction: partitioning of a configuration graph into sets of closed-shell and open-shell graphs
+https://link.springer.com/article/10.1007/s00214-006-0171-8
+
+Quantum Natural Gradient
+https://arxiv.org/abs/1909.02108
 
 Training the Quantum Approximate Optimization Algorithm without access to a Quantum Processing Unit
 https://arxiv.org/abs/1908.08862
@@ -314,3 +472,11 @@ https://www.nature.com/articles/s41467-019-11649-0
 
 Symbolic integration with respect to the Haar measure on the unitary groups
 https://arxiv.org/abs/1109.4244
+
+Hypercharge Quantisation and Fermat's Last Theorem
+https://arxiv.org/abs/1907.00514
+
+Improving the Cauchy-Schwarz inequality
+https://arxiv.org/abs/1907.05024
+
+
