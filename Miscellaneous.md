@@ -9,6 +9,12 @@ https://ccportal.ims.ac.jp/qcs2019
 Quantum Complexity Theory
 http://groups.uni-paderborn.de/fg-qi/courses/UPB_QCOMPLEXITY/2019/UPB_QCOMPLEXITY_syllabus.html
 
+Paul Bernays Lectures
+* Lecture 1: The Church-Turing Thesis and Physics
+* Lecture 2: The Limits of Efficient Computation 
+* Lecture 3: The Quest for Quantum Computational Supremacy
+https://www.scottaaronson.com/blog/?p=4301
+
 ## Fidelity Benchmarking
 True-Q Documentation (quantum benchmarking)
 https://trueq.quantumbenchmark.com/index.html
@@ -38,6 +44,31 @@ https://arxiv.org/abs/1608.00263
 Establishing the Quantum Supremacy Frontier with a 281 Pflop/s Simulation
 https://arxiv.org/abs/1905.00444
 
+## Articles
+Closing In on Quantum Error Correction
+https://cacm.acm.org/magazines/2019/10/239668-closing-in-on-quantum-error-correction/fulltext
+
+The key to more powerful quantum computers could be to build them like Legos
+https://www.technologyreview.com/s/614305/the-key-to-bigger-quantum-computers-could-be-to-build-them-like-legos/?utm_medium=tr_social&utm_campaign=site_visitor.unpaid.engagement&utm_source=Twitter#Echobox=1568645434
+
+Quantum computers by AQT and University of Innsbruck leverage Cirq for quantum algorithm development
+https://nachrichten.idw-online.de/2019/09/16/quantum-computers-by-aqt-and-university-of-innsbruck-leverage-cirq-for-quantum-algorithm-development/
+
+New Proof Solves 80-Year-Old Irrational Number Problem
+https://www.scientificamerican.com/article/new-proof-solves-80-year-old-irrational-number-problem/?utm_medium=social&utm_content=organic&utm_source=twitter&utm_campaign=SciAm_&sf219487478=1
+
+Amplitude Estimation without Quantum Fourier Transform and Controlled Grover Operators
+https://github.com/Qiskit/qiskit-community-tutorials/blob/master/algorithms/SimpleIntegral_AEwoPE.ipynb
+
+Keep quantum computing global and open
+https://www.nature.com/articles/d41586-019-02675-5?utm_source=twitter&utm_medium=social&utm_content=organic&utm_campaign=NGMT_2_JNC_Nature
+
+Quantum radar has been demonstrated for the first time
+https://www.technologyreview.com/s/614160/quantum-radar-has-been-demonstrated-for-the-first-time/?utm_medium=tr_social&utm_campaign=site_visitor.unpaid.engagement&utm_source=Twitter#Echobox=1567609011
+
+A super-secure quantum internet just took another step closer to reality
+https://www.technologyreview.com/f/614209/a-super-secure-quantum-internet-just-took-another-step-closer-to-reality/?utm_medium=tr_social&utm_campaign=site_visitor.unpaid.engagement&utm_source=Twitter#Echobox=1566481515
+
 ## Papers
 Faster quantum simulation by randomization
 https://quantum-journal.org/papers/q-2019-09-02-182/
@@ -47,6 +78,9 @@ https://arxiv.org/abs/1909.05219
 
 Symmetry Configuration Mapping for Compact Representation of Quantum Chemistry on Quantum Computers
 https://arxiv.org/abs/1907.01493
+
+Oracle complexity classes and local measurements on physical Hamiltonians
+https://arxiv.org/abs/1909.05981
 
 A Quantum Approximate Optimization Algorithm for continuous problems
 https://arxiv.org/abs/1902.00409
