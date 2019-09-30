@@ -15,12 +15,24 @@ Paul Bernays Lectures
 * Lecture 3: The Quest for Quantum Computational Supremacy
 https://www.scottaaronson.com/blog/?p=4301
 
+The Matrix Cookbook
+https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf
+
+Computer Engineering Curricula 2016
+https://www.acm.org/binaries/content/assets/education/ce2016-final-report.pdf
+
+RVM on QC
+https://twitter.com/rdviii/status/1158558531789791233?s=21
+
 ## Fidelity Benchmarking
 True-Q Documentation (quantum benchmarking)
 https://trueq.quantumbenchmark.com/index.html
 
 Benchmarking Noise Extrapolation with OpenPulse
 https://arxiv.org/abs/1909.05219
+
+(Part 1) What is the Density Matrix in Quantum Computing?
+https://www.youtube.com/watch?v=7SNupt7JkoA&feature=youtu.be
 
 ## Google HW chips
 Mikhail Dyakonov, Skepticism of Quantum Computing
@@ -69,9 +81,45 @@ https://www.technologyreview.com/s/614160/quantum-radar-has-been-demonstrated-fo
 A super-secure quantum internet just took another step closer to reality
 https://www.technologyreview.com/f/614209/a-super-secure-quantum-internet-just-took-another-step-closer-to-reality/?utm_medium=tr_social&utm_campaign=site_visitor.unpaid.engagement&utm_source=Twitter#Echobox=1566481515
 
+Viewpoint: A Random Approach to Quantum Simulation
+https://physics.aps.org/articles/v12/91
+
+Random Compiler for Fast Hamiltonian Simulation
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.070503
+
+Chemists make first-ever ring of pure carbon
+https://www.nature.com/articles/d41586-019-02473-z?utm_source=dlvr.it&utm_medium=twitter
+
+Scientists Learn the Ropes on Tying Molecular Knots
+https://www.quantamagazine.org/scientists-learn-the-ropes-on-tying-molecular-knots-20181029
+
+Who’s afraid of Majorana qubits?
+https://blog.qutech.nl/index.php/2019/04/28/whos-afraid-of-majorana-qubits/?fbclid=IwAR1RywzxAtToIEDiaJ0O7XX9yVEofFmMNRZvmQePwTDkogaxgYh-EjKpfjo
+
+Scientists unveil the first-ever image of quantum entanglement
+https://phys.org/news/2019-07-scientists-unveil-first-ever-image-quantum.html
+
+What happens when you explode a chemical bond?
+https://phys.org/news/2019-07-chemical-bond.html
+
+Industry adopts quantum computing, qubit by qubit
+https://www.chemistryworld.com/news/industry-adopts-quantum-computing-qubit-by-qubit-/3010591.article
+
+量子コンピュータを用いた変分アルゴリズムと機械学習
+https://www.jps.or.jp/books/gakkaishi/2019/09/74-09seriesAIphys1.pdf
+
+虚振動とは？遷移状態とは？
+https://computational-chemistry.com/top/blog/2016/01/11/transition-state/
+
 ## Papers
+Randomized Benchmarking for Individual Quantum Gates
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.060501
+
 Faster quantum simulation by randomization
 https://quantum-journal.org/papers/q-2019-09-02-182/
+
+Clifford recompilation for faster classical simulation of quantum circuits
+https://quantum-journal.org/papers/q-2019-08-05-170/
 
 Benchmarking Noise Extrapolation with OpenPulse
 https://arxiv.org/abs/1909.05219
@@ -246,17 +294,35 @@ https://arxiv.org/abs/1909.06456
 Quantum simulation of molecular vibronic spectra on a superconducting bosonic processor
 https://arxiv.org/abs/1908.03598
 
+Efficient and Noise Resilient Measurements for Quantum Chemistry on Near-Term Quantum Computers
+https://arxiv.org/abs/1907.13117
+
 High-fidelity measurement of qubits encoded in multilevel superconducting circuits
 https://arxiv.org/abs/1908.01869
 
+Experimental data from a quantum computer verifies the generalized Pauli exclusion principle
+https://www.nature.com/articles/s42005-019-0110-3
+
 Development and Implementation of Excited-State Gradients for Local Hybrid Functionals
 https://pubs.acs.org/doi/10.1021/acs.jctc.9b00659
+
+Calculation of Molecular Vibrational Spectra on a Quantum Annealer
+https://pubs.acs.org/doi/10.1021/acs.jctc.9b00402
 
 Accuracy and Resource Estimations for Quantum Chemistry on a Near-Term Quantum Computer
 https://pubs.acs.org/doi/10.1021/acs.jctc.9b00236%E2%80%AC
 
 An adaptive variational algorithm for exact molecular simulations on a quantum computer
 https://www.nature.com/articles/s41467-019-10988-2
+
+An adaptive variational algorithm for exact molecular simulations on a quantum computer
+https://www.nature.com/articles/s41467-019-10988-2
+
+Evaluating two-electron-repulsion integrals over arbitrary orbitals using zero variance Monte Carlo: Application to full configuration interaction calculations with Slater-type orbitals
+https://aip.scitation.org/doi/10.1063/1.5114703
+
+Toward a Quantum-Chemical Benchmark Set for Enzymatically Catalyzed Reactions: Important Steps and Insights
+https://pubs.acs.org/doi/10.1021/acs.jpca.9b05088
 
 SU(2) non-Abelian gauge field theory in one dimension on digital quantum computers
 https://arxiv.org/abs/1908.06935
@@ -331,6 +397,9 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.526.9910&rep=rep1&type=
 
 Excitation energies, singlet–triplet energy gaps, spin–orbit matrix elements and heavy atom effects in BOIMPYs as possible photosensitizers for photodynamic therapy: a computational investigation
 https://pubs.rsc.org/en/content/articlelanding/2018/cp/c7cp06763a#!divAbstract
+
+Quasi-probabilities in conditioned quantum measurement and a geometric/statistical interpretation of Aharonov’s weak value
+https://academic.oup.com/ptep/article/2017/5/052A01/3798716
 
 Elucidating reaction mechanisms on quantum computers
 https://www.pnas.org/content/114/29/7555
@@ -546,4 +615,14 @@ https://arxiv.org/abs/1907.00514
 Improving the Cauchy-Schwarz inequality
 https://arxiv.org/abs/1907.05024
 
+quantumarticle – Document class for submissions to the Quantum journal
+https://ctan.org/pkg/quantumarticle
 
+Release Notes
+https://qiskit.org/documentation/release_notes.html
+
+Richard C. Brower
+http://physics.bu.edu/~brower/
+
+Department of Energy Announces $37 Million for Materials and Chemistry Research in Quantum Information Science
+https://science.osti.gov/-/media/bes/pdf/Funding/BES_QIS_Awards_FY2019.pdf
