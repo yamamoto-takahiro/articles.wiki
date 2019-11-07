@@ -1,3 +1,12 @@
+## Universal Quantum Simulators
+Seth Lloyd <br>
+```
+Feynman's 1982 conjecture, that quantum computers can be programmed to simulate any local quantum system, is shown to be correct.
+```
+* Discussion on classical and quantum simulation of local quantum system
+* Efficiency of local quantum system simulation (closed and open systems)
+* Error and computational time estimation via Trotter-Suzkuki expansion
+
 ## Challenges and Opportunities of Near-Term Quantum Computing Systems
 Corcoles, Kandala, Javadi-Abhari, McClure, Cross, Temme, Nation, Steffen, Gambetta <br>
 https://arxiv.org/abs/1910.02894
