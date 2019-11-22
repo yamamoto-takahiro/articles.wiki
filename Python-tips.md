@@ -502,6 +502,10 @@ class TestMyClass(unittest.TestCase):
 
     def test_method(self):
         ...
+
+    @unittest.skip("demonstrating skipping")
+    def test_skiped(self):
+        ...
 ```
 
 Ref: <br>
