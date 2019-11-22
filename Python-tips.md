@@ -488,6 +488,11 @@ python -m unittest -v test_module
 ```
 Passing the `-v` option to your test script will instruct `unittest.main()` to enable a higher level of verbosity.
 
+For executing all unit tests in a directory recursively 
+```shell
+python -m unittest discover .
+```
+
 ```python
 import unittest
 
