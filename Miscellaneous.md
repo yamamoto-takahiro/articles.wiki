@@ -302,6 +302,13 @@ Quantum Filter Diagonalization: Quantum Eigendecomposition without Full Quantum 
 ```
 https://arxiv.org/abs/1909.08925
 
+A Multireference Quantum Krylov Algorithm for Strongly Correlated Electrons
+Nicholas H. Stair, Renke Huang, Francesco A. Evangelista
+```
+MRSQK is a low-cost alternative to the quantum phase estimation algorithm that generates a target state as a linear combination of non-orthogonal Krylov basis states. This basis is constructed from a set of reference states via real-time evolution avoiding the numerical optimization of parameters.
+```
+https://arxiv.org/abs/1911.05163
+
 A Non-Orthogonal Variational Quantum Eigensolver
 https://arxiv.org/abs/1909.09114
 
@@ -517,6 +524,10 @@ https://arxiv.org/abs/1803.04933
 
 IonQ publications <br>
 https://ionq.com/resources
+
+## OpenQASM / OpenPulse
+Qiskit Backend Specifications for OpenQASM and OpenPulse Experiments
+https://arxiv.org/abs/1809.03452
 
 ## Hotelling's deflation method 
 Deflation Methods for Sparse PCA
