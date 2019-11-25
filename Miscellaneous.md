@@ -5,7 +5,7 @@ https://www.quantumtechcongress.com/
 第9回 量子化学スクール
 https://ccportal.ims.ac.jp/qcs2019
 
-## Lectures
+## Lectures / Notebooks
 Quantum Complexity Theory
 http://groups.uni-paderborn.de/fg-qi/courses/UPB_QCOMPLEXITY/2019/UPB_QCOMPLEXITY_syllabus.html
 
@@ -24,6 +24,9 @@ https://www.acm.org/binaries/content/assets/education/ce2016-final-report.pdf
 RVM on QC
 https://twitter.com/rdviii/status/1158558531789791233?s=21
 
+Quantum Algorithms with Qiskit
+https://quantum-computing.ibm.com/support/guides/quantum-algorithms-with-qiskit?section=5cbaf03974a4010049e1a2a9
+
 ## Fidelity Benchmarking
 True-Q Documentation (quantum benchmarking)
 https://trueq.quantumbenchmark.com/index.html
@@ -33,6 +36,31 @@ https://arxiv.org/abs/1909.05219
 
 (Part 1) What is the Density Matrix in Quantum Computing?
 https://www.youtube.com/watch?v=7SNupt7JkoA&feature=youtu.be
+
+Statistical analysis of randomized benchmarking
+Robin Harper, Ian Hincks, Chris Ferrie, Steven T. Flammia, Joel J. Wallman
+https://arxiv.org/abs/1901.00535
+
+Estimating the Coherence of Noise
+Joel J. Wallman, Christopher Granade, Robin Harper, Steven T. Flammia
+https://arxiv.org/abs/1503.07865
+
+Efficient measurement of quantum gate error by interleaved randomized benchmarking
+Easwar Magesan, Jay M. Gambetta, B. R. Johnson, Colm A. Ryan, Jerry M. Chow, Seth T. Merkel, Marcus P. da Silva, George A. Keefe, Mary B. Rothwell, Thomas A. Ohki, Mark B. Ketchen, M. Steffen
+https://arxiv.org/abs/1203.4550
+
+Noise tailoring for scalable quantum computation via randomized compiling
+Joel J. Wallman and Joseph Emerson
+https://journals.aps.org/pra/abstract/10.1103/PhysRevA.94.052325
+https://arxiv.org/abs/1512.01098
+
+Characterizing large-scale quantum computers via cycle benchmarking
+Alexander Erhard, Joel James Wallman, Lukas Postler, Michael Meth, Roman Stricker, Esteban Adrian Martinez, Philipp Schindler, Thomas Monz, Joseph Emerson, Rainer Blatt
+https://arxiv.org/abs/1902.08543
+
+## Topological codes
+Quantum Computation with Topological Codes: from qubit to topological fault-tolerance
+Keisuke Fujii
 
 ## Google HW chips
 Mikhail Dyakonov, Skepticism of Quantum Computing
@@ -49,12 +77,30 @@ Rabi oscillation, Ramsey fringes, bootstrapping
 Rabi oscillations, Ramsey fringes and spin echoes in an electrical circuit
 https://arxiv.org/abs/cond-mat/0209315
 
+Quantum Computing
+Thaddeus D. Ladd, Fedor Jelezko, Raymond Laflamme, Yasunobu Nakamura, Christopher Monroe, Jeremy L. O'Brien
+https://arxiv.org/abs/1009.2267
+
+Superconducting Qubits: Current State of Play
+Morten Kjaergaard, Mollie E. Schwartz, Jochen Braumüller, Philip Krantz, Joel I-Jan Wang, Simon Gustavsson, William D. Oliver
+https://arxiv.org/abs/1905.13641
+
+
 ## Quantum Computational Supremacy
 Characterizing Quantum Supremacy in Near-Term Devices
 https://arxiv.org/abs/1608.00263
 
 Establishing the Quantum Supremacy Frontier with a 281 Pflop/s Simulation
 https://arxiv.org/abs/1905.00444
+
+## Quantum Linear System
+Quantum linear systems algorithms: a primer
+Danial Dervovic, Mark Herbster, Peter Mountney, Simone Severini, Naïri Usher, Leonard Wossnig
+https://arxiv.org/abs/1802.08227
+
+Architectures for a quantum random access memory
+Vittorio Giovannetti, Seth Lloyd, Lorenzo Maccone
+https://arxiv.org/abs/0807.4994
 
 ## Articles
 Closing In on Quantum Error Correction
@@ -263,6 +309,32 @@ https://scirate.com/arxiv/1909.07522
 
 Quantum simulations of excited states with active-space downfolded Hamiltonians
 https://arxiv.org/abs/1909.06404
+
+Reducing qubit requirements for quantum simulation using molecular point group symmetries
+Kanav Setia, Richard Chen, Julia E. Rice, Antonio Mezzacapo, Marco Pistoia, James Whitfield
+https://arxiv.org/abs/1910.14644
+```
+In this work, we develop a formalism to reduce the number of qubits required for simulating molecules using spatial symmetries, by finding qubit representations of irreducible symmetry sectors. We present our results for various molecules and elucidate a formal connection of this work with a previous technique that analyzed generic Z2 Pauli symmetries.
+```
+
+Robust universal Hamiltonian quantum computing using two-body interactions
+Milad Marvian, Seth Lloyd
+```
+noise resilient universal adiabatic quantum computation using two-body interactions
+```
+
+Random Compiler for Fast Hamiltonian Simulation
+Earl Campbell
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.070503
+```
+ Therefore, it is especially suited to electronic structure Hamiltonians relevant to quantum chemistry
+```
+
+Quantum simulation of chemistry with sublinear scaling in basis size
+Ryan Babbush, Dominic W. Berry, Jarrod R. McClean and Hartmut Neven
+https://www.nature.com/articles/s41534-019-0199-y
+* number of plane wave orbitals
+* scaling in first quantization
 
 Discontinuous Galerkin discretization for quantum simulation of chemistry
 https://scirate.com/arxiv/1909.00028
