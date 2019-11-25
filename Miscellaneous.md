@@ -87,11 +87,18 @@ https://arxiv.org/abs/1905.13641
 
 
 ## Quantum Computational Supremacy
-Characterizing Quantum Supremacy in Near-Term Devices
+Characterizing Quantum Supremacy in Near-Term Devices <br>
 https://arxiv.org/abs/1608.00263
 
-Establishing the Quantum Supremacy Frontier with a 281 Pflop/s Simulation
+Establishing the Quantum Supremacy Frontier with a 281 Pflop/s Simulation <br>
 https://arxiv.org/abs/1905.00444
+
+Google 論文について <br>
+http://tomoyukimorimae.web.fc2.com/Googlepaper.pdf
+
+Sampling of globally depolarized random quantum circuit <br>
+Tomoyuki Morimae, Yuki Takeuchi, Seiichiro Tani <br>
+https://arxiv.org/abs/1911.02220
 
 ## Quantum Linear System
 Quantum linear systems algorithms: a primer
@@ -524,6 +531,12 @@ https://arxiv.org/abs/1803.04933
 
 IonQ publications <br>
 https://ionq.com/resources
+
+Classical algorithms for quantum mean values <br>
+Sergey Bravyi, David Gosset, Ramis Movassagh 
+* the mean value problem admit
+* constant-depth quantum circuits
+https://arxiv.org/abs/1909.11485
 
 ## OpenQASM / OpenPulse
 Qiskit Backend Specifications for OpenQASM and OpenPulse Experiments
