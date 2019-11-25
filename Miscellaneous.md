@@ -705,3 +705,14 @@ http://physics.bu.edu/~brower/
 
 Department of Energy Announces $37 Million for Materials and Chemistry Research in Quantum Information Science
 https://science.osti.gov/-/media/bes/pdf/Funding/BES_QIS_Awards_FY2019.pdf
+
+Flask 
+```
+Flask (source code) is a Python web framework built with a small core and easy-to-extend philosophy.
+```
+https://www.fullstackpython.com/flask.html
+
+Clang
+```
+The Clang project provides a language front-end and tooling infrastructure for languages in the C language family (C, C++, Objective C/C++, OpenCL, CUDA, ...
+```
