@@ -161,6 +161,15 @@ Andrew M. Childs, Nathan Wiebe <br>
 https://arxiv.org/abs/1202.5822
 
 ## Articles
+The Man Who Will Build Google's Elusive Quantum Computer
+https://www.wired.com/2014/09/martinis/
+
+IBM shows Qiskit can target multiple quantum systems
+https://devclass.com/2019/11/06/ibm-shows-qiskit-can-target-multiple-quantum-systems/
+
+Quantum battery could get a boost from entanglement
+https://physicsworld.com/a/quantum-battery-could-get-a-boost-from-entanglement/
+
 Closing In on Quantum Error Correction
 https://cacm.acm.org/magazines/2019/10/239668-closing-in-on-quantum-error-correction/fulltext
 
@@ -589,6 +598,18 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.526.9910&rep=rep1&type=
 Excitation energies, singlet–triplet energy gaps, spin–orbit matrix elements and heavy atom effects in BOIMPYs as possible photosensitizers for photodynamic therapy: a computational investigation
 https://pubs.rsc.org/en/content/articlelanding/2018/cp/c7cp06763a#!divAbstract
 
+Collective optimization for variational quantum eigensolvers <br>
+Dan-Bo Zhang, Tao Yin <br>
+https://arxiv.org/abs/1910.14030
+
+Universal Variational Quantum Computation
+Jacob Biamonte
+https://arxiv.org/abs/1903.04500
+
+Resource Estimation for Quantum Variational Simulations of the Hubbard Model: The Advantage of Multi-core NISQ Processing <br>
+Zhenyu Cai <br>
+https://arxiv.org/abs/1910.02719
+
 Quasi-probabilities in conditioned quantum measurement and a geometric/statistical interpretation of Aharonov’s weak value
 https://academic.oup.com/ptep/article/2017/5/052A01/3798716
 
@@ -598,6 +619,9 @@ https://www.pnas.org/content/114/29/7555
 A Precise Error Bound for Quantum Phase Estimation
 James M. Chappell ,Max A. Lohe,Lorenz von Smekal,Azhar Iqbal,Derek Abbott
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0019663
+
+Quantum phase estimation of multiple eigenvalues Recent citations for small-scale (noisy) experiments
+https://iopscience.iop.org/article/10.1088/1367-2630/aafb8e/pdf
 
 Qubit coupled-cluster method: A systematic approach to quantum chemistry on a quantum computer
 https://arxiv.org/abs/1809.03827
@@ -639,6 +663,10 @@ Scott Aaronson, Adam Bouland, Lynn Chua, George Lowther
 * no-go theorem
 https://arxiv.org/abs/1303.2834
 
+Quantum information processing with trapped ions
+* Mølmer-Sørenson gate
+https://qudev.phys.ethz.ch/static/content/courses/QSIT09/QSIT09_V10_slides.pdf
+
 ## QAOA
 QAOA for Max-Cut requires hundreds of qubits for quantum speed-up <br>
 G. G. Guerreschi & A. Y. Matsuura  <br>
@@ -653,6 +681,22 @@ output distribution of even the lowest depth version cannot be efficiently simul
 classical device
 ```
 https://arxiv.org/abs/1602.07674
+
+The Quantum Approximate Optimization Algorithm and the Sherrington-Kirkpatrick Model at Infinite Size <br>
+Edward Farhi, Jeffrey Goldstone, Sam Gutmann, Leo Zhou <br>
+```
+ As an algorithm running on a quantum computer, there is no need to search for optimal parameters on an instance-by-instance basis since we can determine them in advance. What we have here is a new framework for analyzing the QAOA, and our techniques can be of broad interest for evaluating its performance on more general problems.
+```
+https://arxiv.org/abs/1910.08187
+
+## Quantum game
+A generalization of CHSH and the algebraic structure of optimal strategies
+David Cui, Arthur Mehta, Hamoon Mousavi, Seyed Sajjad Nezhadi
+https://arxiv.org/abs/1911.01593
+
+Adaptive Quantum Computation, Constant Depth Quantum Circuits and Arthur-Merlin Games
+Barbara M. Terhal, David P. DiVincenzo
+https://arxiv.org/abs/quant-ph/0205133
 
 ## OpenQASM / OpenPulse
 Qiskit Backend Specifications for OpenQASM and OpenPulse Experiments <br>
@@ -714,13 +758,18 @@ https://www.codementor.io/sheena/python-path-virtualenv-import-for-beginners-du1
 * https://realpython.com/primer-on-python-decorators/
 * http://scipy-lectures.org/intro/numpy/auto_examples/plot_polyfit.html
 * https://docs.scipy.org/doc/numpy/reference/generated/numpy.polyfit.html
-https://www.tutorialspoint.com/python/dictionary_get.htm
-https://www.geeksforgeeks.org/filter-in-python/
-https://www.geeksforgeeks.org/numpy-median-in-python/
-https://www.tutorialspoint.com/python/list_list.htm
-https://www.tutorialsteacher.com/python/python-reduce-function
-https://www.geeksforgeeks.org/enumerate-in-python/
-https://www.geeksforgeeks.org/use-yield-keyword-instead-return-keyword-python/
+* https://www.tutorialspoint.com/python/dictionary_get.htm
+* https://www.geeksforgeeks.org/filter-in-python/
+* https://www.geeksforgeeks.org/numpy-median-in-python/
+* https://www.tutorialspoint.com/python/list_list.htm
+* https://www.tutorialsteacher.com/python/python-reduce-function
+* https://thepythonguru.com/python-builtin-functions/reduce/
+* https://www.geeksforgeeks.org/enumerate-in-python/
+* https://www.geeksforgeeks.org/use-yield-keyword-instead-return-keyword-python/
+* https://www.programiz.com/python-programming/methods/built-in/divmod
+
+Benefits of using Azure API Management with microservices
+https://azure.microsoft.com/en-au/blog/benefits-of-using-azure-api-management-with-microservices/
 
 What does the np.random.binomial function return?
 https://discuss.codecademy.com/t/what-does-the-np-random-binomial-function-return/361162
@@ -788,6 +837,9 @@ http://www.bris.ac.uk/chemistry/people/fred-r-manby/pub/107707714
 
 Coupled-cluster methods with internal and semi-internal triply excited clusters: Vibrational spectrum of the HF molecule
 https://aip.scitation.org/doi/10.1063/1.479968
+
+Relativistic Real-Time Time-Dependent Equation-of-Motion Coupled-Cluster
+https://pubs.acs.org/doi/abs/10.1021/acs.jctc.9b00729
 
 非経験的密度行列繰り込み群に基づく多参照電子状態理論
 Ab initio Density Matrix Renormalization Group Theory for Multireference Quantum Chemistry
@@ -890,3 +942,21 @@ https://member.ipmu.jp/yuji.tachikawa/misc/for-undergrads.html
 
 博士論文執筆の際にお願いしたいこと
 https://member.ipmu.jp/yuji.tachikawa/misc/dron.html
+
+日本の漢字
+https://www.beret.co.jp/column/319.html
+
+Yao <br>
+https://github.com/Roger-luo/quantum-benchmarks
+
+国民祭典 1 <br>
+http://www.news24.jp/articles/2019/11/09/07541718.html
+
+国民祭典 2 <br>
+http://www.news24.jp/articles/2019/11/09/07541720.html
+
+パレード <br>
+http://www.news24.jp/articles/2019/11/10/07542041.html
+
+
+http://www.news24.jp/articles/2019/11/20/06547549.html?cx_genre-pcclick=trend-international
