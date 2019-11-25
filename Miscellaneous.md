@@ -21,6 +21,10 @@ https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf
 Hamiltonians and the Adiabatic Algorithm
 https://www.scottaaronson.com/qclec/25.pdf
 
+An Introduction to Quantum Algorithms
+Emma Strubell
+https://people.cs.umass.edu/~strubell/doc/quantum_tutorial.pdf
+
 Computer Engineering Curricula 2016
 https://www.acm.org/binaries/content/assets/education/ce2016-final-report.pdf
 
@@ -29,6 +33,10 @@ https://twitter.com/rdviii/status/1158558531789791233?s=21
 
 Quantum Algorithms with Qiskit
 https://quantum-computing.ibm.com/support/guides/quantum-algorithms-with-qiskit?section=5cbaf03974a4010049e1a2a9
+
+The Method of Second Quantization <br>
+Jeppe Olsen <br>
+https://link.springer.com/chapter/10.1007/978-3-642-58150-2_2
 
 ## Fidelity Benchmarking
 True-Q Documentation (quantum benchmarking)
@@ -89,8 +97,15 @@ Morten Kjaergaard, Mollie E. Schwartz, Jochen Braumüller, Philip Krantz, Joel I
 https://arxiv.org/abs/1905.13641
 
 ## Quantum Computational Supremacy
-Quantum supremacy using a programmable superconducting processor
+Quantum supremacy using a programmable superconducting processor <br>
 https://www.nature.com/articles/s41586-019-1666-5
+
+Supplementary information <br>
+https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-019-1666-5/MediaObjects/41586_2019_1666_MOESM1_ESM.pdf
+https://arxiv.org/abs/1910.11333
+
+Quantum supremacy using a programmable superconducting processor - J. Martinis - 11/1/2019
+https://www.youtube.com/watch?v=FklMpRiTeTA&feature=youtu.be
 
 Characterizing Quantum Supremacy in Near-Term Devices <br>
 https://arxiv.org/abs/1608.00263
@@ -110,6 +125,10 @@ Quantum linear systems algorithms: a primer <br>
 Danial Dervovic, Mark Herbster, Peter Mountney, Simone Severini, Naïri Usher, Leonard Wossnig <br>
 https://arxiv.org/abs/1802.08227
 
+Quantum Algorithms for Hamiltonian Simulation <br>
+Dominic W. Berry, Graeme Ahokas, Richard Cleve, and Barry, C. Sanders <br>
+https://www.iqst.ca/people/home/bsanders/BACSChapter4.pdf
+
 Variational Quantum Linear Solver: A Hybrid Algorithm for Linear Systems <br>
 Carlos Bravo-Prieto, Ryan LaRose, M. Cerezo, Yigit Subasi, Lukasz Cincio, Patrick J. Coles 
 ```
@@ -128,6 +147,18 @@ https://arxiv.org/abs/0807.4994
 Simulating Hamiltonian dynamics on a quantum computer <br>
 Andrew Childs <br>
 https://www.cs.umd.edu/~amchilds/talks/hamiltonian.pdf
+
+Efficient quantum algorithms for simulating sparse Hamiltonians <br>
+Dominic W. Berry, Graeme Ahokas, Richard Cleve, Barry C. Sanders <br>
+https://arxiv.org/abs/quant-ph/0508139
+
+Universal Quantum Simulators <br>
+Author(s): Seth Lloyd <br>
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.654.7909&rep=rep1&type=pdf
+
+Hamiltonian Simulation Using Linear Combinations of Unitary Operations <br>
+Andrew M. Childs, Nathan Wiebe <br>
+https://arxiv.org/abs/1202.5822
 
 ## Articles
 Closing In on Quantum Error Correction
@@ -183,6 +214,9 @@ https://www.jps.or.jp/books/gakkaishi/2019/09/74-09seriesAIphys1.pdf
 
 虚振動とは？遷移状態とは？
 https://computational-chemistry.com/top/blog/2016/01/11/transition-state/
+
+Raman Spectroscopy Basics
+http://web.pdx.edu/~larosaa/Applied_Optics_464-564/Projects_Optics/Raman_Spectrocopy/Raman_Spectroscopy_Basics_PRINCETON-INSTRUMENTS.pdf
 
 ## Papers
 Randomized Benchmarking for Individual Quantum Gates
@@ -489,6 +523,10 @@ https://arxiv.org/abs/1908.03635
 Generative Models for Automatic Chemical Design
 https://arxiv.org/abs/1907.01632
 
+Creating superpositions that correspond to efficiently integrable probability distributions <br>
+Lov Grover, Terry Rudolph <br>
+https://arxiv.org/abs/quant-ph/0208112
+
 Optimizing quantum heuristics with meta-learning
 https://arxiv.org/abs/1908.03185
 
@@ -557,6 +595,10 @@ https://academic.oup.com/ptep/article/2017/5/052A01/3798716
 Elucidating reaction mechanisms on quantum computers
 https://www.pnas.org/content/114/29/7555
 
+A Precise Error Bound for Quantum Phase Estimation
+James M. Chappell ,Max A. Lohe,Lorenz von Smekal,Azhar Iqbal,Derek Abbott
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0019663
+
 Qubit coupled-cluster method: A systematic approach to quantum chemistry on a quantum computer
 https://arxiv.org/abs/1809.03827
 
@@ -588,15 +630,39 @@ Sergey Bravyi, David Gosset, Ramis Movassagh
 * constant-depth quantum circuits
 https://arxiv.org/abs/1909.11485
 
+High Performance Emulation of Quantum Circuits <br>
+Thomas Häner, Damian S. Steiger, Mikhail Smelyanskiy, Matthias Troyer <br>
+https://arxiv.org/abs/1604.06460
+
+Psi-Epistemic Theories: The Role of Symmetry <br>
+Scott Aaronson, Adam Bouland, Lynn Chua, George Lowther
+* no-go theorem
+https://arxiv.org/abs/1303.2834
+
+## QAOA
+QAOA for Max-Cut requires hundreds of qubits for quantum speed-up <br>
+G. G. Guerreschi & A. Y. Matsuura  <br>
+https://www.nature.com/articles/s41598-019-43176-9
+
+Quantum Supremacy through the Quantum Approximate Optimization Algorithm <br>
+Edward Farhi, Aram W Harrow
+```
+Here we argue that beyond its possible computational value the QAOA can exhibit a form
+of “Quantum Supremacy” in that, based on reasonable complexity theoretic assumptions, the
+output distribution of even the lowest depth version cannot be efficiently simulated on any
+classical device
+```
+https://arxiv.org/abs/1602.07674
+
 ## OpenQASM / OpenPulse
-Qiskit Backend Specifications for OpenQASM and OpenPulse Experiments
+Qiskit Backend Specifications for OpenQASM and OpenPulse Experiments <br>
 https://arxiv.org/abs/1809.03452
 
 ## Hotelling's deflation method 
-Deflation Methods for Sparse PCA
+Deflation Methods for Sparse PCA <br>
 https://pdfs.semanticscholar.org/9335/343c63058494c63bccd27af8c1dc77dfd9af.pdf
 
-Computation of matrix eigenvalues and eigenvectors 
+Computation of matrix eigenvalues and eigenvectors  <br>
 http://www.robots.ox.ac.uk/~sjrob/Teaching/EngComp/ecl4.pdf
 
 ## Optimization
@@ -636,6 +702,9 @@ https://www.codementor.io/sheena/python-path-virtualenv-import-for-beginners-du1
 * https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.dot.html
 * https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csc_matrix.html#scipy.sparse.csc_matrix
 * https://cmdlinetips.com/2019/01/3-ways-to-create-sparse-matrix-in-coo-format-with-scipy/
+* https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.matrix_power.html
+* https://docs.scipy.org/doc/numpy-1.13.0/reference/generated/numpy.angle.html
+* https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.expm.html
 * https://docs.scipy.org/doc/numpy/reference/generated/numpy.ones.html
 * https://docs.scipy.org/doc/numpy/reference/generated/numpy.concatenate.html
 * https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.LinearOperator.html
@@ -651,6 +720,7 @@ https://www.geeksforgeeks.org/numpy-median-in-python/
 https://www.tutorialspoint.com/python/list_list.htm
 https://www.tutorialsteacher.com/python/python-reduce-function
 https://www.geeksforgeeks.org/enumerate-in-python/
+https://www.geeksforgeeks.org/use-yield-keyword-instead-return-keyword-python/
 
 What does the np.random.binomial function return?
 https://discuss.codecademy.com/t/what-does-the-np-random-binomial-function-return/361162
@@ -735,6 +805,10 @@ http://sirius.chem.vt.edu/wiki/doku.php?id=crawdad:programming:project12
 
 Department of Energy Announces $37 Million for Materials and Chemistry Research in Quantum Information Science
 https://science.osti.gov/-/media/bes/pdf/Funding/BES_QIS_Awards_FY2019.pdf
+
+Ab-Initio Molecular Dynamics
+Thomas D. Kühne
+https://arxiv.org/abs/1201.5945
 
 What’s New in Qiskit 0.12
 https://medium.com/qiskit/whats-new-in-qiskit-0-12-8af80fe42bf7
