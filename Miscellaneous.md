@@ -296,6 +296,10 @@ Computational Chemistry on Quantum Computers
 https://arxiv.org/abs/1909.11146
 
 Quantum Filter Diagonalization: Quantum Eigendecomposition without Full Quantum Phase Estimation
+```
+(QFD) that lies somewhere between the variational quantum eigensolver (VQE) and the phase estimation algorithm (PEA) in terms of required quantum circuit resources and conceptual simplicity. 
+ QFD uses a set of of time-propagated guess states as a variational basis for approximate diagonalization of a sparse Pauli Hamiltonian
+```
 https://arxiv.org/abs/1909.08925
 
 A Non-Orthogonal Variational Quantum Eigensolver
@@ -329,6 +333,18 @@ https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.070503
 ```
  Therefore, it is especially suited to electronic structure Hamiltonians relevant to quantum chemistry
 ```
+
+A Jastrow-type decomposition in quantum chemistry for low-depth quantum circuits
+https://arxiv.org/abs/1909.12410
+
+4.3.2 Form of Jastrow factor
+https://web.ornl.gov/~kentpr/thesis/pkthnode26.html
+
+Highly Efficient and Scalable Compound Decomposition of Two-Electron Integral Tensor and Its Application in Coupled Cluster Calculations.
+https://www.ncbi.nlm.nih.gov/pubmed/28834428
+
+On the Bass-Quillen Conjecture
+https://arxiv.org/abs/1810.00617
 
 Quantum simulation of chemistry with sublinear scaling in basis size
 Ryan Babbush, Dominic W. Berry, Jarrod R. McClean and Hartmut Neven
@@ -387,8 +403,9 @@ https://pubs.acs.org/doi/10.1021/acs.jctc.9b00236%E2%80%AC
 An adaptive variational algorithm for exact molecular simulations on a quantum computer
 https://www.nature.com/articles/s41467-019-10988-2
 
-An adaptive variational algorithm for exact molecular simulations on a quantum computer
-https://www.nature.com/articles/s41467-019-10988-2
+Supplementary Information for: An adaptive variational algorithm for exact molecular simulations on a quantum computer <br>
+Grimsley et al. <br>
+https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-019-10988-2/MediaObjects/41467_2019_10988_MOESM1_ESM.pdf
 
 Evaluating two-electron-repulsion integrals over arbitrary orbitals using zero variance Monte Carlo: Application to full configuration interaction calculations with Slater-type orbitals
 https://aip.scitation.org/doi/10.1063/1.5114703
@@ -716,3 +733,6 @@ Clang
 ```
 The Clang project provides a language front-end and tooling infrastructure for languages in the C language family (C, C++, Objective C/C++, OpenCL, CUDA, ...
 ```
+
+Getting Started With Testing in Python
+https://realpython.com/python-testing/
