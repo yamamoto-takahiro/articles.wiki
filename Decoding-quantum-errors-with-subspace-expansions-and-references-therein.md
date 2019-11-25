@@ -1,0 +1,23 @@
+Decoding quantum errors with subspace expansions <br>
+Jarrod R. McClean, Zhang Jiang, Nicholas C. Rubin, Ryan Babbush, Hartmut Neven <br>
+https://arxiv.org/abs/1903.05786
+
+Hybrid Quantum-Classical Hierarchy for Mitigation of Decoherence and Determination of Excited States <br>
+Jarrod R. McClean, Mollie E. Schwartz, Jonathan Carter, Wibe A. de Jong <br>
+https://arxiv.org/abs/1603.05681
+
+Error-mitigated digital quantum simulation <br>
+Sam McArdle, Xiao Yuan, Simon Benjamin <br>
+https://arxiv.org/abs/1807.02467
+
+Low-cost error mitigation by symmetry verification <br>
+X. Bonet-Monroig, R. Sagastizabal, M. Singh, T.E. O'Brien <br>
+https://arxiv.org/abs/1807.10050
+
+Single-Shot Fault-Tolerant Quantum Error Correction <br>
+Héctor Bombín <br>
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.5.031043
+
+A theory of single-shot error correction for adversarial noise <br>
+Earl T. Campbell <br>
+https://arxiv.org/abs/1805.09271
