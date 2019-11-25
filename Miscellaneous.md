@@ -422,6 +422,13 @@ https://arxiv.org/abs/1303.6814
 derivation of destructive SWAP test, appeared in Higgot's paper
 ```
 
+Approximate Quantum Fourier Transform with O(nlog(n)) T gates <br>
+Yunseong Nam, Yuan Su, Dmitri Maslov <br>
+https://arxiv.org/abs/1803.04933
+
+IonQ publications <br>
+https://ionq.com/resources
+
 ## Hotelling's deflation method 
 Deflation Methods for Sparse PCA
 https://pdfs.semanticscholar.org/9335/343c63058494c63bccd27af8c1dc77dfd9af.pdf
