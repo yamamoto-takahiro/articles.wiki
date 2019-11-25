@@ -6,6 +6,9 @@ Hybrid Quantum-Classical Hierarchy for Mitigation of Decoherence and Determinati
 Jarrod R. McClean, Mollie E. Schwartz, Jonathan Carter, Wibe A. de Jong <br>
 https://arxiv.org/abs/1603.05681
 
+Computation of Molecular Spectra on a Quantum Processor with an Error-Resilient Algorithm <br>
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.011021
+
 Error-mitigated digital quantum simulation <br>
 Sam McArdle, Xiao Yuan, Simon Benjamin <br>
 https://arxiv.org/abs/1807.02467
