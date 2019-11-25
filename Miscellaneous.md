@@ -18,6 +18,9 @@ https://www.scottaaronson.com/blog/?p=4301
 The Matrix Cookbook
 https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf
 
+Hamiltonians and the Adiabatic Algorithm
+https://www.scottaaronson.com/qclec/25.pdf
+
 Computer Engineering Curricula 2016
 https://www.acm.org/binaries/content/assets/education/ce2016-final-report.pdf
 
@@ -85,8 +88,10 @@ Superconducting Qubits: Current State of Play
 Morten Kjaergaard, Mollie E. Schwartz, Jochen Braumüller, Philip Krantz, Joel I-Jan Wang, Simon Gustavsson, William D. Oliver
 https://arxiv.org/abs/1905.13641
 
-
 ## Quantum Computational Supremacy
+Quantum supremacy using a programmable superconducting processor
+https://www.nature.com/articles/s41586-019-1666-5
+
 Characterizing Quantum Supremacy in Near-Term Devices <br>
 https://arxiv.org/abs/1608.00263
 
@@ -101,13 +106,28 @@ Tomoyuki Morimae, Yuki Takeuchi, Seiichiro Tani <br>
 https://arxiv.org/abs/1911.02220
 
 ## Quantum Linear System
-Quantum linear systems algorithms: a primer
-Danial Dervovic, Mark Herbster, Peter Mountney, Simone Severini, Naïri Usher, Leonard Wossnig
+Quantum linear systems algorithms: a primer <br>
+Danial Dervovic, Mark Herbster, Peter Mountney, Simone Severini, Naïri Usher, Leonard Wossnig <br>
 https://arxiv.org/abs/1802.08227
 
-Architectures for a quantum random access memory
-Vittorio Giovannetti, Seth Lloyd, Lorenzo Maccone
+Variational Quantum Linear Solver: A Hybrid Algorithm for Linear Systems <br>
+Carlos Bravo-Prieto, Ryan LaRose, M. Cerezo, Yigit Subasi, Lukasz Cincio, Patrick J. Coles 
+```
+We propose a cost function based on the overlap between |b> and A|x>, and we derive an operational meaning for this cost in terms of the solution precision. We also introduce a quantum circuit to estimate this cost, while showing that this cost cannot be efficiently estimated classically. Using Rigetti's quantum computer, we successfully implement our algorithm up to a problem size of 32x32.
+```
+https://arxiv.org/abs/1909.05820
+
+Variational Quantum Linear Solver <br>
+Author: Andrea Mari <br>
+https://pennylane.ai/qml/app/tutorial_vqls.html
+
+Architectures for a quantum random access memory <br>
+Vittorio Giovannetti, Seth Lloyd, Lorenzo Maccone <br>
 https://arxiv.org/abs/0807.4994
+
+Simulating Hamiltonian dynamics on a quantum computer <br>
+Andrew Childs <br>
+https://www.cs.umd.edu/~amchilds/talks/hamiltonian.pdf
 
 ## Articles
 Closing In on Quantum Error Correction
@@ -369,6 +389,10 @@ https://www.nature.com/articles/s41534-019-0199-y
 Discontinuous Galerkin discretization for quantum simulation of chemistry
 https://scirate.com/arxiv/1909.00028
 
+Calculation of excited states via symmetry constraints in the Variational Quantum Eigensolver <br>
+Gabriel Greene-Diniz, David Muñoz Ramo <br>
+https://arxiv.org/abs/1910.05168
+
 Experimental realization of Shor's quantum factoring algorithm using nuclear magnetic resonance
 https://www.nature.com/articles/414883a
 
@@ -423,6 +447,32 @@ https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-019-10988-2/Media
 
 Evaluating two-electron-repulsion integrals over arbitrary orbitals using zero variance Monte Carlo: Application to full configuration interaction calculations with Slater-type orbitals
 https://aip.scitation.org/doi/10.1063/1.5114703
+
+Challenges and Opportunities of Near-Term Quantum Computing Systems
+A. D. Corcoles, A. Kandala, A. Javadi-Abhari, D. T. McClure, A. W. Cross, K. Temme, P. D. Nation, M. Steffen, J. M. Gambetta
+https://arxiv.org/abs/1910.02894
+
+The minimum parameterization of the wave function for the many-body electronic Schrödinger equation. I. Theory and ansatz
+Lasse Kragh Sørensen
+```
+It is shown that the exponential scaling with the number of particles plaguing all other correlation methods stems from the expansion of the wave function in one-particle basis sets. It is demonstrated that using a geminal basis, which fulfill a Lie algebra, the parametrization of the exact wave function becomes independent of the number of particles and only scale quadratic with the number of basis functions in the optimized basis. The result- ing antisymmetrized geminal power wave function is shown to fulfill the necessary and sufficient conditions for the exact wavefunction, treat all electrons and electron pairs equally, be invariant to all orbital rotations and virtual-virtual and occupied-occupied geminal rotations, be the most compact representation of the exact wave function possible and contain exactly the same amount of information as the two-particle reduced density matrix. 
+```
+https://arxiv.org/abs/1910.06633
+
+Why quantum chemistry is hard
+Scott Aaronson
+* DFT and simulation on quantum computer
+https://www.nature.com/articles/nphys1415?draft=marketing&proof=true
+
+Computational complexity of interacting electrons and fundamental limitations of density functional theory
+Norbert Schuch & Frank Verstraete
+```
+Here, we show that the field of computational complexity imposes fundamental limitations on density functional theory. In particular, if the associated ‘universal functional’ could be found efficiently, this would imply that any problem in the computational complexity class Quantum Merlin Arthur could be solved efficiently. 
+... 
+This work illustrates how the field of quantum computing could be useful even if quantum computers were never built.
+```
+https://www.nature.com/articles/nphys1370?draft=marketing&proof=true <br>
+https://arxiv.org/abs/0712.0483
 
 Toward a Quantum-Chemical Benchmark Set for Enzymatically Catalyzed Reactions: Important Steps and Insights
 https://pubs.acs.org/doi/10.1021/acs.jpca.9b05088
@@ -760,3 +810,9 @@ The Clang project provides a language front-end and tooling infrastructure for l
 
 Getting Started With Testing in Python
 https://realpython.com/python-testing/
+
+うちの研究室 (String theory) に興味のある学生さんへ
+https://member.ipmu.jp/yuji.tachikawa/misc/for-undergrads.html
+
+博士論文執筆の際にお願いしたいこと
+https://member.ipmu.jp/yuji.tachikawa/misc/dron.html
