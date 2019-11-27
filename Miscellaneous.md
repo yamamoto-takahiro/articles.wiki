@@ -6,6 +6,10 @@ https://www.quantumtechcongress.com/
 https://ccportal.ims.ac.jp/qcs2019
 
 ## Lectures / Notebooks
+A Mini-Introduction To Information Theory <br>
+Edward Witten <br>
+https://arxiv.org/abs/1805.11965
+
 Quantum Complexity Theory
 http://groups.uni-paderborn.de/fg-qi/courses/UPB_QCOMPLEXITY/2019/UPB_QCOMPLEXITY_syllabus.html
 
