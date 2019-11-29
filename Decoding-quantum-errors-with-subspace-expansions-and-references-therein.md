@@ -1,3 +1,26 @@
+## Their work
+### Error correcting code space
+degenerate Code Hamiltonian 
+
+#### Experiment
+* Error correcting code space (e.g. [5, 1, 3] code)
+
+### Projection with symmetry
+* (e.g. up/down spin parity + non-local symmetry)
+
+#### Idea
+* projection to subspace that preserves symmetries
+* find optimal linear combination of projector
+
+#### Experiment
+prepare ground state + depolarization for each qubit ()
+
+## Future work
+* application to VQE (depolarization for each gate)
+* choice of `S` (stabilizer generator set)
+* [5, 1, 3] code for VQE (T-gate ?)
+
+## References
 Decoding quantum errors with subspace expansions <br>
 Jarrod R. McClean, Zhang Jiang, Nicholas C. Rubin, Ryan Babbush, Hartmut Neven <br>
 https://arxiv.org/abs/1903.05786
