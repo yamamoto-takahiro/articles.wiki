@@ -16,11 +16,14 @@ degenerate Code Hamiltonian
 prepare ground state + depolarization for each qubit ()
 
 ## Future work
+### Validation on simulator
 * application to VQE (depolarization for each gate)
 * relation with VQGO (1810.12745) and sampling
 * choice of `S` (stabilizer generator set)
 * Comparison with Ref. [Low-cost error mitigation by symmetry verification: 1807.10050]
 * [5, 1, 3] code for VQE (T-gate ?)
+
+### Experiments on Rigetti machines
 
 ## References
 Decoding quantum errors with subspace expansions <br>
