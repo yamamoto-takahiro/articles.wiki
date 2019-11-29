@@ -18,6 +18,7 @@ prepare ground state + depolarization for each qubit ()
 ## Future work
 * application to VQE (depolarization for each gate)
 * choice of `S` (stabilizer generator set)
+* Comparison with Ref. [Low-cost error mitigation by symmetry verification: 1807.10050]
 * [5, 1, 3] code for VQE (T-gate ?)
 
 ## References
