@@ -1,4 +1,18 @@
-## Their work
+## Work in 1910.00129
+### Error correcting code space
+
+#### Experiment
+* hydrogen molecular ground energy
+* end-to-end quantum-chemical calculation
+* Error-detection code space ([4, 2, 2] code)
+* 2 logical qubits in 4 physical qubits
+* uses 2 ancillary qubits: one for initial state preparation and the other for `R_Y` gates
+* facilitates a single bit-flip and phase-flip error
+* readout error correction technique (Bayesian probabilistic model)
+
+## Work in 1903.05786
+Decoding quantum errors with subspace expansions
+
 ### Error correcting code space
 degenerate Code Hamiltonian 
 
