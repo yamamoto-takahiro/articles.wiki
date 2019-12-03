@@ -1,5 +1,7 @@
 ## Work in 1910.00129
-### Error correcting code space
+### Error correcting methods
+* [4, 2, 2] code
+* readout error correction
 
 #### Experiment
 * hydrogen molecular ground energy
@@ -10,6 +12,16 @@
 * facilitates a single bit-flip and phase-flip error
 * readout error correction technique (Bayesian probabilistic model)
 * Experimented on IBMQ 20-qubit Tokyo
+
+## Work in 1807.10050
+### Error correcting methods
+* symmetry-QSE
+* ancilla symmetry verification
+* in-line symmetry verification
+* bulk symmetry verification
+
+#### Experiment
+* density matrix simulation
 
 ## Work in 1903.05786
 Decoding quantum errors with subspace expansions
