@@ -23,6 +23,10 @@
 #### Experiment
 * density matrix simulation
 
+## Work in 1902.11258
+### Error correcting methods
+#### Experiment
+
 ## Work in 1903.05786
 Decoding quantum errors with subspace expansions
 
