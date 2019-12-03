@@ -9,6 +9,7 @@
 * uses 2 ancillary qubits: one for initial state preparation and the other for `R_Y` gates
 * facilitates a single bit-flip and phase-flip error
 * readout error correction technique (Bayesian probabilistic model)
+* Experimented on IBMQ 20-qubit Tokyo
 
 ## Work in 1903.05786
 Decoding quantum errors with subspace expansions
