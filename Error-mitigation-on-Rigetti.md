@@ -19,6 +19,7 @@
 * ancilla symmetry verification
 * in-line symmetry verification
 * bulk symmetry verification
+* symmetry rotation
 
 #### Experiment
 * density matrix simulation
