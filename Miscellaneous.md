@@ -164,6 +164,10 @@ Hamiltonian Simulation Using Linear Combinations of Unitary Operations <br>
 Andrew M. Childs, Nathan Wiebe <br>
 https://arxiv.org/abs/1202.5822
 
+The density-matrix renormalization group in the age of matrix product states <br>
+Ulrich Schollwoeck <br>
+https://arxiv.org/abs/1008.3477
+
 ## Articles
 The Man Who Will Build Google's Elusive Quantum Computer
 https://www.wired.com/2014/09/martinis/
