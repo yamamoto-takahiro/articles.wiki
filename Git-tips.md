@@ -77,3 +77,6 @@ Note also that unreachable commits, if they are present, are only those commits 
 
 Ref
 https://stackoverflow.com/questions/2613903/does-deleting-a-branch-in-git-remove-it-from-the-history
+
+## Travis-CI
+https://zonca.github.io/2017/09/automated-testing-travis-ci-github.html
