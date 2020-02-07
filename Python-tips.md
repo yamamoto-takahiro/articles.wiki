@@ -4,6 +4,11 @@ $ python setup.py install
 ```
 
 # Module
+```
+package_name = __import__('qamuy-cli.qamuy-cli')
+from package_name import * 
+```
+
 `importlib.reload(module)`
 ```
 Reload a previously imported module. The argument must be a module object, 
