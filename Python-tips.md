@@ -5,7 +5,7 @@ $ python setup.py install
 
 # Module
 ```
-package_name = __import__('qamuy-cli.qamuy-cli')
+package_name = __import__('module-name')
 from package_name import * 
 ```
 
