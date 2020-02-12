@@ -550,7 +550,8 @@ python_version = "3.6"
 ```
 
 ### `Pipfile.lock`
-This file enables deterministic builds by specifying the exact requirements for reproducing an environment. It contains exact versions for packages and hashes to support more secure verification, which pip itself now supports as well. An example file might look like the following. Note that the syntax for this file is JSON and that I’ve excluded parts of the file with ...:
+* enables deterministic builds by specifying the exact requirements for reproducing an environment. 
+* contains exact versions for packages and hashes to support more secure verification, which pip itself now supports as well. 
 
 ```json
 {
@@ -570,13 +571,6 @@ This file enables deterministic builds by specifying the exact requirements for 
             "git": "https://github.com/requests/requests.git",
             "ref": "4ea09e49f7d518d365e7c6f7ff6ed9ca70d6ec2e"
         },
-        "werkzeug": {
-            "hashes": [
-                "sha256:d5da73735293558eb1651ee2fddc4d0dedcfa06538b8813a2e20011583c9e49b",
-                "sha256:c3fd7a7d41976d9f44db327260e263132466836cef6f91512889ed60ad26557c"
-            ],
-            "version": "==0.14.1"
-        }
         ...
     },
     "develop": {
