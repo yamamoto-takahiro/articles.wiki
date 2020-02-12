@@ -12,3 +12,5 @@ val = np.dot(a, b)
 
 `numpy.transpose`
 https://numpy.org/doc/1.18/reference/generated/numpy.transpose.html
+
+`numpy.linalg.pinv`
