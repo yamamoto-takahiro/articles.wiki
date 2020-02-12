@@ -13,4 +13,6 @@ val = np.dot(a, b)
 `numpy.transpose`
 https://numpy.org/doc/1.18/reference/generated/numpy.transpose.html
 
-`numpy.linalg.pinv`
+`numpy.linalg.pinv` <br>
+Computing SVD and pseudoinverse <br>
+https://www.johndcook.com/blog/2018/05/05/svd/
