@@ -589,3 +589,6 @@ python_version = "3.6"
 Ref: <br>
 Pipenv: A Guide to the New Python Packaging Tool <br>
 https://realpython.com/pipenv-guide/
+
+## Python Boilerplate
+https://www.python-boilerplate.com/py3+executable
