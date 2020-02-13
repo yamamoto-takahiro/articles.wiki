@@ -524,6 +524,44 @@ Logging facility for Python <br>
 https://docs.python.org/3/library/logging.html
 
 ## Pipenv
+
+```shell
+pipenv install numpy
+```
+
+Pipfile:
+```
+[packages]
+numpy = "*"
+```
+
+NumPy is also appended in `Pipfile.lock`.
+
+```shell
+pipenv install --dev autopep8 flake8
+```
+
+```
+Pipfile
+[dev-packages]
+autopep8 = "*"
+flake8 = "*"
+```
+
+```shell
+pipenv install -r ./requirements.txt
+```
+
+```shell
+pipenv install # set up env from Pipfile
+pipenv install --dev
+```
+
+```shell
+pipenv sync # set up env from Pipfile.lock
+pipenv sync --dev
+```
+
 ### `Pipfile`
 * Pipfile intends to replace `requirements.txt`, the syntax for which is `TOML`
 * Pipenv is even the official package management tool recommended by Python itself
