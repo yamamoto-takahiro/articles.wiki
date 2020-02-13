@@ -112,6 +112,22 @@ See also: <br>
 Supercharge Your Classes With Python `super()` <br>
 https://realpython.com/python-super/
 
+# Comparison, `==` and `is`
+* The `==` operator compares by checking for equality
+* The `is` operator, however, compares identities
+
+```python
+a = [1, 2, 3]
+b = a
+
+a == b # True
+a is b # True
+
+c = list(a)
+a == c # True
+a is c # False
+```
+
 # List
 ```python
 a[start:stop]  # items start through stop-1
