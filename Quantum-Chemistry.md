@@ -35,3 +35,17 @@ https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Book%3A_Organic_Chemis
 
 Ferromagnetism of Organic Radical Crystals <br>
 https://iopscience.iop.org/article/10.1143/JJAP.33.5718/pdf
+
+# Hamiltonian reduction using structure of Coulomb potential
+## 2-body interaction terms of Hamiltonian
+1. 8-fold symmetry in `h_{ps, qr}` ensures use of Cholesky decomposition
+2. partial basis rotation of `a^*_p a_s` to `U^* lambda_i U` using Thouless theorem
+   - QR decomposition with Givens rotations for gate implimatation
+
+## doublet terms of UCCSD operators
+1. 4-fold symmetry in amplitude `t_{ab, ij}` and use of SVD reduces terms O(N^4) to O(N^3)
+
+Ref:
+Low rank representations for quantum simulation of electronic structure <br>
+M. Motta, E. Ye, J. R. McClean, Z. Li, A. J. Minnich, R. Babbush, G. Chan
+https://arxiv.org/abs/1808.02625
