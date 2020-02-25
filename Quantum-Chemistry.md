@@ -47,5 +47,9 @@ https://iopscience.iop.org/article/10.1143/JJAP.33.5718/pdf
 
 Ref:
 Low rank representations for quantum simulation of electronic structure <br>
-M. Motta, E. Ye, J. R. McClean, Z. Li, A. J. Minnich, R. Babbush, G. Chan
+M. Motta, E. Ye, J. R. McClean, Z. Li, A. J. Minnich, R. Babbush, G. Chan <br>
 https://arxiv.org/abs/1808.02625
+
+Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Rank Factorization <br>
+D. W. Berry, C. Gidney, M. Motta, J. R. McClean, and R. Babbush <br>
+https://quantum-journal.org/papers/q-2019-12-02-208/
