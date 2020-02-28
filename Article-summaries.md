@@ -23,3 +23,11 @@ https://ionq.com/news/march-21-2019-new-benchmarks <br>
 * for `Bernstein-Vazirani` identified the correct answer in a single attempt 78% of the time in total with 500 trials
 * for `Hidden Shift` it found the correct answer in a single attempt in 35% of its trials 
 * `Hidden Shift` algorithm requires between 35 and 50 quantum logic gates, including 10 two-qubit gates
+
+## CES 2020: IBM and Daimler teaming up for a quantum leap in battery tech
+https://www.cnet.com/roadshow/news/ibm-daimler-ces-2020-quantum-computer-solid-state-batteries-lithium-sulfur/
+
+* Solid-state batteries are, in theory, likely to be lighter and more compact, more energy-dense, faster charging and likely be safer than traditional ones
+* IBM and Daimler modeled the behavior of three different lithium-containing molecules with quantum computers
+* They simulated ground states of lithium-containing molecules to better understand the energy storage and discharge properties that manufacturers are looking for in batteries. 
+* Research concluded that lithium-sulfur batteries would be more powerful, longer-lasting and cheaper than today's lithium-ion cells.
