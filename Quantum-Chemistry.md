@@ -53,3 +53,8 @@ https://arxiv.org/abs/1808.02625
 Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Rank Factorization <br>
 D. W. Berry, C. Gidney, M. Motta, J. R. McClean, and R. Babbush <br>
 https://quantum-journal.org/papers/q-2019-12-02-208/
+
+# Packages
+* Q-Chem (https://www.q-chem.com/)
+* Molpro (https://www.molpro.net/)
+* OpenMolcas (https://comp.chem.umn.edu/openmolcas/)
