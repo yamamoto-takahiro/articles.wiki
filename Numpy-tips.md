@@ -29,3 +29,25 @@ https://www.geeksforgeeks.org/numpy-tile-python/
 
 ### Universal Functions (`UFuncs`)
 https://jakevdp.github.io/PythonDataScienceHandbook/02.03-computation-on-arrays-ufuncs.html
+
+### Reshaping/resizing array
+* `numpy.resize` (if new array is larger, filled with repeated copies)
+* `numpy.ndarray.resize` (if new array is larger, filled with zeros)
+```
+If the new array is larger than the original array, 
+then the new array is filled with repeated copies of a. 
+Note that this behavior is different from a.resize(new_shape) 
+which fills with zeros instead of repeated copies of a.
+```
+Refs:
+* https://docs.scipy.org/doc/numpy/reference/generated/numpy.resize.html
+* https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.resize.html#numpy.ndarray.resize
+
+```python
+a = np.array([0.1, 0.2, 0.3])
+np.resize((5,))
+>>> [0.1, 0.2, 0.3, 0.1, 0.2]
+a.resize((5,))
+a
+>>> [0.1, 0.2, 0.3, 0.0, 0.0]
+```
