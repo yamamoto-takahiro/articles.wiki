@@ -1,0 +1,1 @@
+To reopen the most recently closed tab in Chrome, right-click on the tab bar and select “Reopen closed tab” from the popup menu. You can also press `Ctrl+Shift+T` on your keyboard to reopen the last closed tab. Repeatedly selecting “Reopen closed tab”, or pressing Ctrl+Shift+T will open previously closed tabs in the order they were closed.
