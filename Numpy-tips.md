@@ -63,3 +63,4 @@ a
  [ 0.        +0.j  0.        +0.j -0.4482997 +0.j  0.        +0.j]
  [ 0.        +0.j  0.        +0.j  0.        +0.j -0.4482997 +0.j]]
 ```
+https://docs.scipy.org/doc/numpy/reference/generated/numpy.fill_diagonal.html
