@@ -75,3 +75,10 @@ y_vec = vfunc(x_vec) # numpy.ndarray
 * `signature` argument allows for vectorizing functions that act on non-scalar arrays of fixed length
 
 https://docs.scipy.org/doc/numpy/reference/generated/numpy.vectorize.html
+
+### See also: 
+Speeding up your code (2): vectorizing the loops with Numpy <br>
+https://hackernoon.com/speeding-up-your-code-2-vectorizing-the-loops-with-numpy-e380e939bed3
+
+2.2. Advanced NumPy <br>
+https://scipy-lectures.org/advanced/advanced_numpy/index.html
