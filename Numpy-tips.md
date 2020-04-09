@@ -64,3 +64,14 @@ a
  [ 0.        +0.j  0.        +0.j  0.        +0.j -0.4482997 +0.j]]
 ```
 https://docs.scipy.org/doc/numpy/reference/generated/numpy.fill_diagonal.html
+
+# Vectorization
+```python
+y = myfunc(x) # scalar input
+vfunc = np.vectorize(myfunc, otypes=[float], signature='()->()')
+y_vec = vfunc(x_vec) # numpy.ndarray
+```
+* output type `otype` is determined by evaluating the first element of the input, unless it is specified
+* `signature` argument allows for vectorizing functions that act on non-scalar arrays of fixed length
+
+https://docs.scipy.org/doc/numpy/reference/generated/numpy.vectorize.html
