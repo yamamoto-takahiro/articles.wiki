@@ -54,6 +54,16 @@ Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Ra
 D. W. Berry, C. Gidney, M. Motta, J. R. McClean, and R. Babbush <br>
 https://quantum-journal.org/papers/q-2019-12-02-208/
 
+# Low rank decomposition of two-electron integrals
+## Density fitting approximations
+Ref:
+Density-Fitting Approximations to the Electron Repulsion Integrals <br>
+C. David Sherrill <br>
+http://vergil.chemistry.gatech.edu/notes/df.pdf
+
+16 Density fitting approximations <br>
+https://www.molpro.net/info/release/doc/quickstart/node35.html <br>
+
 # Packages
 * Q-Chem (https://www.q-chem.com/)
 * Molpro (https://www.molpro.net/)
