@@ -63,9 +63,6 @@ Eigensystem[{{-1.116684387,0,0,0,0},{0,-0.3511901986746755,0,0,0.181288808211496
 coo_matrix((data, (row, col)), shape=(4, 4)).toarray()
 ```
 
-### ARPACK
-Sparse Eigenvalue Problems with ARPACK <br>
-https://docs.scipy.org/doc/scipy/reference/tutorial/arpack.html
 
 ## Linear algebra (dense matrix)
 ### Eigenvalue problem
@@ -77,3 +74,16 @@ scipy.linalg.eigh(a, b=None)
 # Find eigenvalues w and optionally eigenvectors v of matrix a, where b is positive definite
 # specify b (A complex Hermitian or real symmetric definite positive matrix in) for general eigenvalue problem
 ```
+
+### `eigsh` and `eigs`
+* `eigsh`: Finds k eigenvalues and eigenvectors of the real symmetric square matrix or complex hermitian matrix A, using the Implicitly Restarted Lanczos Method. `k` (the number of eigenvalues and eigenvectors desired) must be smaller than N. 
+* `eigs`: Find k eigenvalues and eigenvectors of the square matrix A using the Implicitly Restarted Arnoldi Method. `k` (the number of eigenvalues and eigenvectors desired) must be smaller than N-1. 
+It is not possible to compute all eigenvectors of a matrix in both methods.
+
+Ref: <br>
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigsh.html <br>
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigs.html <br>
+
+### ARPACK
+Sparse Eigenvalue Problems with ARPACK <br>
+https://docs.scipy.org/doc/scipy/reference/tutorial/arpack.html
