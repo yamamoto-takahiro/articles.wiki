@@ -20,7 +20,7 @@ Refs:
 - QROM based state preparation [8, 44]
 
 [8] R. Babbush, C. Gidney, D. W. Berry, N. Wiebe, J. McClean, A. Paler, A. Fowler, and
-H. Neven, Physical Review X 8, 041015 (2018).  <br>
+H. Neven, [Physical Review X 8, 041015 (2018)](https://journals.aps.org/prx/abstract/10.1103/PhysRevX.8.041015).  <br>
 [22] D. W. Berry, M. Kieferov´a, A. Scherer, Y. R. Sanders, G. H. Low, N. Wiebe, C. Gidney, and
 R. Babbush, npj Quantum Information 4, 22 (2018).  <br>
 [23] D. Poulin, A. Y. Kitaev, D. Steiger, M. Hastings, and M. Troyer, Physical Review Letters
