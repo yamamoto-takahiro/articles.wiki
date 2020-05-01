@@ -7,11 +7,11 @@ https://quantum-journal.org/papers/q-2019-12-02-208/
 * sparse
 * phase estimation with LCU
 * QROM based state preparation
-* surface code with d=31
+* surface code with d=31 (spacetime volume of the factory is 2,000 * 12 * 6 physical qubits times 170 microseconds which equals roughly 24 qubitseconds)
 
 Estimation:
 - Dirty ancillae: 437 physical qubits/O(2e13) Toffolis
-- Exploiting sparsity in the Coulomb operator: 2903 physical qubits/O(8e10) Toffolis
+- Exploiting sparsity in the Coulomb operator: 2903 physical qubits/O(8e10) Toffolis/about 3 megaqubitweeks
 
 Refs:
 - phase estimation [8] on quantum walk [41]
