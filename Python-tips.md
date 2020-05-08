@@ -1,3 +1,8 @@
+# Style
+Google Python Style Guide <br>
+http://google.github.io/styleguide/pyguide.html
+
+# Build
 ```shell
 $ python setup.py bdist_egg
 $ python setup.py install
