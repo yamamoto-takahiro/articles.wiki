@@ -56,6 +56,7 @@ https://quantum-journal.org/papers/q-2019-12-02-208/
 
 # Low rank decomposition of two-electron integrals
 ## Density fitting approximations
+### Theory
 Ref:
 Density-Fitting Approximations to the Electron Repulsion Integrals <br>
 C. David Sherrill <br>
@@ -63,6 +64,10 @@ http://vergil.chemistry.gatech.edu/notes/df.pdf
 
 16 Density fitting approximations <br>
 https://www.molpro.net/info/release/doc/quickstart/node35.html <br>
+
+### Implementation
+http://pyscf.org/pyscf/_modules/pyscf/df/incore.html <br>
+https://sunqm.github.io/pyscf/_modules/pyscf/df/incore.html <br>
 
 # Packages
 * Q-Chem (https://www.q-chem.com/)
