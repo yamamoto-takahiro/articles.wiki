@@ -8,6 +8,13 @@ $ python setup.py bdist_egg
 $ python setup.py install
 ```
 
+# Packages and setuptools
+Building and Distributing Packages with Setuptools <br>
+https://setuptools.readthedocs.io/en/latest/setuptools.html#configuring-setup-using-setup-cfg-files
+
+Pipenv: A Guide to the New Python Packaging Tool <br>
+https://realpython.com/pipenv-guide/
+
 # Module
 ```
 package_name = __import__('module-name')
