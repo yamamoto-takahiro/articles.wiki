@@ -1,6 +1,28 @@
+The universe as quantum computer <br>
+Seth Lloyd <br>
+https://arxiv.org/abs/1312.4455
+
+Universal Quantum Simulators <br>
+Seth Lloyd <br>
+https://science.sciencemag.org/content/273/5278/1073 <br>
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.654.7909&rep=rep1&type=pdf
+
+Simulation of Many-Body Fermi Systems on a Universal Quantum Computer <br>
+Daniel S. Abrams, Seth Lloyd <br>
+https://arxiv.org/abs/quant-ph/9703054
+
 The Bravyi-Kitaev transformation for quantum computation of electronic structure <br>
 Jacob T. Seeley, Martin J. Richard, Peter J. Love <br>
 https://arxiv.org/abs/1208.5986
+
+A Comparison of the Bravyi−Kitaev and Jordan−Wigner Transformations for the Quantum Simulation of Quantum
+Chemistry <br>
+Andrew Tranter, Peter J. Love, Florian Mintert, and Peter V. Coveney <br>
+https://pubs.acs.org/doi/pdf/10.1021/acs.jctc.8b00450
+
+The Trotter Step Size Required for Accurate Quantum Simulation of Quantum Chemistry <br>
+David Poulin, M. B. Hastings, Dave Wecker, Nathan Wiebe, Andrew C. Doherty, Matthias Troyer <br>
+https://arxiv.org/abs/1406.4920
 
 Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Rank Factorization <br>
 Dominic W. Berry, Craig Gidney, Mario Motta, Jarrod R. McClean, and Ryan Babbush <br>
@@ -20,6 +42,10 @@ Ryan Babbush, Craig Gidney, Dominic W. Berry, Nathan Wiebe, Jarrod McClean, Alex
 https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.041015 <br>
 https://journals.aps.org/prx/abstract/10.1103/PhysRevX.8.041015
 
+About universal quantum simulation <br>
+Barry C. Sanders, <br>
+http://www.ncts.ncku.edu.tw/phys/qis/120213/files/0213-Barry_C_Sanders.pdf
+
 From quantum simulation to quantum algorithms for linear algebra <br>
 Andrew Childs <br>
 https://www.csm.ornl.gov/workshops/ascrqcs2015/documents/childs.pdf
@@ -38,3 +64,7 @@ https://www.chem.purdue.edu/kais/docs/publications/2018/Direct_application_of_ph
 
 Is the Universe Actually a Giant Quantum Computer? <br>
 http://cmsw.mit.edu/angles/2015/is-the-universe-actually-a-giant-quantum-computer/
+
+## Synthesis of quantum circuits
+Exact and approximate synthesis of quantum circuits <br>
+https://www.mathstat.dal.ca/~selinger/newsynth/
