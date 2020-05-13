@@ -69,7 +69,14 @@ https://www.molpro.net/info/release/doc/quickstart/node35.html <br>
 http://pyscf.org/pyscf/_modules/pyscf/df/incore.html <br>
 https://sunqm.github.io/pyscf/_modules/pyscf/df/incore.html <br>
 
-# Analytical nuclear gradients
+# Derivatives
+## Analytical derivatives
+Derivatives and Properties <br>
+Trygve Helgaker <br>
+http://folk.uio.no/helgaker/talks/MWM16_DerivativesProperties.pdf
+
+## `PySCF`
+Analytical nuclear gradients <br>
 https://sunqm.github.io/pyscf/grad.html
 
 # Packages
