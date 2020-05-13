@@ -837,8 +837,23 @@ http://people.inf.ethz.ch/arbenz/ewp/Lnotes/chapter12.pdf
 The Davidson Algorithm for Eigenvalue Problems
 http://sirius.chem.vt.edu/wiki/doku.php?id=crawdad:programming:project13
 
+Exact and approximate synthesis of quantum circuits
+https://www.mathstat.dal.ca/~selinger/newsynth/
+
 SWAP-RZ gate
 https://github.com/Qiskit/qiskit-aqua/blob/master/qiskit/aqua/components/variational_forms/swaprz.py
+
+Toward quantum superposition of living organisms
+https://iopscience.iop.org/article/10.1088/1367-2630/12/3/033015/pdf
+
+A New Spin on the Quantum Brain
+https://www.quantamagazine.org/a-new-spin-on-the-quantum-brain-20161102/
+
+A Super-Simple, Non-Quantum Theory of Eternal Consciousness
+https://blogs.scientificamerican.com/cross-check/a-super-simple-non-quantum-theory-of-eternal-consciousness/
+
+Quantum advantage with shallow circuits
+https://arxiv.org/abs/1704.00690
 
 ## Chemistry
 6.3: Electron Repulsion and Bond Angles. Orbital Hybridization
