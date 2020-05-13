@@ -15,6 +15,10 @@ https://computational-chemistry.com/top/blog/2017/01/11/pople-style-basis-sets/
 `Constructing molecular orbitals from atomic orbitals` <br>
 https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Book%3A_Inorganic_Chemistry_(Wikibook)/Chapter_02%3A_Molecular_Orbital_Theory/2.01%3A_Constructing_molecular_orbitals_from_atomic_orbitals
 
+# Thouless theorem
+Proof of the Thouless Theorem <br>
+https://joshuagoings.com/assets/Thouless_theorem.pdf
+
 # Z-matrix
 Z-matrix format
 http://www.chem.cmu.edu/courses/09-560/docs/msi/quantum/B_Utilities.html
