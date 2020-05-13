@@ -9,6 +9,11 @@ See [proofs](http://control.ucsd.edu/mauricio/courses/mae280a/lecture11.pdf)
 Some Basic Matrix Theorems <br>
 http://www.quandt.com/papers/basicmatrixtheorems.pdf
 
+## QR Decomposition
+QR Decomposition with Gram-Schmidt <br>
+Igor Yanovsky <br>
+https://www.math.ucla.edu/~yanovsky/Teaching/Math151B/handouts/GramSchmidt.pdf
+
 ## The Generalised Eigenvalue Problem
 http://www.cmth.ph.ic.ac.uk/people/a.mackinnon/Lectures/compphys/node72.html
 
