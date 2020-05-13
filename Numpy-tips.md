@@ -80,5 +80,8 @@ https://docs.scipy.org/doc/numpy/reference/generated/numpy.vectorize.html
 Speeding up your code (2): vectorizing the loops with Numpy <br>
 https://hackernoon.com/speeding-up-your-code-2-vectorizing-the-loops-with-numpy-e380e939bed3
 
+“Vectorized” Operations: Optimized Computations on NumPy Arrays <br>
+https://www.pythonlikeyoumeanit.com/Module3_IntroducingNumpy/VectorizedOperations.html
+
 2.2. Advanced NumPy <br>
 https://scipy-lectures.org/advanced/advanced_numpy/index.html
