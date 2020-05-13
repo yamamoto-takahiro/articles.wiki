@@ -699,3 +699,12 @@ https://realpython.com/pipenv-guide/
 
 ## Python Boilerplate
 https://www.python-boilerplate.com/py3+executable
+
+# Others
+## Abstract Base Classe
+https://docs.python.org/3/library/abc.html
+
+## `__call__` method
+
+## `iter()` method
+https://www.w3schools.com/python/ref_func_iter.asp
