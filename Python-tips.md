@@ -1,3 +1,6 @@
+# The Zen of Python
+https://www.python.org/dev/peps/pep-0020/
+
 # Style
 Google Python Style Guide <br>
 http://google.github.io/styleguide/pyguide.html
