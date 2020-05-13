@@ -490,7 +490,8 @@ A property object has three methods, getter(), setter(), and deleter() to specif
 Ref: <br>
 https://www.programiz.com/python-programming/property
 
-## Unit test
+# Unit test
+## `unittest`
 ```python
 import unittest
 
@@ -543,6 +544,39 @@ class TestMyClass(unittest.TestCase):
 
 Ref: <br>
 https://docs.python.org/3/library/unittest.html
+
+## `pytest`
+```python
+# content of test_sample.py
+def func(x):
+    return x + 1
+
+
+def test_answer():
+    assert func(3) == 5
+```
+
+### Checking exception
+```python
+# content of test_sysexit.py
+import pytest
+
+
+def f():
+    raise SystemExit(1)
+
+
+def test_mytest():
+    with pytest.raises(SystemExit):
+        f()
+```
+
+```shell
+$ pytest -q test_sysexit.py
+```
+
+The writing and reporting of assertions in tests <br>
+https://docs.pytest.org/en/latest/assert.html#assertraises
 
 ## Enum
 https://docs.python.org/3/library/enum.html#creating-an-enum
