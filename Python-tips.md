@@ -15,6 +15,9 @@ https://setuptools.readthedocs.io/en/latest/setuptools.html#configuring-setup-us
 Pipenv: A Guide to the New Python Packaging Tool <br>
 https://realpython.com/pipenv-guide/
 
+Pipenv: Python Dev Workflow for Humans <br>
+https://pipenv.kennethreitz.org/en/latest/
+
 # Module
 ```
 package_name = __import__('module-name')
