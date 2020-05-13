@@ -501,6 +501,12 @@ Ref: <br>
 https://www.programiz.com/python-programming/property
 
 # Unit test
+12 Unit Testing Tips for Software Engineers <br>
+https://readwrite.com/2008/08/13/12_unit_testing_tips_for_software_engineers/
+
+13 Tips for Writing Useful Unit Tests <br>
+https://medium.com/better-programming/13-tips-for-writing-useful-unit-tests-ca20706b5368
+
 ## `unittest`
 ```python
 import unittest
