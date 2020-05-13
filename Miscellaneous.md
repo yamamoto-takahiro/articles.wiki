@@ -42,6 +42,15 @@ The Method of Second Quantization <br>
 Jeppe Olsen <br>
 https://link.springer.com/chapter/10.1007/978-3-642-58150-2_2
 
+## Classical simulation of quantum computation
+Classical simulation of quantum computation, the Gottesman-Knill theorem, and slightly beyond <br>
+M. Van den Nest <br>
+https://arxiv.org/abs/0811.0898
+
+Simulating quantum computers with probabilistic methods <br>
+M. Van den Nest <br>
+https://arxiv.org/abs/0911.1624
+
 ## Fidelity Benchmarking
 True-Q Documentation (quantum benchmarking)
 https://trueq.quantumbenchmark.com/index.html
@@ -167,6 +176,16 @@ https://arxiv.org/abs/1202.5822
 The density-matrix renormalization group in the age of matrix product states <br>
 Ulrich Schollwoeck <br>
 https://arxiv.org/abs/1008.3477
+
+## Lechner-Hauke-Zoller
+Stabilizers as a design tool for new forms of the Lechner-Hauke-Zoller annealer <br>
+https://advances.sciencemag.org/content/advances/2/10/e1601246.full.pdf
+
+A quantum annealing architecture with all-to-all connectivity from local interactions <br>
+https://advances.sciencemag.org/content/1/9/e1500838
+
+LHZQAOA <br>
+https://github.com/WolfgangLechner/LHZQAOA/blob/master/README.md
 
 ## Articles
 The Man Who Will Build Google's Elusive Quantum Computer
