@@ -24,6 +24,15 @@ The Trotter Step Size Required for Accurate Quantum Simulation of Quantum Chemis
 David Poulin, M. B. Hastings, Dave Wecker, Nathan Wiebe, Andrew C. Doherty, Matthias Troyer <br>
 https://arxiv.org/abs/1406.4920
 
+Quantum Simulation of Electronic Structure with Linear Depth and Connectivity <br>
+Ian D. Kivlichan, Jarrod McClean, Nathan Wiebe, Craig Gidney, Alán Aspuru-Guzik, Garnet Kin-Lic Chan, and Ryan Babbush <br>
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.110501 <br>
+https://arxiv.org/abs/1711.04789
+
+Low rank representations for quantum simulation of electronic structure <br>
+Mario Motta, Erika Ye, Jarrod R. McClean, Zhendong Li, Austin J. Minnich, Ryan Babbush, Garnet Kin-Lic Chan <br>
+https://arxiv.org/abs/1808.02625
+
 Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Rank Factorization <br>
 Dominic W. Berry, Craig Gidney, Mario Motta, Jarrod R. McClean, and Ryan Babbush <br>
 https://quantum-journal.org/papers/q-2019-12-02-208/pdf/
