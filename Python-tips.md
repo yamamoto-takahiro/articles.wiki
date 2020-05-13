@@ -2,6 +2,10 @@
 Google Python Style Guide <br>
 http://google.github.io/styleguide/pyguide.html
 
+# Project template
+Cookiecutter: Better Project Templates
+https://cookiecutter.readthedocs.io/en/latest/
+
 # Build
 ```shell
 $ python setup.py bdist_egg
