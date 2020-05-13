@@ -12,6 +12,11 @@ http://www.quandt.com/papers/basicmatrixtheorems.pdf
 ## The Generalised Eigenvalue Problem
 http://www.cmth.ph.ic.ac.uk/people/a.mackinnon/Lectures/compphys/node72.html
 
+## Singular Value Decomposition 
+Computing SVD and pseudoinverse <br>
+John D. Cook <br>
+https://www.johndcook.com/blog/2018/05/05/svd/
+
 ## Haar measure
 INTEGRATING OVER THE UNITARY GROUP <br>
 JARROD MCCLEAN <br>
@@ -23,3 +28,6 @@ http://math.ucsd.edu/~nwallach/haarmeasure.pdf
 Notes for the course on Representations of Lie Groups: Compact (Matrix Lie) Groups <br>
 http://web.math.ku.dk/~jakobsen/replie/compact-work.pdf
 
+## Numerical differentiation
+Numerical differentiation of functions of two variables <br>
+https://www.uio.no/studier/emner/matnat/math/MAT-INF1100/h07/undervisningsmateriale/kap7.pdf
