@@ -12,6 +12,24 @@ http://www.quandt.com/papers/basicmatrixtheorems.pdf
 ## The Generalised Eigenvalue Problem
 http://www.cmth.ph.ic.ac.uk/people/a.mackinnon/Lectures/compphys/node72.html
 
+Iterative methods for Eigenvalue problems <br>
+Morrow <br>
+https://sites.math.washington.edu/~morrow/498_13/eigenvalues3.pdf
+
+The Lanczos Iteration <br>
+http://www.cs.cmu.edu/afs/cs/academic/class/15859n-f16/Handouts/TrefethenBau/LanczosIteration-36.pdf
+
+Lanczos Method Seminar for Eigenvalue Reading Group  <br>
+Andre Leger <br>
+https://people.bath.ac.uk/mamamf/talks/lanczos.pdf
+
+Lanczos eigensolution method for high-performance computers <br>
+https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19910023212.pdf
+
+Nonsymmetric Eigenvalue problems <br>
+Morrow <br>
+https://sites.math.washington.edu/~morrow/498_13/eigenvalues.pdf
+
 ## Singular Value Decomposition 
 Computing SVD and pseudoinverse <br>
 John D. Cook <br>
