@@ -16,6 +16,16 @@ $ python setup.py install
 ```
 
 # Packages and setuptools
+```shell
+pipenv install --dev
+```
+
+To locally install your project in “editable” or “develop” mode:
+```shell
+$ python -m pip install -e '.[develop]'
+```
+here `pip install -e` allows your project to be both installed and editable in project form.
+
 Building and Distributing Packages with Setuptools <br>
 https://setuptools.readthedocs.io/en/latest/setuptools.html#configuring-setup-using-setup-cfg-files
 
