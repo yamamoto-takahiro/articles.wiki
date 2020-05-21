@@ -1,3 +1,25 @@
+# Overview
+Perhaps the most promising application for such algorithms is the simulation of quantum systems like molecules or materials, though an ongoing challenge is to design algorithms that can be run in a practical amount of time. 
+
+The first algorithm for simulating this kind of time evolution on a quantum computer was proposed by Seth Lloyd in 1996. His algorithm expressed the Hamiltonian as a sum of simple terms `H_j` and then approximated the time evolution using the Lie-Trotter decomposition [Lloyd 1996]. Building on Lloyd’s approach, Aspuru-Guzik et al. later figured out how to estimate a molecule’s energy [Aspuru-Guzik et al. 2005], which is needed to calculate chemical reaction rates. There was a hitch, though: If `N` orbitals are needed to describe a molecule, then the number of terms in the Hamiltonian will scale as `N^4`. According to early estimates, the number of gates that a quantum computer would need to simulate the molecule would then scale as `N^10` [Whitfield et al. 2011, Wecker et  al. 2014]. Since most interesting systems — those that can’t already be simulated on classical computers — have an `N` of more than 100, the complexity of such a quantum simulation would be completely impractical.
+
+One way to rein in the complexity is to use a more sophisticated sequence of exponentials. Quantum simulation algorithms like Lloyd’s split the total evolution time into many short time intervals. Normally these time intervals have to be very short to obtain an overall simulation that is sufficiently accurate, but Lie-Trotter-Suzuki decomposition provides similar accuracy with longer time intervals [Suzuki 1991]. Compared with other approaches, this decomposition involves a smaller number of time intervals for a fixed total evolution time, which means fewer exponentials and therefore fewer gates. Moreover, the complexity of the simulation scales more favorably with the total time or level of accuracy [Berry et al. 2006]. But the Lie-Trotter-Suzuki method still has the problem of a large number of terms in the Hamiltonian. And even though some of these terms may be small enough to omit, dropping too many would reduce the accuracy of a simulation.
+
+Alternative models of simulation are linear combinations of unitaries [Berry et al. 2017] or quantum walks [Berry et al. 2012]. Another possibility is taking a cue from “quantum signal processing” (QSP) techniques [Low and Chuang 2017]. QSP is aperiodic, but instead of being random, QSP uses a sequence chosen by a sophisticated algorithm. This method gives the best possible complexity scaling in time and error. 
+
+## References
+[Lloyd 1996] S. Lloyd, “Universal quantum simulators,” Science 273, 1073 (1996). <br>
+[Aspuru-Guzik et al. 2005] A. Aspuru-Guzik, A. D. Dutoi, P. J. Love, and M. Head-Gordon, “Simulated quantum computation of molecular energies,” Science 309, 1704 (2005). <br>
+[Whitfield et al. 2011] J. D. Whitfield, J. Biamonte, and A. Aspuru-Guzik, “Simulation of electronic structure Hamiltonians using quantum computers,” Mol. Phys. 109, 735 (2011). <br>
+[Wecker et  al. 2014] D. Wecker, B. Bauer, B. K. Clark, M. B. Hastings, and M. Troyer, “Gate-count estimates for performing quantum chemistry on small quantum computers,” Phys. Rev. A 90, 022305 (2014). <br>
+[Suzuki 1991] M. Suzuki, “General theory of fractal path integrals with applications to many-body theories and statistical physics,” J. Math. Phys. 32, 400 (1991). <br>
+[Berry et al. 2006] D. W. Berry, G. Ahokas, R. Cleve, and B. C. Sanders, “Efficient quantum algorithms for simulating sparse Hamiltonians,” Commun. Math. Phys. 270, 359 (2006). <br>
+[Low and Chuang 2017] G. H. Low and I. L. Chuang, “Optimal Hamiltonian simulation by quantum signal processing,” Phys. Rev. Lett. 118, 010501 (2017).
+[Berry et al. 2017] D. W. Berry, A. M. Childs, R. Cleve, R. Kothari, and R. D. Somma, “Exponential improvement in precision for simulating sparse Hamiltonians,” Forum Math. Sigma 5, e8 (2017).
+[Berry et al. 2012] D. W. Berry and A. M. Childs, “Black-box Hamiltonian simulation and unitary implementation,” Quantum Inf. Comput. 12, 29 (2012).
+
+
+# Literature
 The universe as quantum computer <br>
 Seth Lloyd <br>
 https://arxiv.org/abs/1312.4455
