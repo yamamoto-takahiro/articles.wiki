@@ -42,6 +42,14 @@ Chemistry <br>
 Andrew Tranter, Peter J. Love, Florian Mintert, and Peter V. Coveney <br>
 https://pubs.acs.org/doi/pdf/10.1021/acs.jctc.8b00450
 
+Elucidating reaction mechanisms on quantum computers <br>
+Markus Reiher, Nathan Wiebe, Krysta M. Svore, Dave Wecker, and Matthias Troyer <br>
+https://www.pnas.org/content/early/2017/06/30/1619152114 <br>
+https://www.pnas.org/content/pnas/early/2017/06/30/1619152114.full.pdf
+
+Supplementary Information for “Elucidating Reaction Mechanisms on Quantum Computers” <br>
+https://www.pnas.org/content/pnas/suppl/2017/07/01/1619152114.DCSupplemental/pnas.1619152114.sapp.pdf
+
 The Trotter Step Size Required for Accurate Quantum Simulation of Quantum Chemistry <br>
 David Poulin, M. B. Hastings, Dave Wecker, Nathan Wiebe, Andrew C. Doherty, Matthias Troyer <br>
 https://arxiv.org/abs/1406.4920
