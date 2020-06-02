@@ -18,6 +18,28 @@ Alternative models of simulation are linear combinations of unitaries [Berry et 
 [Berry et al. 2012] D. W. Berry and A. M. Childs, “Black-box Hamiltonian simulation and unitary implementation,” Quantum Inf. Comput. 12, 29 (2012). <br>
 [Low and Chuang 2017] G. H. Low and I. L. Chuang, “Optimal Hamiltonian simulation by quantum signal processing,” Phys. Rev. Lett. 118, 010501 (2017).
 
+# Lecture notes
+Lecture Notes on Quantum Algorithms
+Andrew M. Childs
+https://www.cs.umd.edu/~amchilds/qa/qa.pdf
+http://www.cs.umd.edu/class/spring2017/cmsc858Q/
+
+## Literature in course projects
+Efficient quantum algorithms for simulating sparse Hamiltonians <br>
+D. W. Berry, G. Ahokas, R. Cleve, B. C. Sanders <br>
+https://arxiv.org/abs/quant-ph/0508139
+
+Elucidating Reaction Mechanisms on Quantum Computers <br>
+M. Reiher, N. Wiebe, K. M Svore, D. Wecker, M. Troyer <br>
+https://arxiv.org/abs/1605.03590
+
+Exponentially more precise quantum simulation of fermions in second quantization <br>
+R. Babbush, D. W. Berry, I. D. Kivlichan, A. Y. Wei, P. J. Love and A. Aspuru-Guzik <br>
+https://iopscience.iop.org/article/10.1088/1367-2630/18/3/033032
+
+Hamiltonian Simulation by Qubitization <br>
+G. H. Low, I. L. Chuang <br>
+https://dx.doi.org/10.22331/q-2019-07-12-163
 
 # Literature
 The universe as quantum computer <br>
