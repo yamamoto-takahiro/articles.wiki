@@ -89,7 +89,7 @@ Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Ra
 Dominic W. Berry, Craig Gidney, Mario Motta, Jarrod R. McClean, and Ryan Babbush <br>
 https://quantum-journal.org/papers/q-2019-12-02-208/pdf/
 * FeMoco resource estimation with:
-  - RWSWT orbitals
+  - RWSWT orbitals (https://www.pnas.org/content/pnas/suppl/2017/07/01/1619152114.DCSupplemental/pnas.1619152114.sapp.pdf)
   - LLDUC orbitals (1809.10307)
 * basis set for LLDUC orbitals: 
   - `TZP-DKH` (Douglas-Kroll-Hess) basis for Fe, S, and Mo
