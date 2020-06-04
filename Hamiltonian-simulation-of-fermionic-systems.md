@@ -88,6 +88,20 @@ https://arxiv.org/abs/1808.02625
 Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Rank Factorization <br>
 Dominic W. Berry, Craig Gidney, Mario Motta, Jarrod R. McClean, and Ryan Babbush <br>
 https://quantum-journal.org/papers/q-2019-12-02-208/pdf/
+* FeMoco resource estimation with:
+  - RWSWT orbitals
+  - LLDUC orbitals (1809.10307)
+* basis set for LLDUC orbitals: 
+  - `TZP-DKH` (Douglas-Kroll-Hess) basis for Fe, S, and Mo
+  - `def2-SVP` basis31 for C, H, O, and N
+
+For more information on LLDUC orbitals, see: <br>
+The electronic complexity of the ground-state of the FeMo cofactor of nitrogenase as relevant to quantum simulations <br>
+Z. Li, J. Li, N. S. Dattani, C. J. Umrigar, G. K-L Chan <br>
+https://arxiv.org/abs/1809.10307
+
+Douglas-Kroll-Hess method <br>
+https://web.ma.utexas.edu/mp_arc/c/05/05-143.pdf
 
 Quantum algorithm for systems of linear equations with exponentially improved dependence on precision <br>
 Andrew M. Childs, Robin Kothari, Rolando D. Somma <br>
