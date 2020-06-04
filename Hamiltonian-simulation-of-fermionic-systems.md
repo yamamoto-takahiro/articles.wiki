@@ -100,8 +100,8 @@ The electronic complexity of the ground-state of the FeMo cofactor of nitrogenas
 Z. Li, J. Li, N. S. Dattani, C. J. Umrigar, G. K-L Chan <br>
 https://arxiv.org/abs/1809.10307
 
-Douglas-Kroll-Hess method <br>
-https://web.ma.utexas.edu/mp_arc/c/05/05-143.pdf
+For Douglas-Kroll-Hess approximation, see <br>
+Sec 16.4 of Introduction to Relativistic Quantum Chemistry, Dyall and Faegri
 
 Quantum algorithm for systems of linear equations with exponentially improved dependence on precision <br>
 Andrew M. Childs, Robin Kothari, Rolando D. Somma <br>
