@@ -78,6 +78,17 @@ Note also that unreachable commits, if they are present, are only those commits 
 Ref
 https://stackoverflow.com/questions/2613903/does-deleting-a-branch-in-git-remove-it-from-the-history
 
+## Cloning repo via `https` instead of `ssh`
+```shell
+# npm using https for git
+git config --global url."https://github.com/".insteadOf git@github.com:
+git config --global url."https://".insteadOf git://
+
+# npm using git for https
+git config --global url."git@github.com:".insteadOf https://github.com/
+git config --global url."git://".insteadOf https://
+```
+
 ## GitHub Actions
 https://github.com/features/actions
 
