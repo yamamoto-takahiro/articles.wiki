@@ -140,6 +140,25 @@ https://www.chem.purdue.edu/kais/docs/publications/2018/Direct_application_of_ph
 Is the Universe Actually a Giant Quantum Computer? <br>
 http://cmsw.mit.edu/angles/2015/is-the-universe-actually-a-giant-quantum-computer/
 
+## FeMoco
+### RWSWT (2017)
+https://www.microsoft.com/en-us/research/blog/problems-will-solve-quantum-computer/
+a quantum computer can be employed to reveal reaction mechanisms in complex chemical systems, using the open problem of biological nitrogen fixation in nitrogenase as an example.
+
+Today, we spend approximately 3 percent of the world’s total energy output on making fertilizer. This relies on a process developed in the early 1900s that is extremely energy intensive—the reaction gas required is taken from natural gas, which is in turn required in very large amounts. However, we know that a tiny anaerobic bacteria in the roots of plants performs this same process every day at very low energy cost using a specific molecule—nitrogenase.
+
+
+Efficiently capturing carbon (to combat global warming) is in the same class of problem. The search for high-temperature superconductors is another example.
+
+### AAAS 2020 (K. Svore)
+The FeMoco molecule is found in tiny organisms that help fix nitrogen in the soil to provide natural fertilizer to plants. If scientists could better understand FeMoco chemistry and “if we could mimic what these organisms are doing in the soil industrially, we could help reduce 3% to 5% of the world’s natural gas consumption that goes to artificial fertilizer production,” 
+
+Understanding even the lowest energy state of FeMoco, however, is beyond the capabilities of even the world’s fastest supercomputer. It would take that computer longer than the lifetime of the universe to make the necessary calculations, where a quantum computer may someday be able to perform the calculations in days or weeks, she said.
+
+A quantum algorithm written in 2012 for FeMoco would have required 30,000 years of calculation. With steps to test and improve the algorithm, Svore said, researchers managed to bring that run time down to one and a half days by 2015.
+
+https://www.aaas.org/news/why-do-we-want-quantum-computer
+
 ## Synthesis of quantum circuits
 Exact and approximate synthesis of quantum circuits <br>
 https://www.mathstat.dal.ca/~selinger/newsynth/
