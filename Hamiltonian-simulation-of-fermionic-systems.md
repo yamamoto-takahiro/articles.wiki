@@ -71,6 +71,29 @@ https://www.pnas.org/content/pnas/early/2017/06/30/1619152114.full.pdf
 
 Supplementary Information for “Elucidating Reaction Mechanisms on Quantum Computers” <br>
 https://www.pnas.org/content/pnas/suppl/2017/07/01/1619152114.DCSupplemental/pnas.1619152114.sapp.pdf
+# RWSWT (2017)
+- focused on a 108 qubit active space
+- detrmined roughly 10^14 T gates would be required
+- if implemented in the surface code using gates with 10^-3 error rates, 14 qubitseconds of spacetime volume is required 
+- At those rate, just distilling the magic states need would require over 4 million qubitdecades (4 million qubits running for a decade or a billion qubits running for two weeks)
+
+Basis set/Orbitals/active space
+Structure 1: total spin 0, charge 3, active electrons 54, active orbitals 54
+Structure 2: total spin 3/2, charge 0, active electrons 65, active orbitals 57
+Basis set: def2-TZVP Ahlrichs triple-zeta basis set plus polarization functions on all atoms
+effective core potential for Mo, which takes care of all scalar-relativistic effects 
+
+methods : QPE with Trotter-Suzuki expansion for time-evolution
+- Serial: 
+- Nesting: parallelize rotations (taking terms that commute with each otherin the Hamiltonian and grouping them together so they can be executed simultaneously)
+- PAR: parallelize rotations that can reduce T-depth without changing the ordering of therms in the Trotter-Suzuki decomposition
+
+Choose errors arise from: 
+1. systematic error in Trotter-Suzuki decomposition
+2. statistical error tolerance for QPE
+3. statistical error in synthesizing rotations from Clifford and T gates
+
+such that minimizing T-gate complexity 
 
 The Trotter Step Size Required for Accurate Quantum Simulation of Quantum Chemistry <br>
 David Poulin, M. B. Hastings, Dave Wecker, Nathan Wiebe, Andrew C. Doherty, Matthias Troyer <br>
