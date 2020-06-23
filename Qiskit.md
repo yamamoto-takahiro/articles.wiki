@@ -13,6 +13,19 @@ https://qiskit.org/documentation/locale/ja_JP/tutorials/advanced/aer/7_matrix_pr
 # Chemistry
 https://qiskit.org/documentation/apidoc/qiskit_chemistry.html
 
+## Components
+### Initial States 
+#### HartreeFock
+https://qiskit.org/documentation/stubs/qiskit.chemistry.components.initial_states.HartreeFock.html#qiskit.chemistry.components.initial_states.HartreeFock
+
+### Variational Forms 
+#### UCCSD
+https://qiskit.org/documentation/stubs/qiskit.chemistry.components.variational_forms.UCCSD.html#qiskit.chemistry.components.variational_forms.UCCSD
+
+* method_doubles: conventional ucc, singlet ucc, singlet ucc full, pair ucc
+* shallow_circuit_concat: indicate whether to use shallow (cheap) mode for circuit concatenation
+* same_spin_doubles
+
 ## Chemistry Drivers
 https://qiskit.org/documentation/apidoc/qiskit.chemistry.drivers.html#module-qiskit.chemistry.drivers
 basis set
