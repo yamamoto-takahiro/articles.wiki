@@ -1,6 +1,7 @@
 get_channel_qubits() to get a list of all qubits operated by the given channel and
 get_qubit_channel()
 
+
 # QasmSimulator 
 * statevector
 * stabilizer (also https://qiskit.org/documentation/stubs/qiskit.quantum_info.Clifford.html#qiskit.quantum_info.Clifford)
@@ -85,6 +86,11 @@ https://qiskit.org/documentation/apidoc/qiskit.aqua.components.optimizers.html#g
 * diamond_norm
 
 # Circuit Library
+## InnerProduct 
+* Returns a circuit to compute the inner product of 2 n-qubit registers.
+* Uses CZ gates
+
+
 QuantumCircuit.inverse (Invert this circuit.)
 QuantumCircuit.mirror (Mirror the circuit by reversing the instructions.)
 
