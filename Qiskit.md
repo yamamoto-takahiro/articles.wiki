@@ -90,6 +90,45 @@ https://qiskit.org/documentation/apidoc/qiskit.aqua.components.optimizers.html#g
 * Returns a circuit to compute the inner product of 2 n-qubit registers.
 * Uses CZ gates
 
+## N-local circuits
+### NLocal
+https://qiskit.org/documentation/stubs/qiskit.circuit.library.NLocal.html#qiskit.circuit.library.NLocal
+
+The structure of the n-local circuit are alternating rotation and entanglement layers. 
+
+* rotation_blocks: The blocks used in the rotation layers
+* entanglement_blocks: The blocks used in the entanglement layers
+* entanglement: The indices specifying on which qubits the input blocks act
+
+### TwoLocal
+https://qiskit.org/documentation/stubs/qiskit.circuit.library.TwoLocal.html#qiskit.circuit.library.TwoLocal
+
+The two-local circuit is a parameterized circuit consisting of alternating rotation layers and entanglement layers.
+
+* rotation_blocks: The blocks used in the rotation layers
+* entanglement_blocks: The blocks used in the entanglement layers
+* entanglement: The indices specifying on which qubits the input blocks act
+* entanglement strategies: full, linear, circular, sca
+
+### EfficientSU2
+https://qiskit.org/documentation/stubs/qiskit.circuit.library.EfficientSU2.html#qiskit.circuit.library.EfficientSU2
+
+The hardware efficient SU(2) 2-local circuit.
+
+* su2_gates
+* entanglement
+
+### ExcitationPreserving
+https://qiskit.org/documentation/stubs/qiskit.circuit.library.ExcitationPreserving.html#qiskit.circuit.library.ExcitationPreserving
+
+The ExcitationPreserving circuit preserves the ratio of |00⟩, |01⟩+|10⟩, and |11⟩ states. 
+
+* entanglement: Specifies the entanglement structure
+
+### RealAmplitudes
+https://qiskit.org/documentation/stubs/qiskit.circuit.library.RealAmplitudes.html#qiskit.circuit.library.RealAmplitudes
+
+* entanglement
 
 QuantumCircuit.inverse (Invert this circuit.)
 QuantumCircuit.mirror (Mirror the circuit by reversing the instructions.)
