@@ -25,3 +25,5 @@ https://qiskit.org/documentation/stubs/qiskit.circuit.library.IntegerComparator.
 ## PauliFeatureMap
 
 ## GraphState
+
+# Diagona
