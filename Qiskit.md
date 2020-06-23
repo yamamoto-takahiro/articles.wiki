@@ -26,4 +26,6 @@ https://qiskit.org/documentation/stubs/qiskit.circuit.library.IntegerComparator.
 
 ## GraphState
 
-# Diagona
+## Diagona
+
+# Transpiler
