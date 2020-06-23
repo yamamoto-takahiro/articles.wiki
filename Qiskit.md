@@ -1,6 +1,6 @@
 # QasmSimulator 
 * statevector
-* stabilizer
+* stabilizer (also https://qiskit.org/documentation/stubs/qiskit.quantum_info.Clifford.html#qiskit.quantum_info.Clifford)
 * extended_stabilizer 
 * matrix_product_state
 
