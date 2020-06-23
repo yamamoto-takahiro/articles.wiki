@@ -1,3 +1,6 @@
+get_channel_qubits() to get a list of all qubits operated by the given channel and
+get_qubit_channel()
+
 # QasmSimulator 
 * statevector
 * stabilizer (also https://qiskit.org/documentation/stubs/qiskit.quantum_info.Clifford.html#qiskit.quantum_info.Clifford)
@@ -6,7 +9,85 @@
 
 https://qiskit.org/documentation/locale/ja_JP/tutorials/advanced/aer/7_matrix_product_state_method.html
 
+# Chemistry
+https://qiskit.org/documentation/apidoc/qiskit_chemistry.html
+
+## Chemistry Drivers
+https://qiskit.org/documentation/apidoc/qiskit.chemistry.drivers.html#module-qiskit.chemistry.drivers
+basis set
+methods:
+RHF, 
+ROHF, 
+UHF
+
+## Hamiltonian
+https://qiskit.org/documentation/stubs/qiskit.chemistry.core.Hamiltonian.html#qiskit.chemistry.core.Hamiltonian
+### z2symmetry_reduction
+
+### transformation
+full or particle_hole
+
+### qubit_mapping 
+Jordan Wigner
+Parity
+Bravyi-Kitaev
+Bravyi-Kitaev Superfast
+
+## Algorithms
+### VQE
+https://qiskit.org/documentation/stubs/qiskit.aqua.algorithms.VQE.html#qiskit.aqua.algorithms.VQE
+
+###  VQEAdapt
+The Adaptive VQE algorithm.
+https://qiskit.org/documentation/stubs/qiskit.chemistry.algorithms.VQEAdapt.html#qiskit.chemistry.algorithms.VQEAdapt
+
+### QEomVQE
+https://qiskit.org/documentation/stubs/qiskit.chemistry.algorithms.QEomVQE.html
+
+### QEomEE
+QEomEE algorithm (classical)
+
+## Variational Forms (Ansatz)
+https://qiskit.org/documentation/apidoc/qiskit.aqua.components.variational_forms.html#module-qiskit.aqua.components.variational_forms
+
+## Optimizers
+https://qiskit.org/documentation/apidoc/qiskit.aqua.components.optimizers.html#module-qiskit.aqua.components.optimizers
+
+### Local optimizers
+https://qiskit.org/documentation/apidoc/qiskit.aqua.components.optimizers.html#local-optimizers
+* ADAM Adam and AMSGRAD optimizer.
+* AQGD Analytic Quantum Gradient Descent (AQGD) optimizer.
+* CG Conjugate Gradient optimizer.
+* COBYLA Constrained Optimization By Linear Approximation optimizer.
+* L_BFGS_B Limited-memory BFGS Bound optimizer.
+* GSLS Gaussian-smoothed Line Search.
+* NELDER_MEAD Nelder-Mead optimizer.
+* NFT Nakanishi-Fujii-Todo algorithm.
+* P_BFGS Parallelized Limited-memory BFGS optimizer.
+　Uses scipy.optimize.fmin_l_bfgs_b. For further detail, 
+　please refer to https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.fmin_l_bfgs_b.html
+* POWELL Powell optimizer.
+* SLSQP Sequential Least SQuares Programming optimizer.
+* SPSA Simultaneous Perturbation Stochastic Approximation (SPSA) optimizer.
+* TNC Truncated Newton (TNC) optimizer.
+
+### Global optimizers
+https://qiskit.org/documentation/apidoc/qiskit.aqua.components.optimizers.html#global-optimizers
+
+# Channels
+* Choi (Choi-matrix representation of a Quantum Channel)
+* SuperOp (Superoperator representation of a quantum channel.)
+* Kraus (Kraus representation of a quantum channel.)
+* Stinespring (Stinespring representation of a quantum channel.)
+* Chi (Pauli basis Chi-matrix representation of a quantum channel.)
+* PTM (Pauli Transfer Matrix (PTM) representation of a Quantum Channel.)
+
+* diamond_norm
+
 # Circuit Library
+QuantumCircuit.inverse (Invert this circuit.)
+QuantumCircuit.mirror (Mirror the circuit by reversing the instructions.)
+
 ## Gates
 * RZZGate
 * CSWAPGate
@@ -27,5 +108,6 @@ https://qiskit.org/documentation/stubs/qiskit.circuit.library.IntegerComparator.
 ## GraphState
 
 ## Diagona
+
 
 # Transpiler
