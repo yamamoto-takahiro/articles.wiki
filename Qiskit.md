@@ -21,3 +21,5 @@ https://qiskit.org/documentation/stubs/qiskit.circuit.library.GMS.html#qiskit.ci
 
 ## IntegerComparator
 https://qiskit.org/documentation/stubs/qiskit.circuit.library.IntegerComparator.html#qiskit.circuit.library.IntegerComparator
+
+## PauliFeatureMap
