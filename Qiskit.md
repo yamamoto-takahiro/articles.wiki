@@ -1,5 +1,6 @@
-get_channel_qubits() to get a list of all qubits operated by the given channel and
-get_qubit_channel()
+* Aqua
+  - Components
+    - Optimizers: https://qiskit.org/documentation/apidoc/qiskit.aqua.components.optimizers.html
 
 
 # QasmSimulator 
