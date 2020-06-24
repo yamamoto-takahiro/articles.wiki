@@ -1,6 +1,7 @@
 * Aqua
   - Components
     - Optimizers: https://qiskit.org/documentation/apidoc/qiskit.aqua.components.optimizers.html
+    - NLopt Algorithms: https://nlopt.readthedocs.io/en/latest/NLopt_Algorithms/#controlled-random-search-crs-with-local-mutation
 
 
 # QasmSimulator 
