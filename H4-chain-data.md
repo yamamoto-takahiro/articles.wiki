@@ -1,4 +1,5 @@
 # `ent_pattern="linear"`
+## `depth = 10`
 ```shell
 /anaconda3/lib/python3.7/site-packages/qamuy_core-0.4.0-py3.7.egg/qamuy_core/algorithms/eigensolver/vqe/vqe.py:128: OptimizeWarning: Unknown solver options: maxfev, ftol
 Optimization terminated successfully.
@@ -27,7 +28,7 @@ Optimization terminated successfully.
 ```
 
 # `ent_pattern="circular"`
-## `depth=8`
+## `depth = 8`
 ```shell
 Optimization terminated successfully.
          Current function value: -1.890092
