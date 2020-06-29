@@ -19,6 +19,21 @@ https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Book%3A_Inorganic_Ch
 Proof of the Thouless Theorem <br>
 https://joshuagoings.com/assets/Thouless_theorem.pdf
 
+# H-chain
+H-chain: the homogeneous (i.e., equispaced), linear, and periodic chain of Hydrogen atoms 
+* the simplest physical system described by the one-band, periodic, one-dimensional (1D) Hubbard Hamiltonian
+* its solution predicts the H-chain to be always a Mott-Hubbard (i.e., a strongly correlated) insulator
+* intensively studied to benchmark ab initio approaches to strong electronic correlation
+* not directly observable due to the well known Peierls’ instability.
+
+## strongly/weakly correlated regimes
+* strongly correlated regime (for interatomic distances, a, larger than a certain critical distance, a_c) the ground state of the finite H-chains is characterized by a huge degeneracy of the natural orbitals, which leads to an almost uniform natural orbital population, narrowly dispersed around 1. 
+* weakly correlated regime (a < ac) for which already the restricted Hartree-Fock reference—that yields either doubly occupied of empty natural orbital—is quite accurate.
+
+Refs:
+* Strong electronic correlation in the Hydrogen chain: a variational Monte Carlo study, L. Stella, C. Attaccalite, S. Sorella, A. Rubio, https://arxiv.org/abs/1110.1746
+* Peierls Instability, https://blogs.umass.edu/tsedrakyan/files/2019/03/Peierls.pdf
+
 # Z-matrix
 Z-matrix format
 http://www.chem.cmu.edu/courses/09-560/docs/msi/quantum/B_Utilities.html
