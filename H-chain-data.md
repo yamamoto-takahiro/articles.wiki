@@ -27,6 +27,7 @@ Optimization terminated successfully.
 ```
 
 # `ent_pattern="circular"`
+## `depth = 10`
 ```shell
 Optimization terminated successfully.
          Current function value: -1.890138
