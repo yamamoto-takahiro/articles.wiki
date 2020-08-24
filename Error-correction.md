@@ -1,5 +1,4 @@
-## IBM Q honeycomb color codes error code
-
+## IBMQ Qiskit Ignis
 Benchmarking near-term devices with quantum error correction, James R Wootton, https://iopscience.iop.org/article/10.1088/2058-9565/aba038
 
 ### References therein:
@@ -19,6 +18,7 @@ Decodoku
 [28] Wootton J R 2017 Getting the public involved in quantum error correction (arXiv:1712.09649)
 
 ## Others
+### IBM Q honeycomb color codes error code
 Tricolored lattice gauge theory with randomness: fault tolerance in topological color codes <br>
 https://oaktrust.library.tamu.edu/bitstream/handle/1969.1/182910/document-1.pdf?sequence=1&isAllowed=y
 
