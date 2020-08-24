@@ -54,3 +54,7 @@ http://web.math.ku.dk/~jakobsen/replie/compact-work.pdf
 ## Numerical differentiation
 Numerical differentiation of functions of two variables <br>
 https://www.uio.no/studier/emner/matnat/math/MAT-INF1100/h07/undervisningsmateriale/kap7.pdf
+
+## Special Functions
+Chebyshev Polynomials <br>
+https://www.johndcook.com/ChebyshevPolynomials.pdf
