@@ -116,6 +116,10 @@ cost was brought down to an empirically observed O(N6) scaling, which would like
 - [18] E. Campbell, Phys. Rev. Lett. 123, 070503 (2019). 
 
 
+Quantum computing enhanced computational catalysis <br>
+Vera von Burg, Guang Hao Low, Thomas Häner, Damian S. Steiger, Markus Reiher, Martin Roetteler, Matthias Troyer <br>
+https://arxiv.org/abs/2007.14460
+
 Quantum Simulation of Electronic Structure with Linear Depth and Connectivity <br>
 Ian D. Kivlichan, Jarrod McClean, Nathan Wiebe, Craig Gidney, Alán Aspuru-Guzik, Garnet Kin-Lic Chan, and Ryan Babbush <br>
 https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.110501 <br>
