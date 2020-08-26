@@ -97,6 +97,25 @@ The Trotter Step Size Required for Accurate Quantum Simulation of Quantum Chemis
 David Poulin, M. B. Hastings, Dave Wecker, Nathan Wiebe, Andrew C. Doherty, Matthias Troyer <br>
 https://arxiv.org/abs/1406.4920
 
+Improved Fault-Tolerant Quantum Simulation of Condensed-Phase Correlated Electrons via Trotterization <br>
+Ian D. Kivlichan, Craig Gidney, Dominic W. Berry, Nathan Wiebe, Jarrod McClean, Wei Sun, Zhang Jiang, Nicholas Rubin, Austin Fowler, Alán Aspuru-Guzik, Hartmut Neven, and Ryan Babbush <br>
+https://quantum-journal.org/papers/q-2020-07-16-296/
+
+On Trotter error 
+- [9] D. Wecker, B. Bauer, B. K. Clark, M. B. Hastings, and M. Troyer, Phys. Rev. A 90, 022305 (2014). 
+- [12] D. Poulin, M. B. Hastings, D. Wecker, N. Wiebe, A. C. Doherty, and M. Troyer, Quantum Info. Comput. 15, 361 (2015) 
+- [13] J. R. McClean, R. Babbush, P. J. Love, and A. Aspuru-Guzik, The Journal of Physical Chemistry Letters 5, 4368 (2014). 
+- [14] R. Babbush, J. McClean, D. Wecker, A. Aspuru-Guzik, and N. Wiebe, Phys. Rev. A 91, 022311 (2015). 
+
+On optimizing the implementation of Trotter steps 
+- [15] M. B. Hastings, D. Wecker, B. Bauer, and M. Troyer, Quantum Info. Comput. 15, 1 (2015). 
+- [16] F. Motzoi, M. Kaicher, and F. Wilhelm, Physical review letters 119, 160503 (2017). 
+
+cost was brought down to an empirically observed O(N6) scaling, which would likely be even lower using the techniques of:
+- [17] M. Motta, E. Ye, J. R. McClean, Z. Li, A. J. Minnich, R. Babbush, and G. K.-L. Chan, arXiv preprint arXiv:1808.02625 (2018). 
+- [18] E. Campbell, Phys. Rev. Lett. 123, 070503 (2019). 
+
+
 Quantum Simulation of Electronic Structure with Linear Depth and Connectivity <br>
 Ian D. Kivlichan, Jarrod McClean, Nathan Wiebe, Craig Gidney, Alán Aspuru-Guzik, Garnet Kin-Lic Chan, and Ryan Babbush <br>
 https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.110501 <br>
