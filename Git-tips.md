@@ -49,6 +49,13 @@ Useful `vim` commands:
 https://coderwall.com/p/adv71w/basic-vim-commands-for-getting-started
 
 ## Branch
+
+```shell
+git branch --set-upstream-to <origin/remote-branch>
+```
+sets the default remote branch for the current local branch.
+
+
 I would advise you to make really small changes on branches and always delete your branch both locally and on GitHub (or whatever you’re using) to avoid polluting your repo.
 
 If you want to automate that process;
