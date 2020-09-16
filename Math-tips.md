@@ -1,3 +1,11 @@
+## Probability, statistics, and random processes
+* Var[X] = E[(X - E[X])^2] = E[X^2] - E[X]^2 is non-negative
+  - Proof 1: (X - E[X])^2 is non-negative real-value operator
+  - Proof 2: Jensen's Inequality states for convex function such as g(x) = x^2, E[g(X)] ≥ g(E[X])
+* Var[X] * Var[Y] ≥ (Cov[X, Y])^2 
+  - Proof: Cauchy-Schwarz Inequality
+
+
 ## Symmetric Matrix
 Theorem: Any symmetric matrix
 1. has only real eigenvalues;
