@@ -8,6 +8,15 @@ Qiskit
 - https://qiskit.org/textbook/ch-quantum-hardware/accessing_higher_energy_states.html
 - https://qiskit.org/textbook/ch-quantum-hardware/randomized-benchmarking.html
 
+Macroscopic Quantum Phenomena <br>
+http://lamp.tu-graz.ac.at/~hadley/ss1/superconductivity/supercond.pdf
+
+Superconductivity and Gauge Invariance <br>
+https://www.tcm.phy.cam.ac.uk/~bds10/tp3/lec24.ps
+
+Effective guage theory <br>
+http://www-personal.umich.edu/~sunkai/teaching/Fall_2012/chapter6_part3.pdf
+
 Radio Modulation
 - https://www.electronics-notes.com/articles/radio/modulation/types-techniques-am-fm-pm-psk-qam.php
 - https://www.electronics-notes.com/articles/radio/modulation/amplitude-modulation-am.php
