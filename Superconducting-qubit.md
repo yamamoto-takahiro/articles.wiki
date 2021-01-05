@@ -17,3 +17,9 @@ Radio Modulation
 
 Demonstration of quantum volume 64 on a superconducting quantum computing system <br>
 https://arxiv.org/abs/2008.08571
+
+Optimized Quantum Compilation for Near-Term Algorithms with OpenPulse <br>
+https://arxiv.org/abs/2004.11205
+
+Asymptotic Improvements to Quantum Circuits via Qutrits <br>
+https://dl.acm.org/doi/pdf/10.1145/3307650.3322253
