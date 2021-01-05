@@ -8,3 +8,9 @@ Qiskit
 - https://qiskit.org/textbook/ch-quantum-hardware/accessing_higher_energy_states.html
 - https://qiskit.org/textbook/ch-quantum-hardware/randomized-benchmarking.html
 
+Radio Modulation
+- https://www.electronics-notes.com/articles/radio/modulation/types-techniques-am-fm-pm-psk-qam.php
+- https://www.electronics-notes.com/articles/radio/modulation/amplitude-modulation-am.php
+- https://www.electronics-notes.com/articles/radio/modulation/frequency-modulation-fm.php
+- https://www.electronics-notes.com/articles/radio/modulation/quadrature-amplitude-modulation-what-is-qam-basics.php
+- https://www.geeksforgeeks.org/difference-between-amplitude-modulation-and-frequency-modulation/
