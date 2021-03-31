@@ -19,6 +19,9 @@ https://arxiv.org/abs/1908.07958
 Sequential Generation of Entangled Multiqubit States <br>
 https://authors.library.caltech.edu/3613/1/SCHOprl05.pdf
 
+Variational quantum eigensolver with fewer qubits <br>
+https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.1.023025
+
 Algorithms for entanglement renormalization <br>
 https://arxiv.org/abs/0707.1454
 
