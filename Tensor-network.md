@@ -70,3 +70,46 @@ https://www.math.tamu.edu/~yvorobet/MATH304-2010A/Lect2-08web.pdf
 Image and Kernel <br>
 http://people.math.harvard.edu/~knill/teaching/math19b_2011/handouts/lecture13.pdf
 
+
+## Research references
+Algorithms for entanglement renormalization
+G. Evenbly, G. Vidal
+https://arxiv.org/abs/0707.1454
+
+Lecture Notes of Tensor Network Contractions
+https://arxiv.org/abs/1708.09213
+
+A class of quantum many-body states that can be efficiently simulated
+G. Vidal
+https://arxiv.org/abs/quant-ph/0610099
+
+Robust entanglement renormalization on a noisy quantum computer
+Isaac H. Kim, Brian Swingle
+https://arxiv.org/abs/1711.07500
+
+Sequentially generated states for the study of two dimensional systems
+https://arxiv.org/abs/0802.2472
+
+Preparing projected entangled pair states on a quantum computer
+Martin Schwarz, Kristan Temme, Frank Verstraete
+https://arxiv.org/abs/1104.1410
+
+Contracting projected entangled pair states is average-case hard
+https://journals.aps.org/prresearch/pdf/10.1103/PhysRevResearch.2.013010
+
+Roadmap for quantum simulation of the fractional quantum Hall effect
+https://arxiv.org/abs/2003.02517
+
+Branching Quantum Convolutional Neural Networks
+https://arxiv.org/abs/2012.14439
+
+Holographic quantum error-correcting codes: Toy models for the bulk/boundary correspondence
+Fernando Pastawski, Beni Yoshida, Daniel Harlow, John Preskill
+https://arxiv.org/abs/1503.06237
+
+Crossing a topological phase transition with a quantum computer
+https://arxiv.org/abs/1910.05351
+
+Measuring holographic entanglement entropy on a quantum simulator
+https://www.nature.com/articles/s41534-019-0145-z.pdf
+
