@@ -1,3 +1,5 @@
+Shut up and calculate!
+
 Introduction to Quantum Information Science Lecture Notes <br>
 Scott Aaronson <br>
 https://www.scottaaronson.com/qclec.pdf
@@ -13,13 +15,16 @@ https://www.nature.com/articles/npjqi201523
 How to measure and reset a qubit in the middle of a circuit execution <br>
 https://www.ibm.com/blogs/research/2021/02/quantum-mid-circuit-measurement/
 
-Understanding the Haar Measure
+Understanding the Haar Measure <br>
 https://pennylane.ai/qml/demos/tutorial_haar_measure.html
 
-How will quantum computers provide an industrially relevant computational advantage in quantum chemistry?
+How will quantum computers provide an industrially relevant computational advantage in quantum chemistry? <br>
 https://arxiv.org/abs/2009.12472
 
-Faster Digital Quantum Simulation by Symmetry Protection
+Quantum data compression, quantum information generation, and the density-matrix renormalization group method <br>
+https://arxiv.org/abs/cond-mat/0401136
+
+Faster Digital Quantum Simulation by Symmetry Protection <br>
 https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.2.010323
 
 Physical extrapolation of quantum observables by generalization with Gaussian Processes <br>
