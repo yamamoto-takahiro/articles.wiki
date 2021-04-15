@@ -67,6 +67,23 @@ Arthur-Merlin Games <br>
 Aaronson <br>
 https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-845-quantum-complexity-theory-fall-2010/lecture-notes/MIT6_845F10_lec14.pdf
 
+
+Demonstration of the QCCD trapped-ion quantum computer architecture <br>
+https://www.honeywell.com/content/dam/honeywell/files/Beta_10_Quantum_3_3_2020.pdf
+
+Behind the Scenes of a Major Quantum Breakthrough <br>
+https://www.honeywell.com/us/en/news/2020/03/behind-the-scenes-of-a-major-quantum-breakthrough
+
+Honeywell set to launch its quantum computer with quantum volume of 64 <br>
+https://www.zdnet.com/article/honeywell-set-to-launch-its-quantum-computer-with-quantum-volume-of-64/
+
+Freeman Dyson in his own words <br>
+https://www.technologyreview.com/2020/02/28/905605/freeman-dyson-in-his-own-words/
+
+Quantum Computing @ MIT: <br>
+The Past, Present, and Future of the Second Revolution in Computing <br>
+https://arxiv.org/pdf/2002.05559.pdf
+
 MPS <br>
 https://tensornetwork.readthedocs.io/en/latest/basic_mps.html
 
@@ -76,8 +93,20 @@ https://github.com/google/TensorNetwork
 Block Sparse <br>
 https://tensornetwork.readthedocs.io/en/latest/block_sparse_tutorial.html
 
+The Autodiff Cookbook <br>
+https://jax.readthedocs.io/en/latest/notebooks/autodiff_cookbook.html
+
+量子技術推進議員連盟
+川を上り海を渡れ
+Von Neumann Bottleneck
+
+
+The First Molecule in the Universe
+https://www.scientificamerican.com/article/the-first-molecule-in-the-universe/
+
 Stereophonics - Handbags And Gladrags <br>
 Lou Reed - Walk on the Wild Side <br>
 The Pigeon Detectives – I Found Out  <br>
 Wolf Alice - The Last Man On Earth <br>
 beabadoobee - Last Day On Earth  <br>
+Paolo Nutini - Jenny Don't Be Hasty
