@@ -1,0 +1,27 @@
+Introduction to Quantum Information Science Lecture Notes <br>
+Scott Aaronson <br>
+https://www.scottaaronson.com/qclec.pdf
+
+PHYS771 Lecture 14: Skepticism of Quantum Computing <br>
+Scott Aaronson <br>
+https://www.scottaaronson.com/democritus/lec14.html
+
+Quantum algorithms: an overview <br>
+Ashley Montanaro <br>
+https://www.nature.com/articles/npjqi201523
+
+How to measure and reset a qubit in the middle of a circuit execution <br>
+https://www.ibm.com/blogs/research/2021/02/quantum-mid-circuit-measurement/
+
+Physical extrapolation of quantum observables by generalization with Gaussian Processes <br>
+https://arxiv.org/abs/1901.00854
+
+Virtual Distillation for Quantum Error Mitigation <br>
+https://arxiv.org/abs/2011.07064
+
+Exponential Error Suppression for Near-Term Quantum Devices <br>
+https://arxiv.org/abs/2011.05942
+
+Quadratic Convergence of Newton’s Method
+https://cs.nyu.edu/overton/NumericalComputing/newton.pdf
+
