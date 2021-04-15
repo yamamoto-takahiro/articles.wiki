@@ -67,6 +67,17 @@ Arthur-Merlin Games <br>
 Aaronson <br>
 https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-845-quantum-complexity-theory-fall-2010/lecture-notes/MIT6_845F10_lec14.pdf
 
-Stereophonics - Handbags And Gladrags
-Lou Reed - Walk on the Wild Side
+MPS <br>
+https://tensornetwork.readthedocs.io/en/latest/basic_mps.html
 
+TensorNetwork <br>
+https://github.com/google/TensorNetwork
+
+Block Sparse <br>
+https://tensornetwork.readthedocs.io/en/latest/block_sparse_tutorial.html
+
+Stereophonics - Handbags And Gladrags <br>
+Lou Reed - Walk on the Wild Side <br>
+The Pigeon Detectives – I Found Out  <br>
+Wolf Alice - The Last Man On Earth <br>
+beabadoobee - Last Day On Earth  <br>
