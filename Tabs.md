@@ -57,10 +57,16 @@ https://ocw.mit.edu/courses/physics/8-06-quantum-physics-iii-spring-2018/lecture
 Architecture for a large-scale ion-trap quantum computer <br>
 https://deepblue.lib.umich.edu/bitstream/handle/2027.42/62880/nature00784.pdf;jsessionid=EA6B99038413E03E14A87F85BD06BCD2?sequence=1
 
-Building a fault-tolerant quantum computer using concatenated cat codes
+Building a fault-tolerant quantum computer using concatenated cat codes <br>
 https://arxiv.org/abs/2012.04108
 
+Arthur-Merlin Games, Babai-Moran <br>
+http://crypto.cs.mcgill.ca/~crepeau/COMP647/2007/TOPIC01/AMgames-Babai-Moran.pdf
+
+Arthur-Merlin Games <br>
+Aaronson <br>
+https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-845-quantum-complexity-theory-fall-2010/lecture-notes/MIT6_845F10_lec14.pdf
 
 Stereophonics - Handbags And Gladrags
-
+Lou Reed - Walk on the Wild Side
 
