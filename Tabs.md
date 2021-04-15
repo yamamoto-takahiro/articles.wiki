@@ -21,6 +21,9 @@ https://pennylane.ai/qml/demos/tutorial_haar_measure.html
 How will quantum computers provide an industrially relevant computational advantage in quantum chemistry? <br>
 https://arxiv.org/abs/2009.12472
 
+Is quantum computing ready to leap into the real world? <br>
+https://www.networkworld.com/article/3546258/is-quantum-computing-ready-to-leap-into-the-real-world.html
+
 Quantum data compression, quantum information generation, and the density-matrix renormalization group method <br>
 https://arxiv.org/abs/cond-mat/0401136
 
@@ -44,6 +47,12 @@ https://cs.nyu.edu/overton/NumericalComputing/newton.pdf
 
 Fault-tolerant detection of a quantum error <br>
 https://science.sciencemag.org/content/sci/361/6399/266.full.pdf
+
+Identical Particles <br>
+https://ocw.mit.edu/courses/physics/8-06-quantum-physics-iii-spring-2018/lecture-notes/MIT8_06S18ch8.pdf
+
+Architecture for a large-scale ion-trap quantum computer <br>
+https://deepblue.lib.umich.edu/bitstream/handle/2027.42/62880/nature00784.pdf;jsessionid=EA6B99038413E03E14A87F85BD06BCD2?sequence=1
 
 Stereophonics - Handbags And Gladrags
 
