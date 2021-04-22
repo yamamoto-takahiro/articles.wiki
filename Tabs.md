@@ -110,3 +110,164 @@ The Pigeon Detectives – I Found Out  <br>
 Wolf Alice - The Last Man On Earth <br>
 beabadoobee - Last Day On Earth  <br>
 Paolo Nutini - Jenny Don't Be Hasty
+
+
+
+Browser tabs
+https://arxiv.org/pdf/1701.08213.pdf
+https://web.stanford.edu/class/ee388/papers/ldpc.pdf
+https://arxiv.org/pdf/quant-ph/9705052.pdf
+https://arxiv.org/pdf/1001.3855.pdf
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.5.031043
+https://arxiv.org/abs/1805.09271
+https://arxiv.org/pdf/1910.02719.pdf
+https://arxiv.org/pdf/1909.09114.pdf
+https://arxiv.org/abs/1909.09114
+https://arxiv.org/pdf/1909.09083.pdf
+https://arxiv.org/abs/1701.08213
+https://arxiv.org/pdf/1701.08213.pdf
+https://quantum-journal.org/papers/q-2019-12-02-205/pdf/
+https://arxiv.org/pdf/1909.08925.pdf
+https://arxiv.org/pdf/1911.05163.pdf
+https://iopscience.iop.org/article/10.1088/1367-2630/aadcc7/pdf
+https://arxiv.org/pdf/1811.11775.pdf
+https://arxiv.org/abs/1809.03827
+https://arxiv.org/abs/1906.11192
+https://arxiv.org/pdf/1902.06946.pdf
+https://arxiv.org/pdf/1906.00476.pdf
+
+Filter diagonailzation method
+https://www.physics.uci.edu/~jianhanc/fdm.html
+https://www.chem.uci.edu/~mandelsh/publ/review.pdf
+
+
+Error–mitigated digital quantum simulation
+
+https://arxiv.org/abs/1807.02467
+
+[4, 2, 2] code
+https://arxiv.org/pdf/1910.00129.pdf
+https://arxiv.org/pdf/1807.10050.pdf
+
+Mitigating Coherent Noise Using Pauli Conjugation
+https://arxiv.org/pdf/1906.06270.pdf
+
+Low-cost error mitigation by symmetry verification
+https://journals.aps.org/pra/abstract/10.1103/PhysRevA.98.062339
+
+Error Mitigation by Symmetry Verification on a Variational Quantum Eigensolver
+https://arxiv.org/pdf/1902.11258.pdf
+
+ Error mitigation for short-depth quantum circuits
+ https://arxiv.org/pdf/1612.02058.pdf
+Error Mitigation for Short-Depth Quantum Circuits
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.119.180509
+
+
+Topological and subsystem codes on low-degree graphs with flag qubits
+https://arxiv.org/pdf/1907.09528.pdf
+ 
+XY interaction
+https://arxiv.org/pdf/1308.1463.pdf
+https://arxiv.org/abs/1912.04424v1
+ 
+CANS, iCans
+https://arxiv.org/pdf/1909.09083.pdf
+
+An Adaptive Optimizer for Measurement-Frugal Variational Algorithms
+
+Encoding Electronic Spectra in Quantum Circuits with Linear T Complexity
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.041015
+
+Quantum Orbital-Optimized Unitary Coupled Cluster Methods in the Strongly Correlated Regime: Can Quantum Algorithms Outperform their Classical Equivalents?
+https://arxiv.org/abs/1911.10864
+https://arxiv.org/abs/1911.10864
+https://arxiv.org/pdf/1911.10864.pdf
+
+Synopsis: A Few Qubits Go a Long Way
+https://physics.aps.org/synopsis-for/10.1103/PhysRevX.10.011004
+https://journals.aps.org/prx/pdf/10.1103/PhysRevX.10.011004
+
+Quantum chemistry as a benchmark for near-term quantum
+computers
+https://www.nature.com/articles/s41534-019-0209-0.pdf
+
+ Quantum Approximate Counting, Simplified
+https://arxiv.org/pdf/1908.10846.pdf
+
+Quantum equation of motion for computing molecular excitation energies on a noisy quantum processor
+https://arxiv.org/pdf/1910.12890.pdf
+ 
+Order of Magnitude Smaller Limit on the Electric Dipole Moment of the Electron
+https://science.sciencemag.org/content/343/6168/269
+https://arxiv.org/pdf/1310.7534.pdf
+https://journals.aps.org/pra/abstract/10.1103/PhysRevA.99.042512
+https://arxiv.org/pdf/1901.02265.pdf
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.103.083001
+https://arxiv.org/pdf/0902.4790.pdf
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.84.3807
+http://www.ir.ethz.ch/preprints/MQ222_PhysRevLett_2000.pdf
+https://www.annualreviews.org/doi/pdf/10.1146/annurev.physchem.58.032806.104511
+
+
+CSE 599d - Quantum Computing
+Instructor: Dave Bacon 
+https://snarky.ca/a-tutorial-on-python-package-building/
+
+Molecular Electronic‐Structure Theory
+https://onlinelibrary.wiley.com/doi/book/10.1002/9781119019572
+
+The Hidden Subgroup Problem
+https://arxiv.org/pdf/quant-ph/9511026.pdf
+http://pages.cs.wisc.edu/~dieter/Courses/2010f-CS880/Scribes/15/lecture15.pdf
+https://www.cs.cmu.edu/~odonnell/quantum15/lecture10.pdf
+https://www.cs.cmu.edu/~odonnell/quantum15/lecture09.pdf
+https://arxiv.org/pdf/quant-ph/0411037.pdf
+http://lomont.org/papers/2004/CyclicQuantumTransform/CyclicQFT.pdf
+https://arxiv.org/pdf/quant-ph/0201095.pdf
+
+
+Nobel Lecture: Electronic structure of matter—wave functions and density functionals*
+https://journals.aps.org/rmp/pdf/10.1103/RevModPhys.71.1253
+
+Qubit coupled-cluster method: A systematic approach to quantum chemistry on a quantum computer
+https://arxiv.org/pdf/1809.03827.pdf
+
+Fast, Accurate State Measurement in Superconducting Qubits
+https://web.physics.ucsb.edu/~martinisgroup/theses/Sank2014.pdf
+ 
+Tiny motion is measured by quantum squeezing and amplification
+https://physicsworld.com/a/tiny-motion-is-measured-by-quantum-squeezing-and-amplification/
+
+Focus: Squeezing More from Gravitational-Wave Detectors
+https://physics.aps.org/articles/v12/139
+
+Increasing the Astrophysical Reach of the Advanced Virgo Detector via the Application of Squeezed Vacuum States of Light
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.231108
+
+https://arxiv.org/pdf/1703.02572.pdf
+
+WeightedPauliOperator
+https://qiskit.org/documentation/api/qiskit.aqua.operators.WeightedPauliOperator.html
+
+
+NFS and NIS Configuration docstore.mik.ua/orelly/linux/run/ch15_04.htm
+https://docstore.mik.ua/orelly/linux/run/ch15_04.htm
+
+
+TORQUE 
+https://kb.iu.edu/d/avmy
+
+https://toggl.com/
+
+
+sam fender saturday
+https://www.youtube.com/watch?v=GsMWhARlURM
+
+circa waves sad happy
+
+
+defamation elon musk cave diver life sentence
+life sentence without parole
+we will not lament
+toss and turn sleep
