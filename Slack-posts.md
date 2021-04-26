@@ -1,4 +1,62 @@
 ## Research
+tensor networkのレビュー
+https://arxiv.org/abs/1708.09213
+
+https://ieeexplore.ieee.org/abstract/document/9259933
+
+Happy code, perfect tensor
+https://arxiv.org/abs/1503.06237
+
+MERAでの期待値計算やテンソルアップデート法はこれか
+https://arxiv.org/abs/0707.1454
+
+エンタングルメントの観点から言うと、コスト関数をグローバルにすればbarren plataeu避けられるのでは？と思っていたがこいつでは逆の主張になっている（localなほどplataeu出にくい)
+https://qunasys.slack.com/archives/CCKSET01X/p1616641308023900
+
+昨日の参考文献をこちらにもメモ
+https://arxiv.org/abs/1908.07958
+https://link.aps.org/doi/10.1103/PhysRevResearch.1.023025
+
+contraction is average case hard
+https://link.aps.org/doi/10.1103/PhysRevResearch.2.013010
+
+Crossing a topological phase transition with a quantum computer
+https://arxiv.org/abs/1910.05351
+
+あまり関係はないけれど、IBM Q上に状態（パラメータがあって、topological phase transitionをする）を用意してそれの物理量を測っている。top. phaseを測るための物理量がnon-localで大変だとすると、モチベは我々のものと似ている （編集済み） 
+18:29
+Measuring holographic entanglement entropy on a quantum simulator
+https://www.nature.com/articles/s41534-019-0145-z
+Happy codeの実験？ （編集済み） 
+18:32
+Robust entanglement renormalization on a noisy quantum computer
+https://arxiv.org/abs/1711.07500
+MERAを量子回路でノイズ入りシミュレーション？ 
+
+Sequentially generated states for the study of two dimensional systems
+https://arxiv.org/pdf/0802.2472.pdf
+
+Exploring Interacting Quantum Many-Body Systems by Experimentally Creating Continuous Matrix Product States in Superconducting Circuits
+https://journals.aps.org/prx/abstract/10.1103/PhysRevX.5.041044
+
+Sequential Generation of Matrix-Product States in Cavity QED
+https://arxiv.org/pdf/quant-ph/0612101.pdf
+
+Preparing projected entangled pair states on a quantum computer
+https://arxiv.org/pdf/1104.1410.pdf 
+
+多体問題におけるテンソルネットワーク法(MERAの絵が綺麗)
+https://www-np.acs.i.kyoto-u.ac.jp/~harada/study/doc/tn.pdf
+
+分数量子ホール効果(fractional quantum hall effect; FQHE)の試行波動関数、ラフリン状態 
+https://en.wikipedia.org/wiki/Laughlin_wavefunction
+
+“Roadmap for quantum simulation of the fractional quantum Hall effect” 
+https://arxiv.org/abs/2003.02517
+
+Branching MERA (MERAの親戚）を量子回路で作ったもの？ 
+https://arxiv.org/abs/2012.14439
+
 考えたこと
 - Sequentially generated states for the study of two dimensional systems (https://arxiv.org/pdf/0802.2472.pdf) は、2次元系の各行をMPSで作り、それらの間（行-行の間）をユニタリで繋いだようなansatzを考えている。
   - テンソルの最適化は、他のテンソルをcontractしてつくられる、当該テンソルに対する有効ハミルトニアンの最小化を逐次繰り返す
