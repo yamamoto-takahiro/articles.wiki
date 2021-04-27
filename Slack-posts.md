@@ -2,6 +2,19 @@
 tensor networkのレビュー
 https://arxiv.org/abs/1708.09213
 
+On SU(4) rotation gate:
+GATE FABRICS
+https://arxiv.org/abs/2104.05695
+
+On truncation of bond dimensions:
+The density-matrix renormalization group in the age of matrix product states
+https://arxiv.org/abs/1008.3477
+
+https://arxiv.org/abs/1502.05130
+
+Robust Approximation of Tensor Networks: Application to Grid-Free Tensor Factorization of the Coulomb Interaction
+https://pubs.acs.org/doi/10.1021/acs.jctc.0c01310
+
 https://ieeexplore.ieee.org/abstract/document/9259933
 
 Happy code, perfect tensor
@@ -120,16 +133,60 @@ https://www.quantamagazine.org/tensor-networks-and-entanglement-20150428/
 
 https://futurism.com/the-byte/microsoft-researchers-claim-entire-universe-is-a-machine-learning-algorithm
 
+https://www.nature.com/articles/d41586-021-00954-8
+
 https://quantum-journal.org/papers/q-2021-04-20-436/
 
 https://arxiv.org/abs/2104.10653
 
+https://arxiv.org/abs/2104.03241
+
 https://1qbit.com/people/yukio-kawashima/
 
-D.W. Berry, “High-order quantum algorithm for solving linear differential equations” J. Phys. A: Math. Theor. 47, 105301 (2014)
-D.W. Berry et al, “Quantum algorithm for linear differential equations with exponentially improved dependence on precision” Communications in Mathematical Physics 356, 1057-1081 (2017)
-J. M. Arrazola et al., “Quantum algorithm for non-homogeneous linear partial differential equations”, arXiv:1809.02622
-T. Xin et al, “A Quantum Algorithm for Solving Linear Differential Equations: Theory and Experiment” arXiv:1807.04553
+https://twitter.com/quantumjournal/status/1384445502733885441?s=21
+
+https://quandco.com/news/lge-collaboration
+
+https://www.youtube.com/watch?v=ENNz0_lItZw
+
+https://youtube.com/watch?v=cIj4Dp9C-BY&list=PL5DZ45amUsqIaqE9EIemfc9LzeWzXnGY_&index=88
+
+https://www.nature.com/articles/s41467-021-22274-1
+
+https://pennylane.ai/qml/demos/tutorial_jax_transformations.html
+
+https://twitter.com/rraussendorf/status/1382172870235672576?s=21
+
+https://arxiv.org/abs/2104.05822
+
+https://twitter.com/quantumjournal/status/1381546396189396994?s=21
+
+https://doi.org/10.22331/q-2021-04-08-426
+
+https://aws.amazon.com/blogs/quantum-computing/designing-a-fault-tolerant-quantum-computer-with-cat-qubits/
+
+https://www.nature.com/articles/s41586-021-03318-4
+
+https://arxiv.org/abs/1601.07601
+
+https://www.ibm.com/blogs/research/2021/04/qiskit-application-modules/
+
+- D.W. Berry, “High-order quantum algorithm for solving linear differential equations” J. Phys. A: Math. Theor. 47, 105301 (2014)
+- D.W. Berry et al, “Quantum algorithm for linear differential equations with exponentially improved dependence on precision” Communications in Mathematical Physics 356, 1057-1081 (2017)
+- J. M. Arrazola et al., “Quantum algorithm for non-homogeneous linear partial differential equations”, arXiv:1809.02622
+- T. Xin et al, “A Quantum Algorithm for Solving Linear Differential Equations: Theory and Experiment” arXiv:1807.04553
+
+https://www.symmetrymagazine.org/article/the-many-paths-of-muon-math
+
+https://optimized-einsum.readthedocs.io/en/stable/
+
+Floquet theory
+https://core.ac.uk/download/pdf/61403004.pdf
+
+https://twitter.com/prx_quantum/status/1377647449112768515?s=21
+https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.2.020301
+
+https://arxiv.org/abs/2103.14209
 
 ## Others
 https://network.mobile.rakuten.co.jp/campaign/rakuten-wifi-pocket/
@@ -138,3 +195,5 @@ https://network.mobile.rakuten.co.jp/campaign/rakuten-wifi-pocket/
 楽天ひかりと一緒に入ると、楽天ひかりも一年ただ
 お買い物パンダかわいい
 楽天のポイント率がアップする
+
+https://www.flypeach.com/um/specials/sale/sale_2
