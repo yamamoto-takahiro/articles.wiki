@@ -270,6 +270,8 @@ https://march.aps.org/program/kavli/
 
 http://meetings.aps.org/Meeting/MAR21/Session/A33
 
+https://events.withgoogle.com/google-at-aps-march-meeting-2021/
+
 https://twitter.com/prx_quantum/status/1371588774937964551?s=21
 https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.2.010342
 
@@ -293,6 +295,13 @@ https://twitter.com/jmchow/status/1371296734391975940?s=21
 
 https://twitter.com/qiskit/status/1370402388427698180?s=21
 
+https://physicsworld.com/a/programmable-photonic-chip-lights-up-quantum-computing/
+
+https://arxiv.org/abs/2103.04915
+
+https://www.scottaaronson.com/blog/?p=5376
+
+https://twitter.com/prx_quantum/status/1369361853281865729?s=21
 ## Others
 https://network.mobile.rakuten.co.jp/campaign/rakuten-wifi-pocket/
 一年間ただ
