@@ -111,6 +111,26 @@ https://github.com/quantumlib/OpenFermion/blob/master/src/openfermion/linalg/spa
 General construction of W-state
 https://quantumcomputing.stackexchange.com/questions/4350/general-construction-of-w-n-state
 
+## Private
+https://twitter.com/calbornozanz/status/1386720686706724869?s=21
+
+https://t.co/n7pU9RNmHW
+
+https://www.quantamagazine.org/tensor-networks-and-entanglement-20150428/
+
+https://futurism.com/the-byte/microsoft-researchers-claim-entire-universe-is-a-machine-learning-algorithm
+
+https://quantum-journal.org/papers/q-2021-04-20-436/
+
+https://arxiv.org/abs/2104.10653
+
+https://1qbit.com/people/yukio-kawashima/
+
+D.W. Berry, “High-order quantum algorithm for solving linear differential equations” J. Phys. A: Math. Theor. 47, 105301 (2014)
+D.W. Berry et al, “Quantum algorithm for linear differential equations with exponentially improved dependence on precision” Communications in Mathematical Physics 356, 1057-1081 (2017)
+J. M. Arrazola et al., “Quantum algorithm for non-homogeneous linear partial differential equations”, arXiv:1809.02622
+T. Xin et al, “A Quantum Algorithm for Solving Linear Differential Equations: Theory and Experiment” arXiv:1807.04553
+
 ## Others
 https://network.mobile.rakuten.co.jp/campaign/rakuten-wifi-pocket/
 一年間ただ
