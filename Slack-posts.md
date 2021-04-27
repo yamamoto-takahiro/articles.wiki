@@ -213,6 +213,29 @@ https://arxiv.org/abs/2103.12109
 
 https://pennylane.ai/qml/demos/tutorial_haar_measure.html
 
+https://twitter.com/quantumjournal/status/1374313736987680772?s=21
+https://doi.org/10.22331/q-2021-03-16-413
+
+https://twitter.com/alekskissinger/status/1374001464255901701?s=21
+https://www.youtube.com/channel/UCn31-2HxFWpcKnbdFi-wkdg/videos
+
+https://twitter.com/wjzeng/status/1374050980543787011?s=21
+https://www.youtube.com/watch?v=nrhjbSVN8Hg
+
+https://twitter.com/frankwilczek/status/1373339019828953089?s=21
+https://physicstoday.scitation.org/do/10.1063/PT.6.1.20210308a/full/
+
+https://cloudblogs.microsoft.com/quantum/2021/03/15/microsoft-quantum-research-highlights-at-aps-march-meeting/
+
+https://twitter.com/andreasateth/status/1373748519589253124?s=21
+https://www.scottaaronson.com/blog/?p=5387
+
+https://twitter.com/preskill/status/1373664066590281732?s=21
+https://www.scottaaronson.com/blog/?p=5387
+
+https://twitter.com/preskill/status/1373769579269218304?s=21
+https://www.youtube.com/watch?v=ZAdCjuUzp2w&t=905s
+
 ## Others
 https://network.mobile.rakuten.co.jp/campaign/rakuten-wifi-pocket/
 一年間ただ
