@@ -10,6 +10,11 @@ On truncation of bond dimensions:
 The density-matrix renormalization group in the age of matrix product states
 https://arxiv.org/abs/1008.3477
 
+contraction is average case hard
+https://link.aps.org/doi/10.1103/PhysRevResearch.2.013010
+
+https://issp-center-dev.github.io/TeNeS/manual/master/ja/html/algorithm/algorithms.html
+
 https://arxiv.org/abs/1502.05130
 
 Robust Approximation of Tensor Networks: Application to Grid-Free Tensor Factorization of the Coulomb Interaction
@@ -25,6 +30,10 @@ https://arxiv.org/abs/0707.1454
 
 エンタングルメントの観点から言うと、コスト関数をグローバルにすればbarren plataeu避けられるのでは？と思っていたがこいつでは逆の主張になっている（localなほどplataeu出にくい)
 https://qunasys.slack.com/archives/CCKSET01X/p1616641308023900
+
+https://arxiv.org/abs/1908.07958
+
+https://link.aps.org/doi/10.1103/PhysRevResearch.1.023025
 
 昨日の参考文献をこちらにもメモ
 https://arxiv.org/abs/1908.07958
@@ -187,6 +196,22 @@ https://twitter.com/prx_quantum/status/1377647449112768515?s=21
 https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.2.020301
 
 https://arxiv.org/abs/2103.14209
+
+https://twitter.com/nature/status/1376305372017885184?s=21
+https://www.nature.com/articles/s41586-021-03332-6.epdf?sharing_token=jt1yuOUwl01iLtLKg5oDr9RgN0jAjWel9jnR3ZoTv0M8_tFV6BqNVaCEofNtBhyqeD8LJQ7VWzotytaM3T_uY6tnRD_nra5hBs5pfxJ91Ls8Mbit16yjwNe4NSpF-_TflWmXlOxWbGY8IUKp13cR6G9zhMaxF9I7ZV_UWmz-GGU%3D
+
+https://twitter.com/prx_quantum/status/1376643332672266240?s=21
+Perspective: A back-of-the-envelope analysis shows the conditions for current quantum error-correcting codes and architectures to outperform classical computers.
+
+https://www.youtube.com/watch?v=ZKlR2LAhINE
+
+https://arxiv.org/abs/2103.08612
+
+Schur–Weyl duality
+
+https://arxiv.org/abs/2103.12109
+
+https://pennylane.ai/qml/demos/tutorial_haar_measure.html
 
 ## Others
 https://network.mobile.rakuten.co.jp/campaign/rakuten-wifi-pocket/
