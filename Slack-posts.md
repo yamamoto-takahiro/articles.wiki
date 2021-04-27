@@ -20,6 +20,9 @@ https://link.aps.org/doi/10.1103/PhysRevResearch.1.023025
 contraction is average case hard
 https://link.aps.org/doi/10.1103/PhysRevResearch.2.013010
 
+MERAを量子回路にした時のだいぶ先駆的な仕事がこれ
+https://arxiv.org/abs/1711.07500
+
 Crossing a topological phase transition with a quantum computer
 https://arxiv.org/abs/1910.05351
 
